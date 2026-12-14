@@ -1,0 +1,37 @@
+# Scratch & evaluation workspaces
+minimal-shorts-workspace/
+scratch/
+tmp/
+.tmp/
+
+# Project runtime directories (when running inside repo root)
+/work/
+/output/
+/inbox/*.mp4
+/inbox/*.mov
+/inbox/*.mkv
+/inbox/*.wav
+/build/
+!minimal-shorts/assets/template/**
+
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*~
+.idea/
+.vscode/settings.json
