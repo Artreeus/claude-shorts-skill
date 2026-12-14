@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "name": "first-project",
+  "note": "Drop source clips into inbox/. Claude writes work/transcript.json, work/plan.json and renders to output/. Theme is chosen in the plan (see assets/themes.json).",
+  "inbox": [],
+  "output": [],
+  "defaults": {
+    "theme": {"palette": "warm-paper", "font": "mono", "caption_size": 62},
+    "target_duration": 32,
+    "model": "small.en"
+  }
+}
