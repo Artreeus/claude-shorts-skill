@@ -1,0 +1,173 @@
+{
+  "note": "peak-normalised to -6 dBFS; levels are dB relative to voice",
+  "sounds": [
+    {
+      "name": "whoosh-short",
+      "family": "whoosh",
+      "file": "whoosh-short.wav",
+      "duration": 0.34,
+      "default_level_db": -18
+    },
+    {
+      "name": "whoosh-mid",
+      "family": "whoosh",
+      "file": "whoosh-mid.wav",
+      "duration": 0.52,
+      "default_level_db": -18
+    },
+    {
+      "name": "whoosh-long",
+      "family": "whoosh",
+      "file": "whoosh-long.wav",
+      "duration": 0.85,
+      "default_level_db": -18
+    },
+    {
+      "name": "whoosh-reverse",
+      "family": "whoosh",
+      "file": "whoosh-reverse.wav",
+      "duration": 0.72,
+      "default_level_db": -18
+    },
+    {
+      "name": "glitch-stutter",
+      "family": "glitch",
+      "file": "glitch-stutter.wav",
+      "duration": 0.5,
+      "default_level_db": -16
+    },
+    {
+      "name": "glitch-zap",
+      "family": "glitch",
+      "file": "glitch-zap.wav",
+      "duration": 0.09,
+      "default_level_db": -16
+    },
+    {
+      "name": "glitch-static",
+      "family": "glitch",
+      "file": "glitch-static.wav",
+      "duration": 0.42,
+      "default_level_db": -16
+    },
+    {
+      "name": "glitch-error",
+      "family": "glitch",
+      "file": "glitch-error.wav",
+      "duration": 0.34,
+      "default_level_db": -16
+    },
+    {
+      "name": "riser-short",
+      "family": "riser",
+      "file": "riser-short.wav",
+      "duration": 0.9,
+      "default_level_db": -16
+    },
+    {
+      "name": "riser-long",
+      "family": "riser",
+      "file": "riser-long.wav",
+      "duration": 1.7,
+      "default_level_db": -16
+    },
+    {
+      "name": "downer",
+      "family": "riser",
+      "file": "downer.wav",
+      "duration": 1.1,
+      "default_level_db": -16
+    },
+    {
+      "name": "impact-deep",
+      "family": "impact",
+      "file": "impact-deep.wav",
+      "duration": 0.9,
+      "default_level_db": -12
+    },
+    {
+      "name": "impact-punchy",
+      "family": "impact",
+      "file": "impact-punchy.wav",
+      "duration": 0.5,
+      "default_level_db": -12
+    },
+    {
+      "name": "impact-sub",
+      "family": "impact",
+      "file": "impact-sub.wav",
+      "duration": 1.1,
+      "default_level_db": -12
+    },
+    {
+      "name": "impact-cine",
+      "family": "impact",
+      "file": "impact-cine.wav",
+      "duration": 1.4,
+      "default_level_db": -12
+    },
+    {
+      "name": "ui-click",
+      "family": "ui",
+      "file": "ui-click.wav",
+      "duration": 0.12,
+      "default_level_db": -20
+    },
+    {
+      "name": "ui-double",
+      "family": "ui",
+      "file": "ui-double.wav",
+      "duration": 0.2,
+      "default_level_db": -20
+    },
+    {
+      "name": "ui-tick",
+      "family": "ui",
+      "file": "ui-tick.wav",
+      "duration": 0.03,
+      "default_level_db": -20
+    },
+    {
+      "name": "ui-pop",
+      "family": "ui",
+      "file": "ui-pop.wav",
+      "duration": 0.09,
+      "default_level_db": -20
+    },
+    {
+      "name": "shutter-dslr",
+      "family": "capture",
+      "file": "shutter-dslr.wav",
+      "duration": 0.3,
+      "default_level_db": -16
+    },
+    {
+      "name": "shutter-soft",
+      "family": "capture",
+      "file": "shutter-soft.wav",
+      "duration": 0.2,
+      "default_level_db": -16
+    },
+    {
+      "name": "swipe",
+      "family": "capture",
+      "file": "swipe.wav",
+      "duration": 0.16,
+      "default_level_db": -16
+    },
+    {
+      "name": "shimmer",
+      "family": "capture",
+      "file": "shimmer.wav",
+      "duration": 0.8,
+      "default_level_db": -16
+    },
+    {
+      "name": "transition-blast",
+      "family": "capture",
+      "file": "transition-blast.wav",
+      "duration": 1.2,
+      "default_level_db": -12
+    }
+  ]
+}
