@@ -1,0 +1,2199 @@
+<!doctype html><html><head><meta charset="utf-8"><title>minimal-shorts · reference frames (194)</title>
+<style>
+:root { --bg:#F4F2ED; --paper:#FAF9F6; --ink:#111111; --accent:#E03616; --muted:#8A8A8A; --line:#E4E1DA; }
+* { box-sizing:border-box; margin:0 }
+body { background:var(--bg); color:var(--ink); font:14px/1.5 "DejaVu Sans Mono","Courier New",monospace; padding:24px }
+header { max-width:1400px; margin:0 auto 18px; display:flex; gap:14px; align-items:center; flex-wrap:wrap }
+h1 { font-size:18px; letter-spacing:-.02em }
+.count { color:var(--muted); font-size:12px }
+input#q, select { font:13px "DejaVu Sans Mono",monospace; padding:7px 10px; border:1px solid var(--line); background:#fff; border-radius:6px; outline:none }
+input#q { width:280px }
+.tag { padding:6px 11px; border:1px solid var(--line); border-radius:999px; cursor:pointer; font-size:12px; background:#fff }
+.tag.on { background:var(--ink); color:#fff; border-color:var(--ink) }
+.grid { max-width:1400px; margin:0 auto; display:grid; grid-template-columns:repeat(auto-fill,minmax(215px,1fr)); gap:18px }
+.frame { background:#fff; border:1px solid var(--line); border-radius:10px; overflow:hidden }
+.phone { aspect-ratio:9/16; background:var(--paper); position:relative; display:flex; align-items:center; justify-content:center; padding:8px; border-bottom:1px solid var(--line) }
+.sil { position:absolute; top:16%; width:64%; height:34%; border-radius:46% 46% 30% 30%; background:radial-gradient(ellipse at 50% 30%, #E8E4DC 0%, #DBD6CB 70%); opacity:.9 }
+.stage { position:relative; z-index:2; width:100%; text-align:center }
+.cap, .boxed, .underlined { line-height:1.25; letter-spacing:-.01em }
+.kw { color:var(--accent); font-weight:700 }
+.muted { color:var(--muted) }
+.boxed { border:1.5px solid var(--ink); display:inline-block; padding:2px 5px; border-radius:3px }
+.underlined { text-decoration:underline; text-decoration-color:var(--accent); text-decoration-thickness:2px; text-underline-offset:3px }
+.stackw { margin:2px 0 }
+.huge { color:var(--accent); font-weight:700; line-height:1 }
+.qual { color:var(--muted); margin-top:4px }
+.bkw { color:var(--accent); font-weight:700; line-height:1 }
+.bsub { color:var(--muted); margin-top:3px }
+.badge { position:absolute; top:7px; right:9px; color:var(--accent); font-weight:700; font-size:11px; z-index:3 }
+.pbar { position:absolute; bottom:10px; left:12%; width:76%; height:3px; background:var(--line); z-index:3 }
+.pbar i { display:block; height:100%; background:var(--accent) }
+.meta { padding:10px 12px 12px; font-size:11px; line-height:1.45 }
+.fid { color:var(--accent); font-weight:700; font-size:11px }
+.ftitle { font-weight:700; margin:2px 0 6px }
+.frow { color:#555; margin-top:3px }
+.frow b { color:var(--muted); font-weight:600; margin-right:4px }
+.full-screen .phone { background:var(--paper) }
+footer { max-width:1400px; margin:26px auto; color:var(--muted); font-size:12px }
+</style></head><body>
+<header>
+  <h1>minimal-shorts · reference frames</h1>
+  <span class="count" id="count">194 frames · 25 breakdown videos</span>
+  <input id="q" placeholder="search says / shows / moves…">
+  <select id="cat"><option value="">all categories</option>
+  <option>a-roll-hook</option><option>a-roll-body</option><option>b-roll</option><option>full-screen</option></select>
+  <span style="flex:1"></span>
+  <span class="tag on" data-c="">all</span><span class="tag" data-c="a-roll-hook">hooks</span>
+  <span class="tag" data-c="a-roll-body">body</span><span class="tag" data-c="b-roll">b-roll</span>
+  <span class="tag" data-c="full-screen">full-screen</span>
+</header>
+<div class="grid" id="grid"><article class="frame a-roll-body" data-cat="a-roll-body" data-text="caption standard so the first thing you fix is pacing. face centred, sentence-case mono caption at 64% height, no keyword accent. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="muted">So</span> <span class="">the</span> <span class="kw">first</span> <span class="">thing</span> <span class="">you</span> <span class="">fix</span> <span class="muted">is</span> <span class="">pacing.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-001</div>
+    <div class="ftitle">Caption standard</div>
+    <div class="frow"><b>says</b> So the first thing you fix is pacing.</div>
+    <div class="frow"><b>shows</b> Face centred, sentence-case mono caption at 64% height, no keyword accent. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="caption standard watch how the cut lands on the word. same, cut syncs to 'lands'. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Watch</span> <span class="">how</span> <span class="">the</span> <span class="">cut</span> <span class="">lands</span> <span class="muted">on</span> <span class="">the</span> <span class="">word.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-002</div>
+    <div class="ftitle">Caption standard</div>
+    <div class="frow"><b>says</b> Watch how the cut lands on the word.</div>
+    <div class="frow"><b>shows</b> Same, cut syncs to 'lands'. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> —</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="caption standard everything after this is taste. caption holds 120ms past the word, then snaps off. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Everything</span> <span class="">after</span> <span class="">this</span> <span class="muted">is</span> <span class="">taste.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-003</div>
+    <div class="ftitle">Caption standard</div>
+    <div class="frow"><b>says</b> Everything after this is taste.</div>
+    <div class="frow"><b>shows</b> Caption holds 120ms past the word, then snaps off. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="emphasis accent retention is the only metric that matters. 'retention' in accent red while active. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Retention</span> <span class="muted">is</span> <span class="">the</span> <span class="">only</span> <span class="">metric</span> <span class="">that</span> <span class="">matters.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-004</div>
+    <div class="ftitle">Emphasis accent</div>
+    <div class="frow"><b>says</b> Retention is the only metric that matters.</div>
+    <div class="frow"><b>shows</b> 'retention' in accent red while active. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> —</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="emphasis accent delete the ums, the ahs, the breaths. list rhythm: three cards, 'delete' accent. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Delete</span> <span class="">the</span> <span class="">ums,</span> <span class="">the</span> <span class="">ahs,</span> <span class="">the</span> <span class="">breaths.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-005</div>
+    <div class="ftitle">Emphasis accent</div>
+    <div class="frow"><b>says</b> Delete the ums, the ahs, the breaths.</div>
+    <div class="frow"><b>shows</b> list rhythm: three cards, 'delete' accent. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="emphasis accent the algorithm rewards finishing. 'finishing' accent. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="">The</span> <span class="kw">algorithm</span> <span class="">rewards</span> <span class="">finishing.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-006</div>
+    <div class="ftitle">Emphasis accent</div>
+    <div class="frow"><b>says</b> The algorithm rewards finishing.</div>
+    <div class="frow"><b>shows</b> 'finishing' accent. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> —</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="emphasis box one idea per scene. keyword 'one' inside thin 2px text box. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="boxed" style="font-size:11px"><span class="">One</span> <span class="kw">idea</span> <span class="">per</span> <span class="">scene.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-007</div>
+    <div class="ftitle">Emphasis box</div>
+    <div class="frow"><b>says</b> One idea per scene.</div>
+    <div class="frow"><b>shows</b> Keyword 'one' inside thin 2px text box. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="emphasis box silence is your enemy. 'enemy' boxed, box pops 60ms before word. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="boxed" style="font-size:11px"><span class="kw">Silence</span> <span class="muted">is</span> <span class="">your</span> <span class="">enemy.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-008</div>
+    <div class="ftitle">Emphasis box</div>
+    <div class="frow"><b>says</b> Silence is your enemy.</div>
+    <div class="frow"><b>shows</b> 'enemy' boxed, box pops 60ms before word. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> —</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="emphasis box this is the whole strategy. 'whole' boxed. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="boxed" style="font-size:11px"><span class="kw">This</span> <span class="muted">is</span> <span class="">the</span> <span class="">whole</span> <span class="">strategy.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-009</div>
+    <div class="ftitle">Emphasis box</div>
+    <div class="frow"><b>says</b> This is the whole strategy.</div>
+    <div class="frow"><b>shows</b> 'whole' boxed. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="emphasis underline fix the audio first. hand-drawn-feel 3px underline on 'audio'. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="underlined" style="font-size:11px"><span class="">Fix</span> <span class="">the</span> <span class="kw">audio</span> <span class="">first.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-010</div>
+    <div class="ftitle">Emphasis underline</div>
+    <div class="frow"><b>says</b> Fix the audio first.</div>
+    <div class="frow"><b>shows</b> Hand-drawn-feel 3px underline on 'audio'. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> —</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="emphasis underline taste comes from subtraction. underline slides in under 'subtraction'. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="underlined" style="font-size:11px"><span class="kw">Taste</span> <span class="">comes</span> <span class="">from</span> <span class="">subtraction.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-011</div>
+    <div class="ftitle">Emphasis underline</div>
+    <div class="frow"><b>says</b> Taste comes from subtraction.</div>
+    <div class="frow"><b>shows</b> underline slides in under 'subtraction'. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="emphasis underline the hook is a promise. 'promise' underlined, accent underline. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="underlined" style="font-size:11px"><span class="">The</span> <span class="kw">hook</span> <span class="muted">is</span> <span class="muted">a</span> <span class="">promise.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-012</div>
+    <div class="ftitle">Emphasis underline</div>
+    <div class="frow"><b>says</b> The hook is a promise.</div>
+    <div class="frow"><b>shows</b> 'promise' underlined, accent underline. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> —</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="word-by-word stack cut. tighten. ship. three single-word cards stacked vertically, one per beat. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="stackw" style="font-size:11px">Cut</div><div class="stackw" style="font-size:11px">Tighten</div><div class="stackw" style="font-size:11px">Ship</div></div></div>
+  <div class="meta">
+    <div class="fid">AB-013</div>
+    <div class="ftitle">Word-by-word stack</div>
+    <div class="frow"><b>says</b> Cut. Tighten. Ship.</div>
+    <div class="frow"><b>shows</b> Three single-word cards stacked vertically, one per beat. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="word-by-word stack watch. learn. copy. same stack pattern, verbs accent when active. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="stackw" style="font-size:11px">Watch</div><div class="stackw" style="font-size:11px">Learn</div><div class="stackw" style="font-size:11px">Copy</div></div></div>
+  <div class="meta">
+    <div class="fid">AB-014</div>
+    <div class="ftitle">Word-by-word stack</div>
+    <div class="frow"><b>says</b> Watch. Learn. Copy.</div>
+    <div class="frow"><b>shows</b> Same stack pattern, verbs accent when active. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> —</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="word-by-word stack script. record. edit. stack with slight y-drift upward across cards. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="stackw" style="font-size:11px">Script</div><div class="stackw" style="font-size:11px">Record</div><div class="stackw" style="font-size:11px">Edit</div></div></div>
+  <div class="meta">
+    <div class="fid">AB-015</div>
+    <div class="ftitle">Word-by-word stack</div>
+    <div class="frow"><b>says</b> Script. Record. Edit.</div>
+    <div class="frow"><b>shows</b> Stack with slight y-drift upward across cards. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="two-line wrap if the hook is weak nothing else matters. wraps to 2 balanced lines, 'weak' accent. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="muted">If</span> <span class="">the</span> <span class="kw">hook</span> <span class="muted">is</span> <span class="">weak</span> <span class="">nothing</span> <span class="">else</span> <span class="">matters.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-016</div>
+    <div class="ftitle">Two-line wrap</div>
+    <div class="frow"><b>says</b> If the hook is weak nothing else matters.</div>
+    <div class="frow"><b>shows</b> Wraps to 2 balanced lines, 'weak' accent. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> —</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="two-line wrap every extra second costs you viewers. 'costs' accent, balanced 2-line wrap. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Every</span> <span class="">extra</span> <span class="">second</span> <span class="">costs</span> <span class="">you</span> <span class="">viewers.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-017</div>
+    <div class="ftitle">Two-line wrap</div>
+    <div class="frow"><b>says</b> Every extra second costs you viewers.</div>
+    <div class="frow"><b>shows</b> 'costs' accent, balanced 2-line wrap. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="two-line wrap the edit should feel inevitable. 'inevitable' accent. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="">The</span> <span class="kw">edit</span> <span class="">should</span> <span class="">feel</span> <span class="">inevitable.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-018</div>
+    <div class="ftitle">Two-line wrap</div>
+    <div class="frow"><b>says</b> The edit should feel inevitable.</div>
+    <div class="frow"><b>shows</b> 'inevitable' accent. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> —</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="number inline three cuts per sentence, max. 'three' accent, number always accent. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Three</span> <span class="">cuts</span> <span class="">per</span> <span class="">sentence,</span> <span class="">max.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-019</div>
+    <div class="ftitle">Number inline</div>
+    <div class="frow"><b>says</b> Three cuts per sentence, max.</div>
+    <div class="frow"><b>shows</b> 'Three' accent, number always accent. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="number inline keep the gap under 400 milliseconds. '400' accent, 'milliseconds' small suffix. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Keep</span> <span class="">the</span> <span class="">gap</span> <span class="">under</span> <span class="">400</span> <span class="">milliseconds.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-020</div>
+    <div class="ftitle">Number inline</div>
+    <div class="frow"><b>says</b> Keep the gap under 400 milliseconds.</div>
+    <div class="frow"><b>shows</b> '400' accent, 'milliseconds' small suffix. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> —</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="number inline two hours becomes eight minutes. 'eight minutes' accent. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="">Two</span> <span class="kw">hours</span> <span class="">becomes</span> <span class="">eight</span> <span class="">minutes.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-021</div>
+    <div class="ftitle">Number inline</div>
+    <div class="frow"><b>says</b> Two hours becomes eight minutes.</div>
+    <div class="frow"><b>shows</b> 'eight minutes' accent. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="number inline retention above 70 means the hook worked. '70' accent. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Retention</span> <span class="">above</span> <span class="muted">70</span> <span class="">means</span> <span class="">the</span> <span class="">hook</span> <span class="">worked.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-022</div>
+    <div class="ftitle">Number inline</div>
+    <div class="frow"><b>says</b> Retention above 70 means the hook worked.</div>
+    <div class="frow"><b>shows</b> '70' accent. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> —</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="position low and that's the entire secret. caption at 74% height (face fills upper frame), 'secret' accent. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="">and</span> <span class="kw">that's</span> <span class="">the</span> <span class="">entire</span> <span class="">secret.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-023</div>
+    <div class="ftitle">Position low</div>
+    <div class="frow"><b>says</b> and that's the entire secret.</div>
+    <div class="frow"><b>shows</b> Caption at 74% height (face fills upper frame), 'secret' accent. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="position low so i stopped overthinking it. low position, muted colour on 'so'. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="muted">so</span> <span class="muted">I</span> <span class="kw">stopped</span> <span class="">overthinking</span> <span class="">it.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-024</div>
+    <div class="ftitle">Position low</div>
+    <div class="frow"><b>says</b> so I stopped overthinking it.</div>
+    <div class="frow"><b>shows</b> Low position, muted colour on 'so'. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> —</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="position high look at the difference here. caption top-third (subject low in frame), n8 alignment. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Look</span> <span class="muted">at</span> <span class="">the</span> <span class="">difference</span> <span class="">here.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-025</div>
+    <div class="ftitle">Position high</div>
+    <div class="frow"><b>says</b> Look at the difference here.</div>
+    <div class="frow"><b>shows</b> Caption top-third (subject low in frame), n8 alignment. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="position high the before is on the left. top position, 'before' accent. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="">the</span> <span class="kw">before</span> <span class="muted">is</span> <span class="muted">on</span> <span class="">the</span> <span class="">left.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-026</div>
+    <div class="ftitle">Position high</div>
+    <div class="frow"><b>says</b> the before is on the left.</div>
+    <div class="frow"><b>shows</b> Top position, 'before' accent. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> —</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="muted connectors but here's the thing though. connectors in 60% grey, content words full ink. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="">But</span> <span class="kw">here's</span> <span class="">the</span> <span class="">thing</span> <span class="">though.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-027</div>
+    <div class="ftitle">Muted connectors</div>
+    <div class="frow"><b>says</b> But here's the thing though.</div>
+    <div class="frow"><b>shows</b> connectors in 60% grey, content words full ink. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="muted connectors which honestly changed everything. 'honestly' muted, 'changed' accent. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Which</span> <span class="">honestly</span> <span class="">changed</span> <span class="">everything.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-028</div>
+    <div class="ftitle">Muted connectors</div>
+    <div class="frow"><b>says</b> Which honestly changed everything.</div>
+    <div class="frow"><b>shows</b> 'honestly' muted, 'changed' accent. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> —</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="muted connectors and that's okay by the way. 'okay' accent, connectors muted. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="">And</span> <span class="kw">that's</span> <span class="">okay</span> <span class="muted">by</span> <span class="">the</span> <span class="">way.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-029</div>
+    <div class="ftitle">Muted connectors</div>
+    <div class="frow"><b>says</b> And that's okay by the way.</div>
+    <div class="frow"><b>shows</b> 'okay' accent, connectors muted. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="card snap right here is where people leave. card snaps in exactly on 'here', 'leave' accent. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Right</span> <span class="">here</span> <span class="muted">is</span> <span class="">where</span> <span class="">people</span> <span class="">leave.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-030</div>
+    <div class="ftitle">Card snap</div>
+    <div class="frow"><b>says</b> Right here is where people leave.</div>
+    <div class="frow"><b>shows</b> card snaps in exactly on 'here', 'leave' accent. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> —</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="card snap this frame is doing the work. 'doing the work' accent. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">This</span> <span class="">frame</span> <span class="muted">is</span> <span class="">doing</span> <span class="">the</span> <span class="">work.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-031</div>
+    <div class="ftitle">Card snap</div>
+    <div class="frow"><b>says</b> This frame is doing the work.</div>
+    <div class="frow"><b>shows</b> 'doing the work' accent. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="card snap notice the sound design yet? card snap on 'notice', subtle. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Notice</span> <span class="">the</span> <span class="">sound</span> <span class="">design</span> <span class="">yet?</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-032</div>
+    <div class="ftitle">Card snap</div>
+    <div class="frow"><b>says</b> Notice the sound design yet?</div>
+    <div class="frow"><b>shows</b> card snap on 'Notice', subtle. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> —</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="list counter 1 first: fix the hook. small '1/' badge top-right in accent, caption standard. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">First:</span> <span class="">fix</span> <span class="">the</span> <span class="">hook.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-033</div>
+    <div class="ftitle">List counter 1</div>
+    <div class="frow"><b>says</b> First: fix the hook.</div>
+    <div class="frow"><b>shows</b> small '1/' badge top-right in accent, caption standard. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="list counter 2 second: tighten the pauses. '2/' badge, 'tighten' accent. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Second:</span> <span class="">tighten</span> <span class="">the</span> <span class="">pauses.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-034</div>
+    <div class="ftitle">List counter 2</div>
+    <div class="frow"><b>says</b> Second: tighten the pauses.</div>
+    <div class="frow"><b>shows</b> '2/' badge, 'tighten' accent. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> —</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="list counter 3 third: sound design, quiet. '3/' badge, 'quiet' accent. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Third:</span> <span class="">sound</span> <span class="">design,</span> <span class="">quiet.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-035</div>
+    <div class="ftitle">List counter 3</div>
+    <div class="frow"><b>says</b> Third: sound design, quiet.</div>
+    <div class="frow"><b>shows</b> '3/' badge, 'quiet' accent. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="list counter 4 fourth: captions on every word. '4/' badge. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Fourth:</span> <span class="">captions</span> <span class="muted">on</span> <span class="">every</span> <span class="">word.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-036</div>
+    <div class="ftitle">List counter 4</div>
+    <div class="frow"><b>says</b> Fourth: captions on every word.</div>
+    <div class="frow"><b>shows</b> '4/' badge. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> —</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="list counter 5 last: export at -14 loudness. '-14' accent, badge '5/'. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Last:</span> <span class="">export</span> <span class="muted">at</span> <span class="">-14</span> <span class="">loudness.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-037</div>
+    <div class="ftitle">List counter 5</div>
+    <div class="frow"><b>says</b> Last: export at -14 loudness.</div>
+    <div class="frow"><b>shows</b> '-14' accent, badge '5/'. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="progress bar 25 we're a quarter through, keep up. 4px accent bar along bottom edge at 25% width. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">We're</span> <span class="muted">a</span> <span class="">quarter</span> <span class="">through,</span> <span class="">keep</span> <span class="">up.</span></div><div class="pbar"><i style="width:25%"></i></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-038</div>
+    <div class="ftitle">Progress bar 25</div>
+    <div class="frow"><b>says</b> We're a quarter through, keep up.</div>
+    <div class="frow"><b>shows</b> 4px accent bar along bottom edge at 25% width. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> —</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="progress bar 50 halfway. the next part is the good part. bar at 50%, 'good part' accent. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Halfway.</span> <span class="">The</span> <span class="">next</span> <span class="">part</span> <span class="muted">is</span> <span class="">the</span> <span class="">good</span> <span class="">part.</span></div><div class="pbar"><i style="width:50%"></i></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-039</div>
+    <div class="ftitle">Progress bar 50</div>
+    <div class="frow"><b>says</b> Halfway. The next part is the good part.</div>
+    <div class="frow"><b>shows</b> bar at 50%, 'good part' accent. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="progress bar 75 almost done, this is the payoff. bar at 75%. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Almost</span> <span class="">done,</span> <span class="">this</span> <span class="muted">is</span> <span class="">the</span> <span class="">payoff.</span></div><div class="pbar"><i style="width:75%"></i></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-040</div>
+    <div class="ftitle">Progress bar 75</div>
+    <div class="frow"><b>says</b> Almost done, this is the payoff.</div>
+    <div class="frow"><b>shows</b> bar at 75%. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> —</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="progress bar full that's the whole method. bar completes and fades out with the card. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">That's</span> <span class="">the</span> <span class="">whole</span> <span class="">method.</span></div><div class="pbar"><i style="width:50%"></i></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-041</div>
+    <div class="ftitle">Progress bar full</div>
+    <div class="frow"><b>says</b> That's the whole method.</div>
+    <div class="frow"><b>shows</b> bar completes and fades out with the card. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="zoom on emphasis this word right here — momentum. slow 1.02 push-in only during 'momentum', then static. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">This</span> <span class="">word</span> <span class="">right</span> <span class="">here</span> <span class="muted">—</span> <span class="">momentum.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-042</div>
+    <div class="ftitle">Zoom on emphasis</div>
+    <div class="frow"><b>says</b> This word right here — momentum.</div>
+    <div class="frow"><b>shows</b> slow 1.02 push-in ONLY during 'momentum', then static. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> —</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="zoom on emphasis notice how it cuts on the beat. push-in during 'beat'. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Notice</span> <span class="">how</span> <span class="muted">it</span> <span class="">cuts</span> <span class="muted">on</span> <span class="">the</span> <span class="">beat.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-043</div>
+    <div class="ftitle">Zoom on emphasis</div>
+    <div class="frow"><b>says</b> Notice how it cuts on the beat.</div>
+    <div class="frow"><b>shows</b> push-in during 'beat'. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="zoom on emphasis that zoom was deliberate. 'deliberate' accent, zoom mirrors the point. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">That</span> <span class="">zoom</span> <span class="">was</span> <span class="">deliberate.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-044</div>
+    <div class="ftitle">Zoom on emphasis</div>
+    <div class="frow"><b>says</b> That zoom was deliberate.</div>
+    <div class="frow"><b>shows</b> 'deliberate' accent, zoom mirrors the point. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> —</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="static discipline no movement for four seconds. feels wrong? intentionally static frame, caption 'feels wrong?' accent. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="muted">No</span> <span class="kw">movement</span> <span class="">for</span> <span class="">four</span> <span class="">seconds.</span> <span class="">Feels</span> <span class="">wrong?</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-045</div>
+    <div class="ftitle">Static discipline</div>
+    <div class="frow"><b>says</b> No movement for four seconds. Feels wrong?</div>
+    <div class="frow"><b>shows</b> intentionally static frame, caption 'Feels wrong?' accent. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="static discipline static is fine when the words move. 'words' accent. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Static</span> <span class="muted">is</span> <span class="">fine</span> <span class="">when</span> <span class="">the</span> <span class="">words</span> <span class="">move.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-046</div>
+    <div class="ftitle">Static discipline</div>
+    <div class="frow"><b>says</b> Static is fine when the words move.</div>
+    <div class="frow"><b>shows</b> 'words' accent. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> —</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="static discipline the cut carries the energy, not the zoom. 'cut' accent. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="">The</span> <span class="">cut</span> <span class="kw">carries</span> <span class="">the</span> <span class="">energy,</span> <span class="">not</span> <span class="">the</span> <span class="">zoom.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-047</div>
+    <div class="ftitle">Static discipline</div>
+    <div class="frow"><b>says</b> The cut carries the energy, not the zoom.</div>
+    <div class="frow"><b>shows</b> 'cut' accent. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="split claim bad edit: constant zooms. good edit: cuts. two-line caption, 'bad' muted, 'good' accent. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="">Bad</span> <span class="kw">edit:</span> <span class="">constant</span> <span class="">zooms.</span> <span class="">Good</span> <span class="">edit:</span> <span class="">cuts.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-048</div>
+    <div class="ftitle">Split claim</div>
+    <div class="frow"><b>says</b> Bad edit: constant zooms. Good edit: cuts.</div>
+    <div class="frow"><b>shows</b> two-line caption, 'Bad' muted, 'Good' accent. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> —</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="split claim loud sound design hides bad cuts. 'hides' accent. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Loud</span> <span class="">sound</span> <span class="">design</span> <span class="">hides</span> <span class="">bad</span> <span class="">cuts.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-049</div>
+    <div class="ftitle">Split claim</div>
+    <div class="frow"><b>says</b> Loud sound design hides bad cuts.</div>
+    <div class="frow"><b>shows</b> 'hides' accent. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="split claim long gaps feel like ads. 'ads' accent. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Long</span> <span class="">gaps</span> <span class="">feel</span> <span class="">like</span> <span class="">ads.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-050</div>
+    <div class="ftitle">Split claim</div>
+    <div class="frow"><b>says</b> Long gaps feel like ads.</div>
+    <div class="frow"><b>shows</b> 'ads' accent. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> —</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="reaction beat that's insane when you think about it. 'insane' accent, card slightly larger. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">That's</span> <span class="">insane</span> <span class="">when</span> <span class="">you</span> <span class="">think</span> <span class="">about</span> <span class="">it.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-051</div>
+    <div class="ftitle">Reaction beat</div>
+    <div class="frow"><b>says</b> That's insane when you think about it.</div>
+    <div class="frow"><b>shows</b> 'insane' accent, card slightly larger. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="reaction beat nobody checks this part. 'nobody' accent. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Nobody</span> <span class="">checks</span> <span class="">this</span> <span class="">part.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-052</div>
+    <div class="ftitle">Reaction beat</div>
+    <div class="frow"><b>says</b> Nobody checks this part.</div>
+    <div class="frow"><b>shows</b> 'nobody' accent. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> —</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="reaction beat and it takes eight seconds to fix. 'eight seconds' accent. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="">And</span> <span class="muted">it</span> <span class="kw">takes</span> <span class="">eight</span> <span class="">seconds</span> <span class="muted">to</span> <span class="">fix.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-053</div>
+    <div class="ftitle">Reaction beat</div>
+    <div class="frow"><b>says</b> And it takes eight seconds to fix.</div>
+    <div class="frow"><b>shows</b> 'eight seconds' accent. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="question to viewer how long is your average gap? question mark accent, card centred. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="">How</span> <span class="kw">long</span> <span class="muted">is</span> <span class="">your</span> <span class="">average</span> <span class="">gap?</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-054</div>
+    <div class="ftitle">Question to viewer</div>
+    <div class="frow"><b>says</b> How long is your average gap?</div>
+    <div class="frow"><b>shows</b> question mark accent, card centred. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> —</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="question to viewer what's your retention right now? 'now' accent. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">What's</span> <span class="">your</span> <span class="">retention</span> <span class="">right</span> <span class="">now?</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-055</div>
+    <div class="ftitle">Question to viewer</div>
+    <div class="frow"><b>says</b> What's your retention right now?</div>
+    <div class="frow"><b>shows</b> 'now' accent. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="question to viewer when did you last watch your own edit? 'your own' accent. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">When</span> <span class="">did</span> <span class="">you</span> <span class="">last</span> <span class="">watch</span> <span class="">your</span> <span class="">own</span> <span class="">edit?</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-056</div>
+    <div class="ftitle">Question to viewer</div>
+    <div class="frow"><b>says</b> When did you last watch your own edit?</div>
+    <div class="frow"><b>shows</b> 'your own' accent. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> —</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="handoff line so here's what i actually do. 'actually' accent, precedes full-screen scene. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="muted">So</span> <span class="kw">here's</span> <span class="">what</span> <span class="muted">I</span> <span class="">actually</span> <span class="">do.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-057</div>
+    <div class="ftitle">Handoff line</div>
+    <div class="frow"><b>says</b> So here's what I actually do.</div>
+    <div class="frow"><b>shows</b> 'actually' accent, precedes full-screen scene. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="handoff line let me show you the exact numbers. 'exact numbers' accent, riser starts under this line. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="">Let</span> <span class="muted">me</span> <span class="kw">show</span> <span class="">you</span> <span class="">the</span> <span class="">exact</span> <span class="">numbers.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-058</div>
+    <div class="ftitle">Handoff line</div>
+    <div class="frow"><b>says</b> Let me show you the exact numbers.</div>
+    <div class="frow"><b>shows</b> 'exact numbers' accent, riser starts under this line. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> —</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="handoff line the last one is the most important. 'most important' accent. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="">The</span> <span class="kw">last</span> <span class="">one</span> <span class="muted">is</span> <span class="">the</span> <span class="">most</span> <span class="">important.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-059</div>
+    <div class="ftitle">Handoff line</div>
+    <div class="frow"><b>says</b> The last one is the most important.</div>
+    <div class="frow"><b>shows</b> 'most important' accent. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-body" data-cat="a-roll-body" data-text="handoff line wait for the third one. 'third' accent. warm-paper palette, mono captions">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Wait</span> <span class="">for</span> <span class="">the</span> <span class="">third</span> <span class="">one.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AB-060</div>
+    <div class="ftitle">Handoff line</div>
+    <div class="frow"><b>says</b> Wait for the third one.</div>
+    <div class="frow"><b>shows</b> 'third' accent. Warm-paper palette, mono captions</div>
+    <div class="frow"><b>moves</b> Card pops word-synced; zoom only when stated; cut seam whooshes at joins</div>
+    <div class="frow"><b>audio</b> —</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="claim hook — everyone told you to post daily. everyone told you to post daily. talking head centred, all-caps mono caption mid-frame, 'daily' in accent red. warm-paper palette, mono font, position middle">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="kw">EVERYONE</span> <span class="">TOLD</span> <span class="">YOU</span> <span class="muted">TO</span> <span class="">POST</span> <span class="">DAILY.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-001</div>
+    <div class="ftitle">Claim hook — Everyone told you to post daily.</div>
+    <div class="frow"><b>says</b> Everyone told you to post daily.</div>
+    <div class="frow"><b>shows</b> Talking head centred, ALL-CAPS mono caption mid-frame, 'daily' in accent red. Warm-paper palette, mono font, position middle</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="claim hook — cold email is not dead. cold email is not dead. face upper third, caption at 66% height, keyword 'not' accent. warm-paper palette, mono font, position middle">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="kw">COLD</span> <span class="">EMAIL</span> <span class="muted">IS</span> <span class="">NOT</span> <span class="">DEAD.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-002</div>
+    <div class="ftitle">Claim hook — Cold email is not dead.</div>
+    <div class="frow"><b>says</b> Cold email is not dead.</div>
+    <div class="frow"><b>shows</b> Face upper third, caption at 66% height, keyword 'not' accent. Warm-paper palette, mono font, position middle</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="claim hook — your portfolio is costing you clients. your portfolio is costing you clients. caption wraps to 2 lines, 'costing' accent. warm-paper palette, mono font, position lower">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="kw">YOUR</span> <span class="">PORTFOLIO</span> <span class="muted">IS</span> <span class="">COSTING</span> <span class="">YOU</span> <span class="">CLIENTS.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-003</div>
+    <div class="ftitle">Claim hook — Your portfolio is costing you clients.</div>
+    <div class="frow"><b>says</b> Your portfolio is costing you clients.</div>
+    <div class="frow"><b>shows</b> Caption wraps to 2 lines, 'costing' accent. Warm-paper palette, mono font, position lower</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="claim hook — nobody reads your captions. nobody reads your captions. single line, tight letter-spacing, 'nobody' accent. warm-paper palette, mono font, position middle">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="kw">NOBODY</span> <span class="">READS</span> <span class="">YOUR</span> <span class="">CAPTIONS.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-004</div>
+    <div class="ftitle">Claim hook — Nobody reads your captions.</div>
+    <div class="frow"><b>says</b> Nobody reads your captions.</div>
+    <div class="frow"><b>shows</b> Single line, tight letter-spacing, 'nobody' accent. Warm-paper palette, mono font, position middle</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="claim hook — the 9-5 makes you slow. the 9-5 makes you slow. caption sits low, face pushes in slightly. warm-paper palette, mono font, position middle">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="">THE</span> <span class="">9-5</span> <span class="kw">MAKES</span> <span class="">YOU</span> <span class="">SLOW.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-005</div>
+    <div class="ftitle">Claim hook — The 9-5 makes you slow.</div>
+    <div class="frow"><b>says</b> The 9-5 makes you slow.</div>
+    <div class="frow"><b>shows</b> Caption sits low, face pushes in slightly. Warm-paper palette, mono font, position middle</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="question hook — why does nobody talk about this? why does nobody talk about this? question mark in accent, caption centred. warm-paper palette, mono font, position middle">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="">WHY</span> <span class="kw">DOES</span> <span class="">NOBODY</span> <span class="">TALK</span> <span class="">ABOUT</span> <span class="">THIS?</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-006</div>
+    <div class="ftitle">Question hook — Why does nobody talk about this?</div>
+    <div class="frow"><b>says</b> Why does nobody talk about this?</div>
+    <div class="frow"><b>shows</b> Question mark in accent, caption centred. Warm-paper palette, mono font, position middle</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="question hook — what if one video changed your year? what if one video changed your year? 'one video' accent, two-word card style. warm-paper palette, mono font, position lower">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="kw">WHAT</span> <span class="muted">IF</span> <span class="">ONE</span> <span class="">VIDEO</span> <span class="">CHANGED</span> <span class="">YOUR</span> <span class="">YEAR?</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-007</div>
+    <div class="ftitle">Question hook — What if one video changed your year?</div>
+    <div class="frow"><b>says</b> What if one video changed your year?</div>
+    <div class="frow"><b>shows</b> 'one video' accent, two-word card style. Warm-paper palette, mono font, position lower</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="question hook — still editing in capcut? still editing in capcut? short card, sharp pop-in, 'capcut' accent. warm-paper palette, mono font, position middle">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="kw">STILL</span> <span class="">EDITING</span> <span class="muted">IN</span> <span class="">CAPCUT?</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-008</div>
+    <div class="ftitle">Question hook — Still editing in CapCut?</div>
+    <div class="frow"><b>says</b> Still editing in CapCut?</div>
+    <div class="frow"><b>shows</b> Short card, sharp pop-in, 'CapCut' accent. Warm-paper palette, mono font, position middle</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="question hook — how much is a customer actually worth? how much is a customer actually worth? 'worth' accent, 2-line wrap. warm-paper palette, mono font, position lower">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="">HOW</span> <span class="kw">MUCH</span> <span class="muted">IS</span> <span class="muted">A</span> <span class="">CUSTOMER</span> <span class="">ACTUALLY</span> <span class="">WORTH?</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-009</div>
+    <div class="ftitle">Question hook — How much is a customer actually worth?</div>
+    <div class="frow"><b>says</b> How much is a customer actually worth?</div>
+    <div class="frow"><b>shows</b> 'worth' accent, 2-line wrap. Warm-paper palette, mono font, position lower</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="question hook — why do your hooks flop? why do your hooks flop? 'flop' accent, card snaps on the word. warm-paper palette, mono font, position middle">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="">WHY</span> <span class="muted">DO</span> <span class="kw">YOUR</span> <span class="">HOOKS</span> <span class="">FLOP?</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-010</div>
+    <div class="ftitle">Question hook — Why do your hooks flop?</div>
+    <div class="frow"><b>says</b> Why do your hooks flop?</div>
+    <div class="frow"><b>shows</b> 'flop' accent, card snaps on the word. Warm-paper palette, mono font, position middle</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="number hook — 3 mistakes killing your first 3 second... 3 mistakes killing your first 3 seconds. '3' and 'seconds' accent, wraps 2 lines. warm-paper palette, mono font, position lower">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="muted">3</span> <span class="kw">MISTAKES</span> <span class="">KILLING</span> <span class="">YOUR</span> <span class="">FIRST</span> <span class="muted">3</span> <span class="">SECONDS.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-011</div>
+    <div class="ftitle">Number hook — 3 mistakes killing your first 3 second...</div>
+    <div class="frow"><b>says</b> 3 mistakes killing your first 3 seconds.</div>
+    <div class="frow"><b>shows</b> '3' and 'seconds' accent, wraps 2 lines. Warm-paper palette, mono font, position lower</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="number hook — i tried 100 hooks. these 4 won. i tried 100 hooks. these 4 won. '100' and '4' accent. warm-paper palette, mono font, position middle">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="muted">I</span> <span class="kw">TRIED</span> <span class="">100</span> <span class="">HOOKS.</span> <span class="">THESE</span> <span class="muted">4</span> <span class="">WON.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-012</div>
+    <div class="ftitle">Number hook — I tried 100 hooks. These 4 won.</div>
+    <div class="frow"><b>says</b> I tried 100 hooks. These 4 won.</div>
+    <div class="frow"><b>shows</b> '100' and '4' accent. Warm-paper palette, mono font, position middle</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="number hook — one rule. every short over 100k used i... one rule. every short over 100k used it. '100k' accent. warm-paper palette, mono font, position lower">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="">ONE</span> <span class="kw">RULE.</span> <span class="">EVERY</span> <span class="">SHORT</span> <span class="">OVER</span> <span class="">100K</span> <span class="">USED</span> <span class="">IT.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-013</div>
+    <div class="ftitle">Number hook — One rule. Every short over 100k used i...</div>
+    <div class="frow"><b>says</b> One rule. Every short over 100k used it.</div>
+    <div class="frow"><b>shows</b> '100k' accent. Warm-paper palette, mono font, position lower</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="number hook — two hours of editing. now 8 minutes. two hours of editing. now 8 minutes. '8 minutes' accent. warm-paper palette, mono font, position lower">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="">TWO</span> <span class="kw">HOURS</span> <span class="muted">OF</span> <span class="">EDITING.</span> <span class="">NOW</span> <span class="muted">8</span> <span class="">MINUTES.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-014</div>
+    <div class="ftitle">Number hook — Two hours of editing. Now 8 minutes.</div>
+    <div class="frow"><b>says</b> Two hours of editing. Now 8 minutes.</div>
+    <div class="frow"><b>shows</b> '8 minutes' accent. Warm-paper palette, mono font, position lower</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="number hook — 5 seconds decide everything. 5 seconds decide everything. '5 seconds' accent, card pops on the number. warm-paper palette, mono font, position middle">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="muted">5</span> <span class="kw">SECONDS</span> <span class="">DECIDE</span> <span class="">EVERYTHING.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-015</div>
+    <div class="ftitle">Number hook — 5 seconds decide everything.</div>
+    <div class="frow"><b>says</b> 5 seconds decide everything.</div>
+    <div class="frow"><b>shows</b> '5 seconds' accent, card pops on the number. Warm-paper palette, mono font, position middle</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="contradiction hook — post less. grow faster. post less. grow faster. two stacked 2-word cards, both keywords accent. warm-paper palette, mono font, position middle">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="kw">POST</span> <span class="">LESS.</span> <span class="">GROW</span> <span class="">FASTER.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-016</div>
+    <div class="ftitle">Contradiction hook — Post less. Grow faster.</div>
+    <div class="frow"><b>says</b> Post less. Grow faster.</div>
+    <div class="frow"><b>shows</b> Two stacked 2-word cards, both keywords accent. Warm-paper palette, mono font, position middle</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="contradiction hook — the best editor deletes footage. the best editor deletes footage. 'deletes' accent. warm-paper palette, mono font, position middle">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="">THE</span> <span class="kw">BEST</span> <span class="">EDITOR</span> <span class="">DELETES</span> <span class="">FOOTAGE.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-017</div>
+    <div class="ftitle">Contradiction hook — The best editor deletes footage.</div>
+    <div class="frow"><b>says</b> The best editor deletes footage.</div>
+    <div class="frow"><b>shows</b> 'deletes' accent. Warm-paper palette, mono font, position middle</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="contradiction hook — slow growth is a strategy problem. slow growth is a strategy problem. 'strategy' accent, not an effort one — cut ends frame. warm-paper palette, mono font, position lower">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="kw">SLOW</span> <span class="">GROWTH</span> <span class="muted">IS</span> <span class="muted">A</span> <span class="">STRATEGY</span> <span class="">PROBLEM.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-018</div>
+    <div class="ftitle">Contradiction hook — Slow growth is a strategy problem.</div>
+    <div class="frow"><b>says</b> Slow growth is a strategy problem.</div>
+    <div class="frow"><b>shows</b> 'strategy' accent, not an effort one — cut ends frame. Warm-paper palette, mono font, position lower</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="contradiction hook — more followers won't fix this. more followers won't fix this. 'won't' accent. warm-paper palette, mono font, position middle">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="kw">MORE</span> <span class="">FOLLOWERS</span> <span class="">WON'T</span> <span class="">FIX</span> <span class="">THIS.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-019</div>
+    <div class="ftitle">Contradiction hook — More followers won't fix this.</div>
+    <div class="frow"><b>says</b> More followers won't fix this.</div>
+    <div class="frow"><b>shows</b> 'won't' accent. Warm-paper palette, mono font, position middle</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="contradiction hook — you don't need a niche. you need reps. you don't need a niche. you need reps. 'reps' accent, 2-line wrap. warm-paper palette, mono font, position lower">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="">YOU</span> <span class="kw">DON'T</span> <span class="">NEED</span> <span class="muted">A</span> <span class="">NICHE.</span> <span class="">YOU</span> <span class="">NEED</span> <span class="">REPS.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-020</div>
+    <div class="ftitle">Contradiction hook — You don't need a niche. You need reps.</div>
+    <div class="frow"><b>says</b> You don't need a niche. You need reps.</div>
+    <div class="frow"><b>shows</b> 'reps' accent, 2-line wrap. Warm-paper palette, mono font, position lower</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="proof hook — this edit took 8 minutes. this edit took 8 minutes. '8 minutes' accent, subtle push-in throughout. warm-paper palette, mono font, position middle">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="kw">THIS</span> <span class="">EDIT</span> <span class="">TOOK</span> <span class="muted">8</span> <span class="">MINUTES.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-021</div>
+    <div class="ftitle">Proof hook — This edit took 8 minutes.</div>
+    <div class="frow"><b>says</b> This edit took 8 minutes.</div>
+    <div class="frow"><b>shows</b> '8 minutes' accent, subtle push-in throughout. Warm-paper palette, mono font, position middle</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="proof hook — 0 to 10k from one video. 0 to 10k from one video. '10k' accent, number card style. warm-paper palette, mono font, position middle">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="muted">0</span> <span class="muted">TO</span> <span class="">10K</span> <span class="kw">FROM</span> <span class="">ONE</span> <span class="">VIDEO.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-022</div>
+    <div class="ftitle">Proof hook — 0 to 10k from one video.</div>
+    <div class="frow"><b>says</b> 0 to 10k from one video.</div>
+    <div class="frow"><b>shows</b> '10k' accent, number card style. Warm-paper palette, mono font, position middle</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="proof hook — my last short: 92% watched it all. my last short: 92% watched it all. '92%' accent. warm-paper palette, mono font, position lower">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="muted">MY</span> <span class="kw">LAST</span> <span class="">SHORT:</span> <span class="">92%</span> <span class="">WATCHED</span> <span class="muted">IT</span> <span class="">ALL.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-023</div>
+    <div class="ftitle">Proof hook — My last short: 92% watched it all.</div>
+    <div class="frow"><b>says</b> My last short: 92% watched it all.</div>
+    <div class="frow"><b>shows</b> '92%' accent. Warm-paper palette, mono font, position lower</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="proof hook — that's $1,204 from a 40-second clip. that's $1,204 from a 40-second clip. '$1,204' accent, number always accent. warm-paper palette, mono font, position lower">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="kw">THAT'S</span> <span class="">$1,204</span> <span class="">FROM</span> <span class="muted">A</span> <span class="">40-SECOND</span> <span class="">CLIP.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-024</div>
+    <div class="ftitle">Proof hook — That's $1,204 from a 40-second clip.</div>
+    <div class="frow"><b>says</b> That's $1,204 from a 40-second clip.</div>
+    <div class="frow"><b>shows</b> '$1,204' accent, number always accent. Warm-paper palette, mono font, position lower</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="proof hook — same footage. 3x the retention. same footage. 3x the retention. '3x' accent. warm-paper palette, mono font, position middle">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="kw">SAME</span> <span class="">FOOTAGE.</span> <span class="muted">3X</span> <span class="">THE</span> <span class="">RETENTION.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-025</div>
+    <div class="ftitle">Proof hook — Same footage. 3x the retention.</div>
+    <div class="frow"><b>says</b> Same footage. 3x the retention.</div>
+    <div class="frow"><b>shows</b> '3x' accent. Warm-paper palette, mono font, position middle</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="confession hook — i was editing this wrong for 2 years. i was editing this wrong for 2 years. 'wrong' accent, slightly lower third position. warm-paper palette, mono font, position lower">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="muted">I</span> <span class="">WAS</span> <span class="kw">EDITING</span> <span class="">THIS</span> <span class="">WRONG</span> <span class="">FOR</span> <span class="muted">2</span> <span class="">YEARS.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-026</div>
+    <div class="ftitle">Confession hook — I was editing this wrong for 2 years.</div>
+    <div class="frow"><b>says</b> I was editing this wrong for 2 years.</div>
+    <div class="frow"><b>shows</b> 'wrong' accent, slightly lower third position. Warm-paper palette, mono font, position lower</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="confession hook — this almost made me quit. this almost made me quit. 'quit' accent, hold on face a beat longer. warm-paper palette, mono font, position middle">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="kw">THIS</span> <span class="">ALMOST</span> <span class="">MADE</span> <span class="muted">ME</span> <span class="">QUIT.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-027</div>
+    <div class="ftitle">Confession hook — This almost made me quit.</div>
+    <div class="frow"><b>says</b> This almost made me quit.</div>
+    <div class="frow"><b>shows</b> 'quit' accent, hold on face a beat longer. Warm-paper palette, mono font, position middle</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="confession hook — my first video got 200 views. my first video got 200 views. '200 views' accent. warm-paper palette, mono font, position middle">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="muted">MY</span> <span class="kw">FIRST</span> <span class="">VIDEO</span> <span class="">GOT</span> <span class="">200</span> <span class="">VIEWS.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-028</div>
+    <div class="ftitle">Confession hook — My first video got 200 views.</div>
+    <div class="frow"><b>says</b> My first video got 200 views.</div>
+    <div class="frow"><b>shows</b> '200 views' accent. Warm-paper palette, mono font, position middle</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="confession hook — i wasted $400 on a course. i wasted $400 on a course. '$400' accent. warm-paper palette, mono font, position middle">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="muted">I</span> <span class="kw">WASTED</span> <span class="">$400</span> <span class="muted">ON</span> <span class="muted">A</span> <span class="">COURSE.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-029</div>
+    <div class="ftitle">Confession hook — I wasted $400 on a course.</div>
+    <div class="frow"><b>says</b> I wasted $400 on a course.</div>
+    <div class="frow"><b>shows</b> '$400' accent. Warm-paper palette, mono font, position middle</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="confession hook — nobody warned me about this. nobody warned me about this. 'nobody' accent. warm-paper palette, mono font, position middle">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="kw">NOBODY</span> <span class="">WARNED</span> <span class="muted">ME</span> <span class="">ABOUT</span> <span class="">THIS.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-030</div>
+    <div class="ftitle">Confession hook — Nobody warned me about this.</div>
+    <div class="frow"><b>says</b> Nobody warned me about this.</div>
+    <div class="frow"><b>shows</b> 'nobody' accent. Warm-paper palette, mono font, position middle</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="warning hook — stop deleting your drafts. stop deleting your drafts. 'stop' accent, card snaps harder. warm-paper palette, mono font, position middle">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="kw">STOP</span> <span class="">DELETING</span> <span class="">YOUR</span> <span class="">DRAFTS.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-031</div>
+    <div class="ftitle">Warning hook — Stop deleting your drafts.</div>
+    <div class="frow"><b>says</b> Stop deleting your drafts.</div>
+    <div class="frow"><b>shows</b> 'Stop' accent, card snaps harder. Warm-paper palette, mono font, position middle</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="warning hook — don't post before you fix the audio. don't post before you fix the audio. 'audio' accent. warm-paper palette, mono font, position lower">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="kw">DON'T</span> <span class="">POST</span> <span class="">BEFORE</span> <span class="">YOU</span> <span class="">FIX</span> <span class="">THE</span> <span class="">AUDIO.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-032</div>
+    <div class="ftitle">Warning hook — Don't post before you fix the audio.</div>
+    <div class="frow"><b>says</b> Don't post before you fix the audio.</div>
+    <div class="frow"><b>shows</b> 'audio' accent. Warm-paper palette, mono font, position lower</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="warning hook — never hook with a question people don'... never hook with a question people don't care about. 'never' accent, 2-line wrap. warm-paper palette, mono font, position lower">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="kw">NEVER</span> <span class="">HOOK</span> <span class="">WITH</span> <span class="muted">A</span> <span class="">QUESTION</span> <span class="">PEOPLE</span> <span class="">DON'T</span> <span class="">CARE</span> <span class="">ABOUT.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-033</div>
+    <div class="ftitle">Warning hook — Never hook with a question people don'...</div>
+    <div class="frow"><b>says</b> Never hook with a question people don't care about.</div>
+    <div class="frow"><b>shows</b> 'Never' accent, 2-line wrap. Warm-paper palette, mono font, position lower</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="warning hook — this is why your video dies at second ... this is why your video dies at second 5. 'second 5' accent. warm-paper palette, mono font, position lower">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="kw">THIS</span> <span class="muted">IS</span> <span class="">WHY</span> <span class="">YOUR</span> <span class="">VIDEO</span> <span class="">DIES</span> <span class="muted">AT</span> <span class="">SECOND</span> <span class="muted">5.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-034</div>
+    <div class="ftitle">Warning hook — This is why your video dies at second ...</div>
+    <div class="frow"><b>says</b> This is why your video dies at second 5.</div>
+    <div class="frow"><b>shows</b> 'second 5' accent. Warm-paper palette, mono font, position lower</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="warning hook — cut this one word from every script. cut this one word from every script. 'one word' accent. warm-paper palette, mono font, position lower">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="">CUT</span> <span class="kw">THIS</span> <span class="">ONE</span> <span class="">WORD</span> <span class="">FROM</span> <span class="">EVERY</span> <span class="">SCRIPT.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-035</div>
+    <div class="ftitle">Warning hook — Cut this one word from every script.</div>
+    <div class="frow"><b>says</b> Cut this one word from every script.</div>
+    <div class="frow"><b>shows</b> 'one word' accent. Warm-paper palette, mono font, position lower</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="curiosity hook — nobody talks about this enough. nobody talks about this enough. 'nobody' accent, slow push-in 1.00-1.03. warm-paper palette, mono font, position middle">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="kw">NOBODY</span> <span class="">TALKS</span> <span class="">ABOUT</span> <span class="">THIS</span> <span class="">ENOUGH.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-036</div>
+    <div class="ftitle">Curiosity hook — Nobody talks about this enough.</div>
+    <div class="frow"><b>says</b> Nobody talks about this enough.</div>
+    <div class="frow"><b>shows</b> 'nobody' accent, slow push-in 1.00-1.03. Warm-paper palette, mono font, position middle</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="curiosity hook — the edit trick nobody explains. the edit trick nobody explains. 'trick' accent. warm-paper palette, mono font, position middle">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="">THE</span> <span class="kw">EDIT</span> <span class="">TRICK</span> <span class="">NOBODY</span> <span class="">EXPLAINS.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-037</div>
+    <div class="ftitle">Curiosity hook — The edit trick nobody explains.</div>
+    <div class="frow"><b>says</b> The edit trick nobody explains.</div>
+    <div class="frow"><b>shows</b> 'trick' accent. Warm-paper palette, mono font, position middle</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="curiosity hook — there's a reason it feels off. there's a reason it feels off. 'feels off' accent. warm-paper palette, mono font, position middle">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="kw">THERE'S</span> <span class="muted">A</span> <span class="">REASON</span> <span class="muted">IT</span> <span class="">FEELS</span> <span class="">OFF.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-038</div>
+    <div class="ftitle">Curiosity hook — There's a reason it feels off.</div>
+    <div class="frow"><b>says</b> There's a reason it feels off.</div>
+    <div class="frow"><b>shows</b> 'feels off' accent. Warm-paper palette, mono font, position middle</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="curiosity hook — this changed how i edit forever. this changed how i edit forever. 'forever' accent. warm-paper palette, mono font, position middle">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="kw">THIS</span> <span class="">CHANGED</span> <span class="">HOW</span> <span class="muted">I</span> <span class="">EDIT</span> <span class="">FOREVER.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-039</div>
+    <div class="ftitle">Curiosity hook — This changed how I edit forever.</div>
+    <div class="frow"><b>says</b> This changed how I edit forever.</div>
+    <div class="frow"><b>shows</b> 'forever' accent. Warm-paper palette, mono font, position middle</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame a-roll-hook" data-cat="a-roll-hook" data-text="curiosity hook — watch what happens to the text. watch what happens to the text. 'watch' accent, caption itself demonstrates. warm-paper palette, mono font, position middle">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:12px"><span class="kw">WATCH</span> <span class="">WHAT</span> <span class="">HAPPENS</span> <span class="muted">TO</span> <span class="">THE</span> <span class="">TEXT.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">AH-040</div>
+    <div class="ftitle">Curiosity hook — Watch what happens to the text.</div>
+    <div class="frow"><b>says</b> Watch what happens to the text.</div>
+    <div class="frow"><b>shows</b> 'Watch' accent, caption itself demonstrates. Warm-paper palette, mono font, position middle</div>
+    <div class="frow"><b>moves</b> Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word</div>
+    <div class="frow"><b>audio</b> ui-click</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="keyword insert momentum one word at 150px mono over pushed-in blurred a-roll, accent colour. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="bkw" style="font-size:56px">momentum</div><div class="bsub" style="font-size:2px">Keyword insert</div></div></div>
+  <div class="meta">
+    <div class="fid">BR-001</div>
+    <div class="ftitle">Keyword insert</div>
+    <div class="frow"><b>says</b> momentum</div>
+    <div class="frow"><b>shows</b> One word at 150px mono over pushed-in blurred A-roll, accent colour. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> shutter-soft</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="keyword insert subtraction same pattern, word slightly above centre, background 12% blur. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="bkw" style="font-size:56px">subtraction</div><div class="bsub" style="font-size:2px">Keyword insert</div></div></div>
+  <div class="meta">
+    <div class="fid">BR-002</div>
+    <div class="ftitle">Keyword insert</div>
+    <div class="frow"><b>says</b> subtraction</div>
+    <div class="frow"><b>shows</b> Same pattern, word slightly above centre, background 12% blur. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> shutter-soft</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="keyword insert clarity word bottom third, tiny caption above it. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="bkw" style="font-size:56px">clarity</div><div class="bsub" style="font-size:2px">Keyword insert</div></div></div>
+  <div class="meta">
+    <div class="fid">BR-003</div>
+    <div class="ftitle">Keyword insert</div>
+    <div class="frow"><b>says</b> clarity</div>
+    <div class="frow"><b>shows</b> Word bottom third, tiny caption above it. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> shutter-soft</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="keyword insert promise word centred with thin outline version behind it. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="bkw" style="font-size:56px">promise</div><div class="bsub" style="font-size:2px">Keyword insert</div></div></div>
+  <div class="meta">
+    <div class="fid">BR-004</div>
+    <div class="ftitle">Keyword insert</div>
+    <div class="frow"><b>says</b> promise</div>
+    <div class="frow"><b>shows</b> Word centred with thin outline version behind it. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> shutter-soft</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="keyword insert momentum diagonal drift: word slides 40px left while background pushes in. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="bkw" style="font-size:56px">momentum</div><div class="bsub" style="font-size:2px">Keyword insert</div></div></div>
+  <div class="meta">
+    <div class="fid">BR-005</div>
+    <div class="ftitle">Keyword insert</div>
+    <div class="frow"><b>says</b> momentum</div>
+    <div class="frow"><b>shows</b> Diagonal drift: word slides 40px left while background pushes in. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> shutter-soft</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="keyword insert reps word typed on: letters appear over 300ms. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="bkw" style="font-size:56px">reps</div><div class="bsub" style="font-size:2px">Keyword insert</div></div></div>
+  <div class="meta">
+    <div class="fid">BR-006</div>
+    <div class="ftitle">Keyword insert</div>
+    <div class="frow"><b>says</b> reps</div>
+    <div class="frow"><b>shows</b> Word typed on: letters appear over 300ms. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> shutter-soft</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="keyword insert signal word in box, box scales in from 0.9. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="bkw" style="font-size:56px">signal</div><div class="bsub" style="font-size:2px">Keyword insert</div></div></div>
+  <div class="meta">
+    <div class="fid">BR-007</div>
+    <div class="ftitle">Keyword insert</div>
+    <div class="frow"><b>says</b> signal</div>
+    <div class="frow"><b>shows</b> Word in box, box scales in from 0.9. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> shutter-soft</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="keyword insert retention word replaces the face briefly, background dims 20%. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="bkw" style="font-size:56px">retention</div><div class="bsub" style="font-size:2px">Keyword insert</div></div></div>
+  <div class="meta">
+    <div class="fid">BR-008</div>
+    <div class="ftitle">Keyword insert</div>
+    <div class="frow"><b>says</b> retention</div>
+    <div class="frow"><b>shows</b> Word replaces the face briefly, background dims 20%. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> shutter-soft</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="badge 1/5 first: the hook. large '1/' top-right at 15% opacity behind caption. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">First:</span> <span class="">the</span> <span class="">hook.</span></div><div class="badge">1/5</div></div></div>
+  <div class="meta">
+    <div class="fid">BR-009</div>
+    <div class="ftitle">Badge 1/5</div>
+    <div class="frow"><b>says</b> First: the hook.</div>
+    <div class="frow"><b>shows</b> large '1/' top-right at 15% opacity behind caption. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> ui-pop</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="badge 2/5 second: pacing. '2/' badge flips in with ui-tick. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Second:</span> <span class="">pacing.</span></div><div class="badge">2/5</div></div></div>
+  <div class="meta">
+    <div class="fid">BR-010</div>
+    <div class="ftitle">Badge 2/5</div>
+    <div class="frow"><b>says</b> Second: pacing.</div>
+    <div class="frow"><b>shows</b> '2/' badge flips in with ui-tick. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> ui-pop</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="badge 3/5 third: captions. '3/' badge, accent number, muted slash. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Third:</span> <span class="">captions.</span></div><div class="badge">3/5</div></div></div>
+  <div class="meta">
+    <div class="fid">BR-011</div>
+    <div class="ftitle">Badge 3/5</div>
+    <div class="frow"><b>says</b> Third: captions.</div>
+    <div class="frow"><b>shows</b> '3/' badge, accent number, muted slash. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> ui-pop</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="badge 4/5 fourth: sound. '4/' badge. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Fourth:</span> <span class="">sound.</span></div><div class="badge">4/5</div></div></div>
+  <div class="meta">
+    <div class="fid">BR-012</div>
+    <div class="ftitle">Badge 4/5</div>
+    <div class="frow"><b>says</b> Fourth: sound.</div>
+    <div class="frow"><b>shows</b> '4/' badge. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> ui-pop</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="badge 5/5 fifth: export. '5/' badge, badge briefly scales 1.15 then settles. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Fifth:</span> <span class="">export.</span></div><div class="badge">5/5</div></div></div>
+  <div class="meta">
+    <div class="fid">BR-013</div>
+    <div class="ftitle">Badge 5/5</div>
+    <div class="frow"><b>says</b> Fifth: export.</div>
+    <div class="frow"><b>shows</b> '5/' badge, badge briefly scales 1.15 then settles. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> ui-pop</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="progress 25% step one of four. 4px accent bar bottom, 25% filled, ticks forward with the word. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Step</span> <span class="">one</span> <span class="muted">of</span> <span class="">four.</span></div><div class="pbar"><i style="width:25%"></i></div></div></div>
+  <div class="meta">
+    <div class="fid">BR-014</div>
+    <div class="ftitle">Progress 25%</div>
+    <div class="frow"><b>says</b> Step one of four.</div>
+    <div class="frow"><b>shows</b> 4px accent bar bottom, 25% filled, ticks forward with the word. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> swipe</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="progress 50% step two, the important one. bar at 50%, bar moves only on the beat. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Step</span> <span class="">two,</span> <span class="">the</span> <span class="">important</span> <span class="">one.</span></div><div class="pbar"><i style="width:50%"></i></div></div></div>
+  <div class="meta">
+    <div class="fid">BR-015</div>
+    <div class="ftitle">Progress 50%</div>
+    <div class="frow"><b>says</b> Step two, the important one.</div>
+    <div class="frow"><b>shows</b> bar at 50%, bar moves only on the beat. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> swipe</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="progress 75% step three. bar 75%, badge '3/' coincides. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Step</span> <span class="">three.</span></div><div class="pbar"><i style="width:75%"></i></div></div></div>
+  <div class="meta">
+    <div class="fid">BR-016</div>
+    <div class="ftitle">Progress 75%</div>
+    <div class="frow"><b>says</b> Step three.</div>
+    <div class="frow"><b>shows</b> bar 75%, badge '3/' coincides. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> swipe</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="progress 90% last step, watch closely. bar 90%, slows to full. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Last</span> <span class="">step,</span> <span class="">watch</span> <span class="">closely.</span></div><div class="pbar"><i style="width:90%"></i></div></div></div>
+  <div class="meta">
+    <div class="fid">BR-017</div>
+    <div class="ftitle">Progress 90%</div>
+    <div class="frow"><b>says</b> Last step, watch closely.</div>
+    <div class="frow"><b>shows</b> bar 90%, slows to full. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> swipe</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="progress 100% done. that's the loop. bar completes, fades 200ms later. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Done.</span> <span class="">That's</span> <span class="">the</span> <span class="">loop.</span></div><div class="pbar"><i style="width:100%"></i></div></div></div>
+  <div class="meta">
+    <div class="fid">BR-018</div>
+    <div class="ftitle">Progress 100%</div>
+    <div class="frow"><b>says</b> Done. That's the loop.</div>
+    <div class="frow"><b>shows</b> bar completes, fades 200ms later. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> swipe</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="second angle same sentence, camera b. podcast b-cam cropped tighter, caption standard. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Same</span> <span class="">sentence,</span> <span class="">camera</span> <span class="muted">B.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">BR-019</div>
+    <div class="ftitle">Second angle</div>
+    <div class="frow"><b>says</b> Same sentence, camera B.</div>
+    <div class="frow"><b>shows</b> podcast B-cam cropped tighter, caption standard. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> swipe</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="second angle look at the difference. a/b micro-cut: 0.8s on b-cam then back. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Look</span> <span class="muted">at</span> <span class="">the</span> <span class="">difference.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">BR-020</div>
+    <div class="ftitle">Second angle</div>
+    <div class="frow"><b>says</b> Look at the difference.</div>
+    <div class="frow"><b>shows</b> A/B micro-cut: 0.8s on B-cam then back. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> swipe</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="second angle this angle while i explain. b-cam held 3s, subtle 1.02 push. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">This</span> <span class="">angle</span> <span class="">while</span> <span class="muted">I</span> <span class="">explain.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">BR-021</div>
+    <div class="ftitle">Second angle</div>
+    <div class="frow"><b>says</b> This angle while I explain.</div>
+    <div class="frow"><b>shows</b> B-cam held 3s, subtle 1.02 push. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> swipe</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="screen capture here's the timeline in my editor. screen recording inset full-frame, cursor visible. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Here's</span> <span class="">the</span> <span class="">timeline</span> <span class="muted">in</span> <span class="muted">my</span> <span class="">editor.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">BR-022</div>
+    <div class="ftitle">Screen capture</div>
+    <div class="frow"><b>says</b> Here's the timeline in my editor.</div>
+    <div class="frow"><b>shows</b> screen recording inset full-frame, cursor visible. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> swipe</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="screen capture this setting right here. screen capture with accent circle drawn on the setting. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">This</span> <span class="">setting</span> <span class="">right</span> <span class="">here.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">BR-023</div>
+    <div class="ftitle">Screen capture</div>
+    <div class="frow"><b>says</b> This setting right here.</div>
+    <div class="frow"><b>shows</b> screen capture with accent circle drawn on the setting. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> swipe</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="screen capture export preset: exactly this. screen capture, values zoomed 130%, highlighted. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Export</span> <span class="">preset:</span> <span class="">exactly</span> <span class="">this.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">BR-024</div>
+    <div class="ftitle">Screen capture</div>
+    <div class="frow"><b>says</b> Export preset: exactly this.</div>
+    <div class="frow"><b>shows</b> screen capture, values zoomed 130%, highlighted. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> swipe</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="screen capture drag it onto the clip. screen capture, cursor drag moment, whoosh on action. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Drag</span> <span class="muted">it</span> <span class="">onto</span> <span class="">the</span> <span class="">clip.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">BR-025</div>
+    <div class="ftitle">Screen capture</div>
+    <div class="frow"><b>says</b> Drag it onto the clip.</div>
+    <div class="frow"><b>shows</b> screen capture, cursor drag moment, whoosh on action. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> swipe</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="chart frame retention graph, first 3 seconds. line chart overlay, accent line, one number called out. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Retention</span> <span class="">graph,</span> <span class="">first</span> <span class="muted">3</span> <span class="">seconds.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">BR-026</div>
+    <div class="ftitle">Chart frame</div>
+    <div class="frow"><b>says</b> Retention graph, first 3 seconds.</div>
+    <div class="frow"><b>shows</b> line chart overlay, accent line, one number called out. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> swipe</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="chart frame views per post, last 30 days. bar chart overlay, single bar accent. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Views</span> <span class="">per</span> <span class="">post,</span> <span class="">last</span> <span class="muted">30</span> <span class="">days.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">BR-027</div>
+    <div class="ftitle">Chart frame</div>
+    <div class="frow"><b>says</b> Views per post, last 30 days.</div>
+    <div class="frow"><b>shows</b> bar chart overlay, single bar accent. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> swipe</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="chart frame watch this dip. chart with accent annotation at the dip. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Watch</span> <span class="">this</span> <span class="">dip.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">BR-028</div>
+    <div class="ftitle">Chart frame</div>
+    <div class="frow"><b>says</b> Watch this dip.</div>
+    <div class="frow"><b>shows</b> chart with accent annotation at the dip. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> swipe</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="chart frame that's a 40% lift. '40%' huge over chart. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">That's</span> <span class="muted">a</span> <span class="">40%</span> <span class="">lift.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">BR-029</div>
+    <div class="ftitle">Chart frame</div>
+    <div class="frow"><b>says</b> That's a 40% lift.</div>
+    <div class="frow"><b>shows</b> '40%' huge over chart. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> swipe</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="hands closeup writing the script by hand. hands-on-desk insert, shallow depth. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Writing</span> <span class="">the</span> <span class="">script</span> <span class="muted">by</span> <span class="">hand.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">BR-030</div>
+    <div class="ftitle">Hands closeup</div>
+    <div class="frow"><b>says</b> Writing the script by hand.</div>
+    <div class="frow"><b>shows</b> hands-on-desk insert, shallow depth. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> swipe</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="hands closeup old habit i kept. hands typing insert, low angle. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="">Old</span> <span class="kw">habit</span> <span class="muted">I</span> <span class="">kept.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">BR-031</div>
+    <div class="ftitle">Hands closeup</div>
+    <div class="frow"><b>says</b> Old habit I kept.</div>
+    <div class="frow"><b>shows</b> hands typing insert, low angle. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> swipe</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="object insert the notebook where every hook lives. notebook closeup, page turn. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="">The</span> <span class="kw">notebook</span> <span class="">where</span> <span class="">every</span> <span class="">hook</span> <span class="">lives.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">BR-032</div>
+    <div class="ftitle">Object insert</div>
+    <div class="frow"><b>says</b> The notebook where every hook lives.</div>
+    <div class="frow"><b>shows</b> notebook closeup, page turn. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> swipe</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="object insert this lens, that's it. camera on desk, rack focus feel via zoom. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">This</span> <span class="">lens,</span> <span class="">that's</span> <span class="">it.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">BR-033</div>
+    <div class="ftitle">Object insert</div>
+    <div class="frow"><b>says</b> This lens, that's it.</div>
+    <div class="frow"><b>shows</b> camera on desk, rack focus feel via zoom. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> swipe</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="object insert $12 whiteboard beat a $400 app. '$12' accent over whiteboard insert. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="">$12</span> <span class="kw">whiteboard</span> <span class="">beat</span> <span class="muted">a</span> <span class="">$400</span> <span class="">app.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">BR-034</div>
+    <div class="ftitle">Object insert</div>
+    <div class="frow"><b>says</b> $12 whiteboard beat a $400 app.</div>
+    <div class="frow"><b>shows</b> '$12' accent over whiteboard insert. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> swipe</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="zoom detail zoom into the caption itself. a-roll frame zoomed 2x on the caption area. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Zoom</span> <span class="">into</span> <span class="">the</span> <span class="">caption</span> <span class="">itself.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">BR-035</div>
+    <div class="ftitle">Zoom detail</div>
+    <div class="frow"><b>says</b> Zoom into the caption itself.</div>
+    <div class="frow"><b>shows</b> A-roll frame zoomed 2x on the caption area. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> swipe</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="zoom detail see the 60ms pop? that's it. 2x zoom holds on pop moment. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="cap" style="font-size:11px"><span class="">See</span> <span class="">the</span> <span class="kw">60ms</span> <span class="">pop?</span> <span class="">That's</span> <span class="">it.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">BR-036</div>
+    <div class="ftitle">Zoom detail</div>
+    <div class="frow"><b>says</b> See the 60ms pop? That's it.</div>
+    <div class="frow"><b>shows</b> 2x zoom holds on pop moment. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> swipe</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="zoom detail the gap between cards matters. zoom on card-to-card gap. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="cap" style="font-size:11px"><span class="">The</span> <span class="">gap</span> <span class="kw">between</span> <span class="">cards</span> <span class="">matters.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">BR-037</div>
+    <div class="ftitle">Zoom detail</div>
+    <div class="frow"><b>says</b> The gap between cards matters.</div>
+    <div class="frow"><b>shows</b> zoom on card-to-card gap. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> swipe</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="freeze frame freeze right on the cut. hard freeze 1.2s, ui-click, caption 'right here' accent. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="cap" style="font-size:11px"><span class="kw">Freeze</span> <span class="">right</span> <span class="muted">on</span> <span class="">the</span> <span class="">cut.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">BR-038</div>
+    <div class="ftitle">Freeze frame</div>
+    <div class="frow"><b>says</b> Freeze right on the cut.</div>
+    <div class="frow"><b>shows</b> hard freeze 1.2s, ui-click, caption 'right here' accent. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> swipe</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="freeze frame freeze again. feel the rhythm. second freeze, half duration. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Freeze</span> <span class="">again.</span> <span class="">Feel</span> <span class="">the</span> <span class="">rhythm.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">BR-039</div>
+    <div class="ftitle">Freeze frame</div>
+    <div class="frow"><b>says</b> Freeze again. Feel the rhythm.</div>
+    <div class="frow"><b>shows</b> second freeze, half duration. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> swipe</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="freeze frame pause on the mistake. freeze with accent circle drawn on mistake. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Pause</span> <span class="muted">on</span> <span class="">the</span> <span class="">mistake.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">BR-040</div>
+    <div class="ftitle">Freeze frame</div>
+    <div class="frow"><b>says</b> Pause on the mistake.</div>
+    <div class="frow"><b>shows</b> freeze with accent circle drawn on mistake. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> swipe</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="text-over-footage four words is a full card. footage darkened 25%, text carries the frame. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="bkw" style="font-size:56px">Four words is a full card</div><div class="bsub" style="font-size:2px">Text-over-footage</div></div></div>
+  <div class="meta">
+    <div class="fid">BR-041</div>
+    <div class="ftitle">Text-over-footage</div>
+    <div class="frow"><b>says</b> Four words is a full card.</div>
+    <div class="frow"><b>shows</b> footage darkened 25%, text carries the frame. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> shutter-soft</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="text-over-footage numbers beat adjectives. 'numbers' accent. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="bkw" style="font-size:56px">Numbers beat adjectives</div><div class="bsub" style="font-size:2px">Text-over-footage</div></div></div>
+  <div class="meta">
+    <div class="fid">BR-042</div>
+    <div class="ftitle">Text-over-footage</div>
+    <div class="frow"><b>says</b> Numbers beat adjectives.</div>
+    <div class="frow"><b>shows</b> 'Numbers' accent. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> shutter-soft</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="text-over-footage faces beat everything. 'faces' accent, face visible behind text. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="bkw" style="font-size:56px">Faces beat everything</div><div class="bsub" style="font-size:2px">Text-over-footage</div></div></div>
+  <div class="meta">
+    <div class="fid">BR-043</div>
+    <div class="ftitle">Text-over-footage</div>
+    <div class="frow"><b>says</b> Faces beat everything.</div>
+    <div class="frow"><b>shows</b> 'Faces' accent, face visible behind text. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> shutter-soft</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="silhouette frame backlit, just outline. subject as silhouette, caption the only bright element. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="bkw" style="font-size:56px">Backlit, just outline</div><div class="bsub" style="font-size:2px">Silhouette frame</div></div></div>
+  <div class="meta">
+    <div class="fid">BR-044</div>
+    <div class="ftitle">Silhouette frame</div>
+    <div class="frow"><b>says</b> Backlit, just outline.</div>
+    <div class="frow"><b>shows</b> subject as silhouette, caption the only bright element. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> shutter-soft</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="silhouette frame style is what survives subtraction. 'subtraction' accent over silhouette. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="bkw" style="font-size:56px">Style is what survives subtraction</div><div class="bsub" style="font-size:2px">Silhouette frame</div></div></div>
+  <div class="meta">
+    <div class="fid">BR-045</div>
+    <div class="ftitle">Silhouette frame</div>
+    <div class="frow"><b>says</b> Style is what survives subtraction.</div>
+    <div class="frow"><b>shows</b> 'subtraction' accent over silhouette. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> shutter-soft</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="transition bridge okay, part two. bridge frame: keyword '2' huge, 0.8s, into next section. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="bkw" style="font-size:56px">Okay, part two</div><div class="bsub" style="font-size:2px">Transition bridge</div></div></div>
+  <div class="meta">
+    <div class="fid">BR-046</div>
+    <div class="ftitle">Transition bridge</div>
+    <div class="frow"><b>says</b> Okay, part two.</div>
+    <div class="frow"><b>shows</b> bridge frame: keyword '2' huge, 0.8s, into next section. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> shutter-soft</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="transition bridge now the fun part. bridge: 'fun' accent, riser underneath. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="bkw" style="font-size:56px">Now the fun part</div><div class="bsub" style="font-size:2px">Transition bridge</div></div></div>
+  <div class="meta">
+    <div class="fid">BR-047</div>
+    <div class="ftitle">Transition bridge</div>
+    <div class="frow"><b>says</b> Now the fun part.</div>
+    <div class="frow"><b>shows</b> bridge: 'fun' accent, riser underneath. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> shutter-soft</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="transition bridge last one. make it count. bridge: 'last' accent, downer foreshadow. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="bkw" style="font-size:56px">Last one. Make it count</div><div class="bsub" style="font-size:2px">Transition bridge</div></div></div>
+  <div class="meta">
+    <div class="fid">BR-048</div>
+    <div class="ftitle">Transition bridge</div>
+    <div class="frow"><b>says</b> Last one. Make it count.</div>
+    <div class="frow"><b>shows</b> bridge: 'last' accent, downer foreshadow. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> shutter-soft</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="reaction cutaway my face when the render finished. reaction insert 1.5s, no caption. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="muted">My</span> <span class="kw">face</span> <span class="">when</span> <span class="">the</span> <span class="">render</span> <span class="">finished.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">BR-049</div>
+    <div class="ftitle">Reaction cutaway</div>
+    <div class="frow"><b>says</b> My face when the render finished.</div>
+    <div class="frow"><b>shows</b> reaction insert 1.5s, no caption. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> swipe</div>
+  </div>
+</article>
+<article class="frame b-roll" data-cat="b-roll" data-text="reaction cutaway zero reaction. on purpose. 'zero' accent over still insert. talk continues underneath the insert">
+  <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="kw">Zero</span> <span class="">reaction.</span> <span class="muted">On</span> <span class="">purpose.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">BR-050</div>
+    <div class="ftitle">Reaction cutaway</div>
+    <div class="frow"><b>says</b> Zero reaction. On purpose.</div>
+    <div class="frow"><b>shows</b> 'Zero' accent over still insert. Talk continues underneath the insert</div>
+    <div class="frow"><b>moves</b> Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade</div>
+    <div class="frow"><b>audio</b> swipe</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs statement — the flip subtraction is the strategy. paper bg, 110px mono centred, 'subtraction' accent. full warm-paper background, no footage">
+  <div class="phone"><div class="stage"><div class="cap" style="font-size:20px"><span class="kw">SUBTRACTION</span> <span class="muted">IS</span> <span class="">THE</span> <span class="">STRATEGY.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">FS-001</div>
+    <div class="ftitle">FS statement — The flip</div>
+    <div class="frow"><b>says</b> Subtraction is the strategy.</div>
+    <div class="frow"><b>shows</b> Paper bg, 110px mono centred, 'Subtraction' accent. Full warm-paper background, no footage</div>
+    <div class="frow"><b>moves</b> Riser in (0.8s pre-roll), impact on reveal, 1.00-1.06 zoom across hold, whoosh out</div>
+    <div class="frow"><b>audio</b> riser-short · impact-punchy</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs statement — the flip attention is earned in cuts. 'cuts' accent, slight zoom-in. full warm-paper background, no footage">
+  <div class="phone"><div class="stage"><div class="cap" style="font-size:20px"><span class="kw">ATTENTION</span> <span class="muted">IS</span> <span class="">EARNED</span> <span class="muted">IN</span> <span class="">CUTS.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">FS-002</div>
+    <div class="ftitle">FS statement — The flip</div>
+    <div class="frow"><b>says</b> Attention is earned in cuts.</div>
+    <div class="frow"><b>shows</b> 'cuts' accent, slight zoom-in. Full warm-paper background, no footage</div>
+    <div class="frow"><b>moves</b> Riser in (0.8s pre-roll), impact on reveal, 1.00-1.06 zoom across hold, whoosh out</div>
+    <div class="frow"><b>audio</b> riser-short · impact-punchy</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs statement — the thesis momentum over beauty. two words two lines, both accent on activation. full warm-paper background, no footage">
+  <div class="phone"><div class="stage"><div class="cap" style="font-size:20px"><span class="kw">MOMENTUM</span> <span class="">OVER</span> <span class="">BEAUTY.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">FS-003</div>
+    <div class="ftitle">FS statement — The thesis</div>
+    <div class="frow"><b>says</b> Momentum over beauty.</div>
+    <div class="frow"><b>shows</b> two words two lines, both accent on activation. Full warm-paper background, no footage</div>
+    <div class="frow"><b>moves</b> Riser in (0.8s pre-roll), impact on reveal, 1.00-1.06 zoom across hold, whoosh out</div>
+    <div class="frow"><b>audio</b> riser-short · impact-punchy</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs statement — the thesis the edit is the content. 'is the content' accent. full warm-paper background, no footage">
+  <div class="phone"><div class="stage"><div class="cap" style="font-size:20px"><span class="">THE</span> <span class="kw">EDIT</span> <span class="muted">IS</span> <span class="">THE</span> <span class="">CONTENT.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">FS-004</div>
+    <div class="ftitle">FS statement — The thesis</div>
+    <div class="frow"><b>says</b> The edit is the content.</div>
+    <div class="frow"><b>shows</b> 'is the content' accent. Full warm-paper background, no footage</div>
+    <div class="frow"><b>moves</b> Riser in (0.8s pre-roll), impact on reveal, 1.00-1.06 zoom across hold, whoosh out</div>
+    <div class="frow"><b>audio</b> riser-short · impact-punchy</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs statement — the rule fix audio before anything. 'before anything' accent. full warm-paper background, no footage">
+  <div class="phone"><div class="stage"><div class="cap" style="font-size:20px"><span class="">FIX</span> <span class="kw">AUDIO</span> <span class="">BEFORE</span> <span class="">ANYTHING.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">FS-005</div>
+    <div class="ftitle">FS statement — The rule</div>
+    <div class="frow"><b>says</b> Fix audio before anything.</div>
+    <div class="frow"><b>shows</b> 'before anything' accent. Full warm-paper background, no footage</div>
+    <div class="frow"><b>moves</b> Riser in (0.8s pre-roll), impact on reveal, 1.00-1.06 zoom across hold, whoosh out</div>
+    <div class="frow"><b>audio</b> riser-short · impact-punchy</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs statement — the rule one idea per scene. 'one' accent. full warm-paper background, no footage">
+  <div class="phone"><div class="stage"><div class="cap" style="font-size:20px"><span class="">ONE</span> <span class="kw">IDEA</span> <span class="">PER</span> <span class="">SCENE.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">FS-006</div>
+    <div class="ftitle">FS statement — The rule</div>
+    <div class="frow"><b>says</b> One idea per scene.</div>
+    <div class="frow"><b>shows</b> 'One' accent. Full warm-paper background, no footage</div>
+    <div class="frow"><b>moves</b> Riser in (0.8s pre-roll), impact on reveal, 1.00-1.06 zoom across hold, whoosh out</div>
+    <div class="frow"><b>audio</b> riser-short · impact-punchy</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs statement — the hard truth nobody owes you attention. 'owes' accent. full warm-paper background, no footage">
+  <div class="phone"><div class="stage"><div class="cap" style="font-size:20px"><span class="kw">NOBODY</span> <span class="">OWES</span> <span class="">YOU</span> <span class="">ATTENTION.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">FS-007</div>
+    <div class="ftitle">FS statement — The hard truth</div>
+    <div class="frow"><b>says</b> Nobody owes you attention.</div>
+    <div class="frow"><b>shows</b> 'owes' accent. Full warm-paper background, no footage</div>
+    <div class="frow"><b>moves</b> Riser in (0.8s pre-roll), impact on reveal, 1.00-1.06 zoom across hold, whoosh out</div>
+    <div class="frow"><b>audio</b> riser-short · impact-punchy</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs statement — the hard truth your first 3 seconds are the video. '3 seconds' accent, stat-adjacent styling. full warm-paper background, no footage">
+  <div class="phone"><div class="stage"><div class="cap" style="font-size:20px"><span class="kw">YOUR</span> <span class="">FIRST</span> <span class="muted">3</span> <span class="">SECONDS</span> <span class="">ARE</span> <span class="">THE</span> <span class="">VIDEO.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">FS-008</div>
+    <div class="ftitle">FS statement — The hard truth</div>
+    <div class="frow"><b>says</b> Your first 3 seconds are the video.</div>
+    <div class="frow"><b>shows</b> '3 seconds' accent, stat-adjacent styling. Full warm-paper background, no footage</div>
+    <div class="frow"><b>moves</b> Riser in (0.8s pre-roll), impact on reveal, 1.00-1.06 zoom across hold, whoosh out</div>
+    <div class="frow"><b>audio</b> riser-short · impact-punchy</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs statement — the promise master this and nothing else matters. 'master this' accent. full warm-paper background, no footage">
+  <div class="phone"><div class="stage"><div class="cap" style="font-size:20px"><span class="kw">MASTER</span> <span class="">THIS</span> <span class="">AND</span> <span class="">NOTHING</span> <span class="">ELSE</span> <span class="">MATTERS.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">FS-009</div>
+    <div class="ftitle">FS statement — The promise</div>
+    <div class="frow"><b>says</b> Master this and nothing else matters.</div>
+    <div class="frow"><b>shows</b> 'Master this' accent. Full warm-paper background, no footage</div>
+    <div class="frow"><b>moves</b> Riser in (0.8s pre-roll), impact on reveal, 1.00-1.06 zoom across hold, whoosh out</div>
+    <div class="frow"><b>audio</b> riser-short · impact-punchy</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs statement — the promise do this for 30 days. '30 days' accent. full warm-paper background, no footage">
+  <div class="phone"><div class="stage"><div class="cap" style="font-size:20px"><span class="muted">DO</span> <span class="kw">THIS</span> <span class="">FOR</span> <span class="muted">30</span> <span class="">DAYS.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">FS-010</div>
+    <div class="ftitle">FS statement — The promise</div>
+    <div class="frow"><b>says</b> Do this for 30 days.</div>
+    <div class="frow"><b>shows</b> '30 days' accent. Full warm-paper background, no footage</div>
+    <div class="frow"><b>moves</b> Riser in (0.8s pre-roll), impact on reveal, 1.00-1.06 zoom across hold, whoosh out</div>
+    <div class="frow"><b>audio</b> riser-short · impact-punchy</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs statement — the close ship it before it's perfect. 'ship it' accent. full warm-paper background, no footage">
+  <div class="phone"><div class="stage"><div class="cap" style="font-size:20px"><span class="kw">SHIP</span> <span class="muted">IT</span> <span class="">BEFORE</span> <span class="">IT'S</span> <span class="">PERFECT.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">FS-011</div>
+    <div class="ftitle">FS statement — The close</div>
+    <div class="frow"><b>says</b> Ship it before it's perfect.</div>
+    <div class="frow"><b>shows</b> 'Ship it' accent. Full warm-paper background, no footage</div>
+    <div class="frow"><b>moves</b> Riser in (0.8s pre-roll), impact on reveal, 1.00-1.06 zoom across hold, whoosh out</div>
+    <div class="frow"><b>audio</b> riser-short · impact-punchy</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs statement — the close done beats perfect. every time. 'done' accent, 'every time' muted. full warm-paper background, no footage">
+  <div class="phone"><div class="stage"><div class="cap" style="font-size:20px"><span class="kw">DONE</span> <span class="">BEATS</span> <span class="">PERFECT.</span> <span class="">EVERY</span> <span class="">TIME.</span></div></div></div>
+  <div class="meta">
+    <div class="fid">FS-012</div>
+    <div class="ftitle">FS statement — The close</div>
+    <div class="frow"><b>says</b> Done beats perfect. Every time.</div>
+    <div class="frow"><b>shows</b> 'Done' accent, 'Every time' muted. Full warm-paper background, no footage</div>
+    <div class="frow"><b>moves</b> Riser in (0.8s pre-roll), impact on reveal, 1.00-1.06 zoom across hold, whoosh out</div>
+    <div class="frow"><b>audio</b> riser-short · impact-punchy</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs question — open curiosity what actually keeps people watching? 'keeps people' accent. paper background, question mark accent">
+  <div class="phone"><div class="stage"><div class="cap" style="font-size:19px"><span class="kw">WHAT</span> <span class="">ACTUALLY</span> <span class="">KEEPS</span> <span class="">PEOPLE</span> <span class="">WATCHING?</span></div></div></div>
+  <div class="meta">
+    <div class="fid">FS-013</div>
+    <div class="ftitle">FS question — Open curiosity</div>
+    <div class="frow"><b>says</b> What actually keeps people watching?</div>
+    <div class="frow"><b>shows</b> 'keeps people' accent. Paper background, question mark accent</div>
+    <div class="frow"><b>moves</b> Riser in, softer impact, zoom-in; exits back to A-roll with whoosh</div>
+    <div class="frow"><b>audio</b> riser-short · impact-punchy</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs question — open curiosity why do your best ideas flop? 'flop' accent. paper background, question mark accent">
+  <div class="phone"><div class="stage"><div class="cap" style="font-size:19px"><span class="">WHY</span> <span class="muted">DO</span> <span class="kw">YOUR</span> <span class="">BEST</span> <span class="">IDEAS</span> <span class="">FLOP?</span></div></div></div>
+  <div class="meta">
+    <div class="fid">FS-014</div>
+    <div class="ftitle">FS question — Open curiosity</div>
+    <div class="frow"><b>says</b> Why do your best ideas flop?</div>
+    <div class="frow"><b>shows</b> 'flop' accent. Paper background, question mark accent</div>
+    <div class="frow"><b>moves</b> Riser in, softer impact, zoom-in; exits back to A-roll with whoosh</div>
+    <div class="frow"><b>audio</b> riser-short · impact-punchy</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs question — direct question how long is your average hold? 'hold' accent. paper background, question mark accent">
+  <div class="phone"><div class="stage"><div class="cap" style="font-size:19px"><span class="">HOW</span> <span class="kw">LONG</span> <span class="muted">IS</span> <span class="">YOUR</span> <span class="">AVERAGE</span> <span class="">HOLD?</span></div></div></div>
+  <div class="meta">
+    <div class="fid">FS-015</div>
+    <div class="ftitle">FS question — Direct question</div>
+    <div class="frow"><b>says</b> How long is your average hold?</div>
+    <div class="frow"><b>shows</b> 'hold' accent. Paper background, question mark accent</div>
+    <div class="frow"><b>moves</b> Riser in, softer impact, zoom-in; exits back to A-roll with whoosh</div>
+    <div class="frow"><b>audio</b> riser-short · impact-punchy</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs question — direct question when did you last cut a whole sentence? 'whole sentence' accent. paper background, question mark accent">
+  <div class="phone"><div class="stage"><div class="cap" style="font-size:19px"><span class="kw">WHEN</span> <span class="">DID</span> <span class="">YOU</span> <span class="">LAST</span> <span class="">CUT</span> <span class="muted">A</span> <span class="">WHOLE</span> <span class="">SENTENCE?</span></div></div></div>
+  <div class="meta">
+    <div class="fid">FS-016</div>
+    <div class="ftitle">FS question — Direct question</div>
+    <div class="frow"><b>says</b> When did you last cut a whole sentence?</div>
+    <div class="frow"><b>shows</b> 'whole sentence' accent. Paper background, question mark accent</div>
+    <div class="frow"><b>moves</b> Riser in, softer impact, zoom-in; exits back to A-roll with whoosh</div>
+    <div class="frow"><b>audio</b> riser-short · impact-punchy</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs question — rhetorical sound design, or just noise? 'noise' accent. paper background, question mark accent">
+  <div class="phone"><div class="stage"><div class="cap" style="font-size:19px"><span class="kw">SOUND</span> <span class="">DESIGN,</span> <span class="muted">OR</span> <span class="">JUST</span> <span class="">NOISE?</span></div></div></div>
+  <div class="meta">
+    <div class="fid">FS-017</div>
+    <div class="ftitle">FS question — Rhetorical</div>
+    <div class="frow"><b>says</b> Sound design, or just noise?</div>
+    <div class="frow"><b>shows</b> 'noise' accent. Paper background, question mark accent</div>
+    <div class="frow"><b>moves</b> Riser in, softer impact, zoom-in; exits back to A-roll with whoosh</div>
+    <div class="frow"><b>audio</b> riser-short · impact-punchy</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs question — rhetorical hook, or just a start? 'hook' accent. paper background, question mark accent">
+  <div class="phone"><div class="stage"><div class="cap" style="font-size:19px"><span class="kw">HOOK,</span> <span class="muted">OR</span> <span class="">JUST</span> <span class="muted">A</span> <span class="">START?</span></div></div></div>
+  <div class="meta">
+    <div class="fid">FS-018</div>
+    <div class="ftitle">FS question — Rhetorical</div>
+    <div class="frow"><b>says</b> Hook, or just a start?</div>
+    <div class="frow"><b>shows</b> 'Hook' accent. Paper background, question mark accent</div>
+    <div class="frow"><b>moves</b> Riser in, softer impact, zoom-in; exits back to A-roll with whoosh</div>
+    <div class="frow"><b>audio</b> riser-short · impact-punchy</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs question — challenge could you cut this video in half? 'half' accent. paper background, question mark accent">
+  <div class="phone"><div class="stage"><div class="cap" style="font-size:19px"><span class="kw">COULD</span> <span class="">YOU</span> <span class="">CUT</span> <span class="">THIS</span> <span class="">VIDEO</span> <span class="muted">IN</span> <span class="">HALF?</span></div></div></div>
+  <div class="meta">
+    <div class="fid">FS-019</div>
+    <div class="ftitle">FS question — Challenge</div>
+    <div class="frow"><b>says</b> Could you cut this video in half?</div>
+    <div class="frow"><b>shows</b> 'half' accent. Paper background, question mark accent</div>
+    <div class="frow"><b>moves</b> Riser in, softer impact, zoom-in; exits back to A-roll with whoosh</div>
+    <div class="frow"><b>audio</b> riser-short · impact-punchy</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs question — challenge what would you delete first? 'delete' accent. paper background, question mark accent">
+  <div class="phone"><div class="stage"><div class="cap" style="font-size:19px"><span class="kw">WHAT</span> <span class="">WOULD</span> <span class="">YOU</span> <span class="">DELETE</span> <span class="">FIRST?</span></div></div></div>
+  <div class="meta">
+    <div class="fid">FS-020</div>
+    <div class="ftitle">FS question — Challenge</div>
+    <div class="frow"><b>says</b> What would you delete first?</div>
+    <div class="frow"><b>shows</b> 'delete' accent. Paper background, question mark accent</div>
+    <div class="frow"><b>moves</b> Riser in, softer impact, zoom-in; exits back to A-roll with whoosh</div>
+    <div class="frow"><b>audio</b> riser-short · impact-punchy</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs list — list intro 3 fixes. 8 minutes. '3' at 200px accent, fixes and minutes small. number rendered 200px accent">
+  <div class="phone"><div class="stage"><div class="huge" style="font-size:15px">3</div><div class="qual" style="font-size:13px">fixes. 8 minutes</div></div></div>
+  <div class="meta">
+    <div class="fid">FS-021</div>
+    <div class="ftitle">FS list — List intro</div>
+    <div class="frow"><b>says</b> 3 fixes. 8 minutes.</div>
+    <div class="frow"><b>shows</b> '3' at 200px accent, fixes and minutes small. Number rendered 200px accent</div>
+    <div class="frow"><b>moves</b> ui-tick on entry if item; riser+impact if intro; items stack in 200ms apart</div>
+    <div class="frow"><b>audio</b> riser-short · impact-punchy</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs list — list intro 4 rules for every short. '4' huge, 'rules' keyword accent. number rendered 200px accent">
+  <div class="phone"><div class="stage"><div class="huge" style="font-size:15px">4</div><div class="qual" style="font-size:13px">rules for every short</div></div></div>
+  <div class="meta">
+    <div class="fid">FS-022</div>
+    <div class="ftitle">FS list — List intro</div>
+    <div class="frow"><b>says</b> 4 rules for every short.</div>
+    <div class="frow"><b>shows</b> '4' huge, 'rules' keyword accent. Number rendered 200px accent</div>
+    <div class="frow"><b>moves</b> ui-tick on entry if item; riser+impact if intro; items stack in 200ms apart</div>
+    <div class="frow"><b>audio</b> riser-short · impact-punchy</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs list — list intro two rules. that's the system. 'two' huge, stacked. number rendered 200px accent">
+  <div class="phone"><div class="stage"><div class="huge" style="font-size:15px">Two</div><div class="qual" style="font-size:13px">rules. That's the system</div></div></div>
+  <div class="meta">
+    <div class="fid">FS-023</div>
+    <div class="ftitle">FS list — List intro</div>
+    <div class="frow"><b>says</b> Two rules. That's the system.</div>
+    <div class="frow"><b>shows</b> 'Two' huge, stacked. Number rendered 200px accent</div>
+    <div class="frow"><b>moves</b> ui-tick on entry if item; riser+impact if intro; items stack in 200ms apart</div>
+    <div class="frow"><b>audio</b> riser-short · impact-punchy</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs list — list intro 5 edits you can do today. '5' huge, 'today' accent. number rendered 200px accent">
+  <div class="phone"><div class="stage"><div class="huge" style="font-size:15px">5</div><div class="qual" style="font-size:13px">edits you can do today</div></div></div>
+  <div class="meta">
+    <div class="fid">FS-024</div>
+    <div class="ftitle">FS list — List intro</div>
+    <div class="frow"><b>says</b> 5 edits you can do today.</div>
+    <div class="frow"><b>shows</b> '5' huge, 'today' accent. Number rendered 200px accent</div>
+    <div class="frow"><b>moves</b> ui-tick on entry if item; riser+impact if intro; items stack in 200ms apart</div>
+    <div class="frow"><b>audio</b> riser-short · impact-punchy</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs list — list item 1. cut the pauses. item number accent, rest ink, enters with ui-tick. number rendered 200px accent">
+  <div class="phone"><div class="stage"><div class="huge" style="font-size:15px">1</div><div class="qual" style="font-size:13px">Cut the pauses</div></div></div>
+  <div class="meta">
+    <div class="fid">FS-025</div>
+    <div class="ftitle">FS list — List item</div>
+    <div class="frow"><b>says</b> 1. Cut the pauses.</div>
+    <div class="frow"><b>shows</b> item number accent, rest ink, enters with ui-tick. Number rendered 200px accent</div>
+    <div class="frow"><b>moves</b> ui-tick on entry if item; riser+impact if intro; items stack in 200ms apart</div>
+    <div class="frow"><b>audio</b> ui-tick · impact-punchy</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs list — list item 2. tighten every gap. '2.' accent, 300ms tick on entry. number rendered 200px accent">
+  <div class="phone"><div class="stage"><div class="huge" style="font-size:15px">2</div><div class="qual" style="font-size:13px">Tighten every gap</div></div></div>
+  <div class="meta">
+    <div class="fid">FS-026</div>
+    <div class="ftitle">FS list — List item</div>
+    <div class="frow"><b>says</b> 2. Tighten every gap.</div>
+    <div class="frow"><b>shows</b> '2.' accent, 300ms tick on entry. Number rendered 200px accent</div>
+    <div class="frow"><b>moves</b> ui-tick on entry if item; riser+impact if intro; items stack in 200ms apart</div>
+    <div class="frow"><b>audio</b> ui-tick · impact-punchy</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs list — list item 3. captions on everything. '3.' accent. number rendered 200px accent">
+  <div class="phone"><div class="stage"><div class="huge" style="font-size:15px">3</div><div class="qual" style="font-size:13px">Captions on everything</div></div></div>
+  <div class="meta">
+    <div class="fid">FS-027</div>
+    <div class="ftitle">FS list — List item</div>
+    <div class="frow"><b>says</b> 3. Captions on everything.</div>
+    <div class="frow"><b>shows</b> '3.' accent. Number rendered 200px accent</div>
+    <div class="frow"><b>moves</b> ui-tick on entry if item; riser+impact if intro; items stack in 200ms apart</div>
+    <div class="frow"><b>audio</b> ui-tick · impact-punchy</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs list — list item 4. sound quiet, cuts loud. '4.' accent, 'quiet' and 'loud' contrast accent. number rendered 200px accent">
+  <div class="phone"><div class="stage"><div class="huge" style="font-size:15px">4</div><div class="qual" style="font-size:13px">Sound quiet, cuts loud</div></div></div>
+  <div class="meta">
+    <div class="fid">FS-028</div>
+    <div class="ftitle">FS list — List item</div>
+    <div class="frow"><b>says</b> 4. Sound quiet, cuts loud.</div>
+    <div class="frow"><b>shows</b> '4.' accent, 'quiet' and 'loud' contrast accent. Number rendered 200px accent</div>
+    <div class="frow"><b>moves</b> ui-tick on entry if item; riser+impact if intro; items stack in 200ms apart</div>
+    <div class="frow"><b>audio</b> ui-tick · impact-punchy</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs stat — revenue stat $1,204 from one 40-second clip. '$1,204' at 240px, qualifier 40px below. number 240px, qualifier 40px">
+  <div class="phone"><div class="stage"><div class="huge" style="font-size:45px">$1204</div></div></div>
+  <div class="meta">
+    <div class="fid">FS-029</div>
+    <div class="ftitle">FS stat — Revenue stat</div>
+    <div class="frow"><b>says</b> $1,204 from one 40-second clip.</div>
+    <div class="frow"><b>shows</b> '$1,204' at 240px, qualifier 40px below. Number 240px, qualifier 40px</div>
+    <div class="frow"><b>moves</b> riser-long in, impact-deep on reveal, hold 2.2s, whoosh out</div>
+    <div class="frow"><b>audio</b> riser-long · impact-deep</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs stat — revenue stat 12 videos. $8,300. '$8,300' huge. number 240px, qualifier 40px">
+  <div class="phone"><div class="stage"><div class="huge" style="font-size:45px">12</div><div class="qual" style="font-size:13px">videos. $8,300</div></div></div>
+  <div class="meta">
+    <div class="fid">FS-030</div>
+    <div class="ftitle">FS stat — Revenue stat</div>
+    <div class="frow"><b>says</b> 12 videos. $8,300.</div>
+    <div class="frow"><b>shows</b> '$8,300' huge. Number 240px, qualifier 40px</div>
+    <div class="frow"><b>moves</b> riser-long in, impact-deep on reveal, hold 2.2s, whoosh out</div>
+    <div class="frow"><b>audio</b> riser-long · impact-deep</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs stat — growth stat 0 to 10,000 in 60 days. '10,000' huge, '60 days' qualifier. number 240px, qualifier 40px">
+  <div class="phone"><div class="stage"><div class="huge" style="font-size:45px">0</div><div class="qual" style="font-size:13px">to 10,000 in 60 days</div></div></div>
+  <div class="meta">
+    <div class="fid">FS-031</div>
+    <div class="ftitle">FS stat — Growth stat</div>
+    <div class="frow"><b>says</b> 0 to 10,000 in 60 days.</div>
+    <div class="frow"><b>shows</b> '10,000' huge, '60 days' qualifier. Number 240px, qualifier 40px</div>
+    <div class="frow"><b>moves</b> riser-long in, impact-deep on reveal, hold 2.2s, whoosh out</div>
+    <div class="frow"><b>audio</b> riser-long · impact-deep</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs stat — growth stat +212% watch-through. '+212%' huge, sign accent. number 240px, qualifier 40px">
+  <div class="phone"><div class="stage"><div class="huge" style="font-size:45px">+212%</div><div class="qual" style="font-size:13px">watch-through</div></div></div>
+  <div class="meta">
+    <div class="fid">FS-032</div>
+    <div class="ftitle">FS stat — Growth stat</div>
+    <div class="frow"><b>says</b> +212% watch-through.</div>
+    <div class="frow"><b>shows</b> '+212%' huge, sign accent. Number 240px, qualifier 40px</div>
+    <div class="frow"><b>moves</b> riser-long in, impact-deep on reveal, hold 2.2s, whoosh out</div>
+    <div class="frow"><b>audio</b> riser-long · impact-deep</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs stat — time stat 8 minutes instead of 2 hours. '8 minutes' huge, '2 hours' struck-through muted. number 240px, qualifier 40px">
+  <div class="phone"><div class="stage"><div class="huge" style="font-size:45px">8</div><div class="qual" style="font-size:13px">minutes instead of 2 hours</div></div></div>
+  <div class="meta">
+    <div class="fid">FS-033</div>
+    <div class="ftitle">FS stat — Time stat</div>
+    <div class="frow"><b>says</b> 8 minutes instead of 2 hours.</div>
+    <div class="frow"><b>shows</b> '8 minutes' huge, '2 hours' struck-through muted. Number 240px, qualifier 40px</div>
+    <div class="frow"><b>moves</b> riser-long in, impact-deep on reveal, hold 2.2s, whoosh out</div>
+    <div class="frow"><b>audio</b> riser-long · impact-deep</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs stat — time stat 45 seconds. 4 takes. '45 seconds' huge. number 240px, qualifier 40px">
+  <div class="phone"><div class="stage"><div class="huge" style="font-size:45px">45</div><div class="qual" style="font-size:13px">seconds. 4 takes</div></div></div>
+  <div class="meta">
+    <div class="fid">FS-034</div>
+    <div class="ftitle">FS stat — Time stat</div>
+    <div class="frow"><b>says</b> 45 seconds. 4 takes.</div>
+    <div class="frow"><b>shows</b> '45 seconds' huge. Number 240px, qualifier 40px</div>
+    <div class="frow"><b>moves</b> riser-long in, impact-deep on reveal, hold 2.2s, whoosh out</div>
+    <div class="frow"><b>audio</b> riser-long · impact-deep</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs stat — retention stat 92% watched to the end. '92%' huge, qualifier below. number 240px, qualifier 40px">
+  <div class="phone"><div class="stage"><div class="huge" style="font-size:45px">92%</div><div class="qual" style="font-size:13px">watched to the end</div></div></div>
+  <div class="meta">
+    <div class="fid">FS-035</div>
+    <div class="ftitle">FS stat — Retention stat</div>
+    <div class="frow"><b>says</b> 92% watched to the end.</div>
+    <div class="frow"><b>shows</b> '92%' huge, qualifier below. Number 240px, qualifier 40px</div>
+    <div class="frow"><b>moves</b> riser-long in, impact-deep on reveal, hold 2.2s, whoosh out</div>
+    <div class="frow"><b>audio</b> riser-long · impact-deep</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs stat — retention stat 70%+ is a working hook. '70%+' huge. number 240px, qualifier 40px">
+  <div class="phone"><div class="stage"><div class="huge" style="font-size:45px">70%+</div><div class="qual" style="font-size:13px">is a working hook</div></div></div>
+  <div class="meta">
+    <div class="fid">FS-036</div>
+    <div class="ftitle">FS stat — Retention stat</div>
+    <div class="frow"><b>says</b> 70%+ is a working hook.</div>
+    <div class="frow"><b>shows</b> '70%+' huge. Number 240px, qualifier 40px</div>
+    <div class="frow"><b>moves</b> riser-long in, impact-deep on reveal, hold 2.2s, whoosh out</div>
+    <div class="frow"><b>audio</b> riser-long · impact-deep</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs stat — count stat 24 cuts in 38 seconds. '24' huge, 'in 38 seconds' qualifier. number 240px, qualifier 40px">
+  <div class="phone"><div class="stage"><div class="huge" style="font-size:45px">24</div><div class="qual" style="font-size:13px">cuts in 38 seconds</div></div></div>
+  <div class="meta">
+    <div class="fid">FS-037</div>
+    <div class="ftitle">FS stat — Count stat</div>
+    <div class="frow"><b>says</b> 24 cuts in 38 seconds.</div>
+    <div class="frow"><b>shows</b> '24' huge, 'in 38 seconds' qualifier. Number 240px, qualifier 40px</div>
+    <div class="frow"><b>moves</b> riser-long in, impact-deep on reveal, hold 2.2s, whoosh out</div>
+    <div class="frow"><b>audio</b> riser-long · impact-deep</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs stat — count stat 1 idea. 0 wasted seconds. '1' and '0' huge, stacked. number 240px, qualifier 40px">
+  <div class="phone"><div class="stage"><div class="huge" style="font-size:45px">1</div><div class="qual" style="font-size:13px">idea. 0 wasted seconds</div></div></div>
+  <div class="meta">
+    <div class="fid">FS-038</div>
+    <div class="ftitle">FS stat — Count stat</div>
+    <div class="frow"><b>says</b> 1 idea. 0 wasted seconds.</div>
+    <div class="frow"><b>shows</b> '1' and '0' huge, stacked. Number 240px, qualifier 40px</div>
+    <div class="frow"><b>moves</b> riser-long in, impact-deep on reveal, hold 2.2s, whoosh out</div>
+    <div class="frow"><b>audio</b> riser-long · impact-deep</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs quote — self quote “cut it. if it hurts, cut twice.” quote line centred, em-dash 'me, every edit' below. serif-feel weight, attribution 32px muted">
+  <div class="phone"><div class="stage"><div class="cap" style="font-size:15px"><span class="kw">“Cut</span> <span class="">it.</span> <span class="muted">If</span> <span class="muted">it</span> <span class="">hurts,</span> <span class="">cut</span> <span class="">twice.”</span></div><div class="qual" style="font-size:9px">— attribution</div></div></div>
+  <div class="meta">
+    <div class="fid">FS-039</div>
+    <div class="ftitle">FS quote — Self quote</div>
+    <div class="frow"><b>says</b> “Cut it. If it hurts, cut twice.”</div>
+    <div class="frow"><b>shows</b> quote line centred, em-dash 'me, every edit' below. Serif-feel weight, attribution 32px muted</div>
+    <div class="frow"><b>moves</b> soft riser, gentle impact-sub, slow zoom 1.00-1.04</div>
+    <div class="frow"><b>audio</b> riser-short · impact-sub</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs quote — self quote “the pause is never just a pause.” quote with attribution '— notes to self'. serif-feel weight, attribution 32px muted">
+  <div class="phone"><div class="stage"><div class="cap" style="font-size:15px"><span class="kw">“The</span> <span class="">pause</span> <span class="muted">is</span> <span class="">never</span> <span class="">just</span> <span class="muted">a</span> <span class="">pause.”</span></div><div class="qual" style="font-size:9px">— attribution</div></div></div>
+  <div class="meta">
+    <div class="fid">FS-040</div>
+    <div class="ftitle">FS quote — Self quote</div>
+    <div class="frow"><b>says</b> “The pause is never just a pause.”</div>
+    <div class="frow"><b>shows</b> quote with attribution '— notes to self'. Serif-feel weight, attribution 32px muted</div>
+    <div class="frow"><b>moves</b> soft riser, gentle impact-sub, slow zoom 1.00-1.04</div>
+    <div class="frow"><b>audio</b> riser-short · impact-sub</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs quote — field quote “kill your darlings.” attribution '— every editor, eventually'. serif-feel weight, attribution 32px muted">
+  <div class="phone"><div class="stage"><div class="cap" style="font-size:15px"><span class="kw">“Kill</span> <span class="">your</span> <span class="">darlings.”</span></div><div class="qual" style="font-size:9px">— attribution</div></div></div>
+  <div class="meta">
+    <div class="fid">FS-041</div>
+    <div class="ftitle">FS quote — Field quote</div>
+    <div class="frow"><b>says</b> “Kill your darlings.”</div>
+    <div class="frow"><b>shows</b> attribution '— every editor, eventually'. Serif-feel weight, attribution 32px muted</div>
+    <div class="frow"><b>moves</b> soft riser, gentle impact-sub, slow zoom 1.00-1.04</div>
+    <div class="frow"><b>audio</b> riser-short · impact-sub</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs quote — field quote “make it simple. make it sing.” two-beat quote, 'sing' accent. serif-feel weight, attribution 32px muted">
+  <div class="phone"><div class="stage"><div class="cap" style="font-size:15px"><span class="kw">“Make</span> <span class="muted">it</span> <span class="">simple.</span> <span class="">Make</span> <span class="muted">it</span> <span class="">sing.”</span></div><div class="qual" style="font-size:9px">— attribution</div></div></div>
+  <div class="meta">
+    <div class="fid">FS-042</div>
+    <div class="ftitle">FS quote — Field quote</div>
+    <div class="frow"><b>says</b> “Make it simple. Make it sing.”</div>
+    <div class="frow"><b>shows</b> two-beat quote, 'sing' accent. Serif-feel weight, attribution 32px muted</div>
+    <div class="frow"><b>moves</b> soft riser, gentle impact-sub, slow zoom 1.00-1.04</div>
+    <div class="frow"><b>audio</b> riser-short · impact-sub</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs quote — viewer quote “wait, that's it?” comment-style quote, '— actual comment' below. serif-feel weight, attribution 32px muted">
+  <div class="phone"><div class="stage"><div class="cap" style="font-size:15px"><span class="kw">“Wait,</span> <span class="">that's</span> <span class="">it?”</span></div><div class="qual" style="font-size:9px">— attribution</div></div></div>
+  <div class="meta">
+    <div class="fid">FS-043</div>
+    <div class="ftitle">FS quote — Viewer quote</div>
+    <div class="frow"><b>says</b> “Wait, that's it?”</div>
+    <div class="frow"><b>shows</b> comment-style quote, '— actual comment' below. Serif-feel weight, attribution 32px muted</div>
+    <div class="frow"><b>moves</b> soft riser, gentle impact-sub, slow zoom 1.00-1.04</div>
+    <div class="frow"><b>audio</b> riser-short · impact-sub</div>
+  </div>
+</article>
+<article class="frame full-screen" data-cat="full-screen" data-text="fs quote — viewer quote “i watched this three times.” comment-style, 'three' accent. serif-feel weight, attribution 32px muted">
+  <div class="phone"><div class="stage"><div class="cap" style="font-size:15px"><span class="muted">“I</span> <span class="kw">watched</span> <span class="">this</span> <span class="">three</span> <span class="">times.”</span></div><div class="qual" style="font-size:9px">— attribution</div></div></div>
+  <div class="meta">
+    <div class="fid">FS-044</div>
+    <div class="ftitle">FS quote — Viewer quote</div>
+    <div class="frow"><b>says</b> “I watched this three times.”</div>
+    <div class="frow"><b>shows</b> comment-style, 'three' accent. Serif-feel weight, attribution 32px muted</div>
+    <div class="frow"><b>moves</b> soft riser, gentle impact-sub, slow zoom 1.00-1.04</div>
+    <div class="frow"><b>audio</b> riser-short · impact-sub</div>
+  </div>
+</article></div>
+<footer>Each frame's <b>layout</b> block in frames.json is an executable spec — captions.py and build_video.py consume these parameters. Cite frame ids in your plan.</footer>
+<script>
+const q=document.getElementById('q'),cat=document.getElementById('cat'),count=document.getElementById('count');
+const tags=[...document.querySelectorAll('.tag')];let cur='';
+function apply(){
+  const term=q.value.toLowerCase(),c=cat.value||cur;
+  let n=0;
+  document.querySelectorAll('.frame').forEach(el=>{
+    const ok=(!c||el.dataset.cat===c)&&(!term||el.dataset.text.includes(term));
+    el.style.display=ok?'':'none';if(ok)n++;
+  });
+  count.textContent=n+' frames shown';
+}
+q.oninput=apply;cat.onchange=apply;
+tags.forEach(t=>t.onclick=()=>{tags.forEach(x=>x.classList.remove('on'));t.classList.add('on');cur=t.dataset.c;apply();});
+</script></body></html>
