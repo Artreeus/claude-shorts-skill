@@ -1,0 +1,50 @@
+{
+ "skill_name": "minimal-shorts",
+ "evals": [
+  {
+   "id": 0,
+   "name": "full-pipeline-edit",
+   "prompt": "edit this video in the minimal style. the clip is input.mp4 (39.8s talking-head test pattern with speech and long pauses). plan it yourself, build the vertical short, and give me the review material.",
+   "expected_output": "A 1080x1920 vertical MP4 (25-55s, shorter than source), burned word-synced captions, at least one full-screen scene mid-timeline, SFX mix per recipe, cover frame, review.json + thumbnails for the Xtrox app.",
+   "files": [
+    "input.mp4"
+   ],
+   "assertions": [
+    "output video exists and is 1080x1920 h264+aac at 30fps",
+    "final duration is under the 39.8s source (pauses actually cut)",
+    "final duration lands in the 25-55s retention window",
+    "captions burned: ASS has >= 20 Dialogue events, none overlap the full-screen window",
+    "full-screen scene exists and sits mid-timeline",
+    "SFX schedule covers cut/riser/impact/exit/card/outro kinds",
+    "mixed audio loudness-normalised (mean between -25 and -10 dB)",
+    "cover frame jpg exported next to the output",
+    "review.json + >= 10 thumbnails written for Xtrox"
+   ]
+  },
+  {
+   "id": 1,
+   "name": "sfx-pack-regeneration",
+   "prompt": "regenerate the SFX pack into a fresh folder and verify all 24 sounds are there with metadata.",
+   "expected_output": "24 WAV files across 6 families (whoosh/glitch/riser/impact/ui/capture) + sfx.json, each peak-normalised, nonzero duration.",
+   "files": [],
+   "assertions": [
+    "exactly 24 WAV files generated",
+    "sfx.json lists 24 sounds with family + duration + default level",
+    "every WAV non-empty with nonzero duration"
+   ]
+  },
+  {
+   "id": 2,
+   "name": "reference-frames-integrity",
+   "prompt": "verify the reference frame library: count per category matches the guide (40/60/50/44 = 194) and every frame has says/shows/moves/layout fields.",
+   "expected_output": "frames.json parses; 194 frames; category counts 40 a-roll-hook, 60 a-roll-body, 50 b-roll, 44 full-screen; all required fields present; gallery.html renders the same count.",
+   "files": [],
+   "assertions": [
+    "frames.json parses and contains 194 frames",
+    "category counts exactly 40/60/50/44",
+    "every frame has says/shows/moves/layout/audio",
+    "gallery.html renders the same 194 frame cards"
+   ]
+  }
+ ]
+}
