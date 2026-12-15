@@ -1,0 +1,3690 @@
+{
+ "version": 1,
+ "palette": "warm-paper",
+ "note": "Reference frames distilled from 25 breakdown videos. layout blocks are executable specs.",
+ "count": 194,
+ "frames": [
+  {
+   "id": "AB-001",
+   "category": "a-roll-body",
+   "title": "Caption standard",
+   "says": "So the first thing you fix is pacing.",
+   "shows": "Face centred, sentence-case mono caption at 64% height, no keyword accent. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle"
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AB-002",
+   "category": "a-roll-body",
+   "title": "Caption standard",
+   "says": "Watch how the cut lands on the word.",
+   "shows": "Same, cut syncs to 'lands'. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle"
+   },
+   "audio": []
+  },
+  {
+   "id": "AB-003",
+   "category": "a-roll-body",
+   "title": "Caption standard",
+   "says": "Everything after this is taste.",
+   "shows": "Caption holds 120ms past the word, then snaps off. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle"
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AB-004",
+   "category": "a-roll-body",
+   "title": "Emphasis accent",
+   "says": "Retention is the only metric that matters.",
+   "shows": "'retention' in accent red while active. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": []
+  },
+  {
+   "id": "AB-005",
+   "category": "a-roll-body",
+   "title": "Emphasis accent",
+   "says": "Delete the ums, the ahs, the breaths.",
+   "shows": "list rhythm: three cards, 'delete' accent. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AB-006",
+   "category": "a-roll-body",
+   "title": "Emphasis accent",
+   "says": "The algorithm rewards finishing.",
+   "shows": "'finishing' accent. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": []
+  },
+  {
+   "id": "AB-007",
+   "category": "a-roll-body",
+   "title": "Emphasis box",
+   "says": "One idea per scene.",
+   "shows": "Keyword 'one' inside thin 2px text box. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "box": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AB-008",
+   "category": "a-roll-body",
+   "title": "Emphasis box",
+   "says": "Silence is your enemy.",
+   "shows": "'enemy' boxed, box pops 60ms before word. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "box": true
+   },
+   "audio": []
+  },
+  {
+   "id": "AB-009",
+   "category": "a-roll-body",
+   "title": "Emphasis box",
+   "says": "This is the whole strategy.",
+   "shows": "'whole' boxed. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "box": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AB-010",
+   "category": "a-roll-body",
+   "title": "Emphasis underline",
+   "says": "Fix the audio first.",
+   "shows": "Hand-drawn-feel 3px underline on 'audio'. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "underline": true
+   },
+   "audio": []
+  },
+  {
+   "id": "AB-011",
+   "category": "a-roll-body",
+   "title": "Emphasis underline",
+   "says": "Taste comes from subtraction.",
+   "shows": "underline slides in under 'subtraction'. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "underline": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AB-012",
+   "category": "a-roll-body",
+   "title": "Emphasis underline",
+   "says": "The hook is a promise.",
+   "shows": "'promise' underlined, accent underline. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true,
+    "underline": true
+   },
+   "audio": []
+  },
+  {
+   "id": "AB-013",
+   "category": "a-roll-body",
+   "title": "Word-by-word stack",
+   "says": "Cut. Tighten. Ship.",
+   "shows": "Three single-word cards stacked vertically, one per beat. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "stack": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AB-014",
+   "category": "a-roll-body",
+   "title": "Word-by-word stack",
+   "says": "Watch. Learn. Copy.",
+   "shows": "Same stack pattern, verbs accent when active. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true,
+    "stack": true
+   },
+   "audio": []
+  },
+  {
+   "id": "AB-015",
+   "category": "a-roll-body",
+   "title": "Word-by-word stack",
+   "says": "Script. Record. Edit.",
+   "shows": "Stack with slight y-drift upward across cards. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "stack": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AB-016",
+   "category": "a-roll-body",
+   "title": "Two-line wrap",
+   "says": "If the hook is weak nothing else matters.",
+   "shows": "Wraps to 2 balanced lines, 'weak' accent. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": []
+  },
+  {
+   "id": "AB-017",
+   "category": "a-roll-body",
+   "title": "Two-line wrap",
+   "says": "Every extra second costs you viewers.",
+   "shows": "'costs' accent, balanced 2-line wrap. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AB-018",
+   "category": "a-roll-body",
+   "title": "Two-line wrap",
+   "says": "The edit should feel inevitable.",
+   "shows": "'inevitable' accent. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": []
+  },
+  {
+   "id": "AB-019",
+   "category": "a-roll-body",
+   "title": "Number inline",
+   "says": "Three cuts per sentence, max.",
+   "shows": "'Three' accent, number always accent. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AB-020",
+   "category": "a-roll-body",
+   "title": "Number inline",
+   "says": "Keep the gap under 400 milliseconds.",
+   "shows": "'400' accent, 'milliseconds' small suffix. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": []
+  },
+  {
+   "id": "AB-021",
+   "category": "a-roll-body",
+   "title": "Number inline",
+   "says": "Two hours becomes eight minutes.",
+   "shows": "'eight minutes' accent. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AB-022",
+   "category": "a-roll-body",
+   "title": "Number inline",
+   "says": "Retention above 70 means the hook worked.",
+   "shows": "'70' accent. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": []
+  },
+  {
+   "id": "AB-023",
+   "category": "a-roll-body",
+   "title": "Position low",
+   "says": "and that's the entire secret.",
+   "shows": "Caption at 74% height (face fills upper frame), 'secret' accent. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "lower",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AB-024",
+   "category": "a-roll-body",
+   "title": "Position low",
+   "says": "so I stopped overthinking it.",
+   "shows": "Low position, muted colour on 'so'. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "lower"
+   },
+   "audio": []
+  },
+  {
+   "id": "AB-025",
+   "category": "a-roll-body",
+   "title": "Position high",
+   "says": "Look at the difference here.",
+   "shows": "Caption top-third (subject low in frame), \u0007n8 alignment. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "top"
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AB-026",
+   "category": "a-roll-body",
+   "title": "Position high",
+   "says": "the before is on the left.",
+   "shows": "Top position, 'before' accent. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "top",
+    "keyword_accent": true
+   },
+   "audio": []
+  },
+  {
+   "id": "AB-027",
+   "category": "a-roll-body",
+   "title": "Muted connectors",
+   "says": "But here's the thing though.",
+   "shows": "connectors in 60% grey, content words full ink. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle"
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AB-028",
+   "category": "a-roll-body",
+   "title": "Muted connectors",
+   "says": "Which honestly changed everything.",
+   "shows": "'honestly' muted, 'changed' accent. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": []
+  },
+  {
+   "id": "AB-029",
+   "category": "a-roll-body",
+   "title": "Muted connectors",
+   "says": "And that's okay by the way.",
+   "shows": "'okay' accent, connectors muted. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AB-030",
+   "category": "a-roll-body",
+   "title": "Card snap",
+   "says": "Right here is where people leave.",
+   "shows": "card snaps in exactly on 'here', 'leave' accent. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": []
+  },
+  {
+   "id": "AB-031",
+   "category": "a-roll-body",
+   "title": "Card snap",
+   "says": "This frame is doing the work.",
+   "shows": "'doing the work' accent. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AB-032",
+   "category": "a-roll-body",
+   "title": "Card snap",
+   "says": "Notice the sound design yet?",
+   "shows": "card snap on 'Notice', subtle. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle"
+   },
+   "audio": []
+  },
+  {
+   "id": "AB-033",
+   "category": "a-roll-body",
+   "title": "List counter 1",
+   "says": "First: fix the hook.",
+   "shows": "small '1/' badge top-right in accent, caption standard. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AB-034",
+   "category": "a-roll-body",
+   "title": "List counter 2",
+   "says": "Second: tighten the pauses.",
+   "shows": "'2/' badge, 'tighten' accent. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": []
+  },
+  {
+   "id": "AB-035",
+   "category": "a-roll-body",
+   "title": "List counter 3",
+   "says": "Third: sound design, quiet.",
+   "shows": "'3/' badge, 'quiet' accent. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AB-036",
+   "category": "a-roll-body",
+   "title": "List counter 4",
+   "says": "Fourth: captions on every word.",
+   "shows": "'4/' badge. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle"
+   },
+   "audio": []
+  },
+  {
+   "id": "AB-037",
+   "category": "a-roll-body",
+   "title": "List counter 5",
+   "says": "Last: export at -14 loudness.",
+   "shows": "'-14' accent, badge '5/'. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AB-038",
+   "category": "a-roll-body",
+   "title": "Progress bar 25",
+   "says": "We're a quarter through, keep up.",
+   "shows": "4px accent bar along bottom edge at 25% width. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true,
+    "progress": 25
+   },
+   "audio": []
+  },
+  {
+   "id": "AB-039",
+   "category": "a-roll-body",
+   "title": "Progress bar 50",
+   "says": "Halfway. The next part is the good part.",
+   "shows": "bar at 50%, 'good part' accent. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true,
+    "progress": 50
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AB-040",
+   "category": "a-roll-body",
+   "title": "Progress bar 75",
+   "says": "Almost done, this is the payoff.",
+   "shows": "bar at 75%. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "progress": 75
+   },
+   "audio": []
+  },
+  {
+   "id": "AB-041",
+   "category": "a-roll-body",
+   "title": "Progress bar full",
+   "says": "That's the whole method.",
+   "shows": "bar completes and fades out with the card. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "progress": 50
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AB-042",
+   "category": "a-roll-body",
+   "title": "Zoom on emphasis",
+   "says": "This word right here \u2014 momentum.",
+   "shows": "slow 1.02 push-in ONLY during 'momentum', then static. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle"
+   },
+   "audio": []
+  },
+  {
+   "id": "AB-043",
+   "category": "a-roll-body",
+   "title": "Zoom on emphasis",
+   "says": "Notice how it cuts on the beat.",
+   "shows": "push-in during 'beat'. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle"
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AB-044",
+   "category": "a-roll-body",
+   "title": "Zoom on emphasis",
+   "says": "That zoom was deliberate.",
+   "shows": "'deliberate' accent, zoom mirrors the point. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": []
+  },
+  {
+   "id": "AB-045",
+   "category": "a-roll-body",
+   "title": "Static discipline",
+   "says": "No movement for four seconds. Feels wrong?",
+   "shows": "intentionally static frame, caption 'Feels wrong?' accent. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AB-046",
+   "category": "a-roll-body",
+   "title": "Static discipline",
+   "says": "Static is fine when the words move.",
+   "shows": "'words' accent. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": []
+  },
+  {
+   "id": "AB-047",
+   "category": "a-roll-body",
+   "title": "Static discipline",
+   "says": "The cut carries the energy, not the zoom.",
+   "shows": "'cut' accent. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AB-048",
+   "category": "a-roll-body",
+   "title": "Split claim",
+   "says": "Bad edit: constant zooms. Good edit: cuts.",
+   "shows": "two-line caption, 'Bad' muted, 'Good' accent. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": []
+  },
+  {
+   "id": "AB-049",
+   "category": "a-roll-body",
+   "title": "Split claim",
+   "says": "Loud sound design hides bad cuts.",
+   "shows": "'hides' accent. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AB-050",
+   "category": "a-roll-body",
+   "title": "Split claim",
+   "says": "Long gaps feel like ads.",
+   "shows": "'ads' accent. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": []
+  },
+  {
+   "id": "AB-051",
+   "category": "a-roll-body",
+   "title": "Reaction beat",
+   "says": "That's insane when you think about it.",
+   "shows": "'insane' accent, card slightly larger. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AB-052",
+   "category": "a-roll-body",
+   "title": "Reaction beat",
+   "says": "Nobody checks this part.",
+   "shows": "'nobody' accent. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": []
+  },
+  {
+   "id": "AB-053",
+   "category": "a-roll-body",
+   "title": "Reaction beat",
+   "says": "And it takes eight seconds to fix.",
+   "shows": "'eight seconds' accent. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AB-054",
+   "category": "a-roll-body",
+   "title": "Question to viewer",
+   "says": "How long is your average gap?",
+   "shows": "question mark accent, card centred. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": []
+  },
+  {
+   "id": "AB-055",
+   "category": "a-roll-body",
+   "title": "Question to viewer",
+   "says": "What's your retention right now?",
+   "shows": "'now' accent. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AB-056",
+   "category": "a-roll-body",
+   "title": "Question to viewer",
+   "says": "When did you last watch your own edit?",
+   "shows": "'your own' accent. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": []
+  },
+  {
+   "id": "AB-057",
+   "category": "a-roll-body",
+   "title": "Handoff line",
+   "says": "So here's what I actually do.",
+   "shows": "'actually' accent, precedes full-screen scene. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AB-058",
+   "category": "a-roll-body",
+   "title": "Handoff line",
+   "says": "Let me show you the exact numbers.",
+   "shows": "'exact numbers' accent, riser starts under this line. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": []
+  },
+  {
+   "id": "AB-059",
+   "category": "a-roll-body",
+   "title": "Handoff line",
+   "says": "The last one is the most important.",
+   "shows": "'most important' accent. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AB-060",
+   "category": "a-roll-body",
+   "title": "Handoff line",
+   "says": "Wait for the third one.",
+   "shows": "'third' accent. Warm-paper palette, mono captions",
+   "moves": "Card pops word-synced; zoom only when stated; cut seam whooshes at joins",
+   "layout": {
+    "type": "body",
+    "align": "center",
+    "caption_size": 62,
+    "caps": "sentence",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": []
+  },
+  {
+   "id": "AH-001",
+   "category": "a-roll-hook",
+   "title": "Claim hook \u2014 Everyone told you to post daily.",
+   "says": "Everyone told you to post daily.",
+   "shows": "Talking head centred, ALL-CAPS mono caption mid-frame, 'daily' in accent red. Warm-paper palette, mono font, position middle",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-002",
+   "category": "a-roll-hook",
+   "title": "Claim hook \u2014 Cold email is not dead.",
+   "says": "Cold email is not dead.",
+   "shows": "Face upper third, caption at 66% height, keyword 'not' accent. Warm-paper palette, mono font, position middle",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-003",
+   "category": "a-roll-hook",
+   "title": "Claim hook \u2014 Your portfolio is costing you clients.",
+   "says": "Your portfolio is costing you clients.",
+   "shows": "Caption wraps to 2 lines, 'costing' accent. Warm-paper palette, mono font, position lower",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "lower",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-004",
+   "category": "a-roll-hook",
+   "title": "Claim hook \u2014 Nobody reads your captions.",
+   "says": "Nobody reads your captions.",
+   "shows": "Single line, tight letter-spacing, 'nobody' accent. Warm-paper palette, mono font, position middle",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-005",
+   "category": "a-roll-hook",
+   "title": "Claim hook \u2014 The 9-5 makes you slow.",
+   "says": "The 9-5 makes you slow.",
+   "shows": "Caption sits low, face pushes in slightly. Warm-paper palette, mono font, position middle",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-006",
+   "category": "a-roll-hook",
+   "title": "Question hook \u2014 Why does nobody talk about this?",
+   "says": "Why does nobody talk about this?",
+   "shows": "Question mark in accent, caption centred. Warm-paper palette, mono font, position middle",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-007",
+   "category": "a-roll-hook",
+   "title": "Question hook \u2014 What if one video changed your year?",
+   "says": "What if one video changed your year?",
+   "shows": "'one video' accent, two-word card style. Warm-paper palette, mono font, position lower",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "lower",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-008",
+   "category": "a-roll-hook",
+   "title": "Question hook \u2014 Still editing in CapCut?",
+   "says": "Still editing in CapCut?",
+   "shows": "Short card, sharp pop-in, 'CapCut' accent. Warm-paper palette, mono font, position middle",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-009",
+   "category": "a-roll-hook",
+   "title": "Question hook \u2014 How much is a customer actually worth?",
+   "says": "How much is a customer actually worth?",
+   "shows": "'worth' accent, 2-line wrap. Warm-paper palette, mono font, position lower",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "lower",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-010",
+   "category": "a-roll-hook",
+   "title": "Question hook \u2014 Why do your hooks flop?",
+   "says": "Why do your hooks flop?",
+   "shows": "'flop' accent, card snaps on the word. Warm-paper palette, mono font, position middle",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-011",
+   "category": "a-roll-hook",
+   "title": "Number hook \u2014 3 mistakes killing your first 3 second...",
+   "says": "3 mistakes killing your first 3 seconds.",
+   "shows": "'3' and 'seconds' accent, wraps 2 lines. Warm-paper palette, mono font, position lower",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "lower",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-012",
+   "category": "a-roll-hook",
+   "title": "Number hook \u2014 I tried 100 hooks. These 4 won.",
+   "says": "I tried 100 hooks. These 4 won.",
+   "shows": "'100' and '4' accent. Warm-paper palette, mono font, position middle",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-013",
+   "category": "a-roll-hook",
+   "title": "Number hook \u2014 One rule. Every short over 100k used i...",
+   "says": "One rule. Every short over 100k used it.",
+   "shows": "'100k' accent. Warm-paper palette, mono font, position lower",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "lower",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-014",
+   "category": "a-roll-hook",
+   "title": "Number hook \u2014 Two hours of editing. Now 8 minutes.",
+   "says": "Two hours of editing. Now 8 minutes.",
+   "shows": "'8 minutes' accent. Warm-paper palette, mono font, position lower",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "lower",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-015",
+   "category": "a-roll-hook",
+   "title": "Number hook \u2014 5 seconds decide everything.",
+   "says": "5 seconds decide everything.",
+   "shows": "'5 seconds' accent, card pops on the number. Warm-paper palette, mono font, position middle",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-016",
+   "category": "a-roll-hook",
+   "title": "Contradiction hook \u2014 Post less. Grow faster.",
+   "says": "Post less. Grow faster.",
+   "shows": "Two stacked 2-word cards, both keywords accent. Warm-paper palette, mono font, position middle",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-017",
+   "category": "a-roll-hook",
+   "title": "Contradiction hook \u2014 The best editor deletes footage.",
+   "says": "The best editor deletes footage.",
+   "shows": "'deletes' accent. Warm-paper palette, mono font, position middle",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-018",
+   "category": "a-roll-hook",
+   "title": "Contradiction hook \u2014 Slow growth is a strategy problem.",
+   "says": "Slow growth is a strategy problem.",
+   "shows": "'strategy' accent, not an effort one \u2014 cut ends frame. Warm-paper palette, mono font, position lower",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "lower",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-019",
+   "category": "a-roll-hook",
+   "title": "Contradiction hook \u2014 More followers won't fix this.",
+   "says": "More followers won't fix this.",
+   "shows": "'won't' accent. Warm-paper palette, mono font, position middle",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-020",
+   "category": "a-roll-hook",
+   "title": "Contradiction hook \u2014 You don't need a niche. You need reps.",
+   "says": "You don't need a niche. You need reps.",
+   "shows": "'reps' accent, 2-line wrap. Warm-paper palette, mono font, position lower",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "lower",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-021",
+   "category": "a-roll-hook",
+   "title": "Proof hook \u2014 This edit took 8 minutes.",
+   "says": "This edit took 8 minutes.",
+   "shows": "'8 minutes' accent, subtle push-in throughout. Warm-paper palette, mono font, position middle",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-022",
+   "category": "a-roll-hook",
+   "title": "Proof hook \u2014 0 to 10k from one video.",
+   "says": "0 to 10k from one video.",
+   "shows": "'10k' accent, number card style. Warm-paper palette, mono font, position middle",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-023",
+   "category": "a-roll-hook",
+   "title": "Proof hook \u2014 My last short: 92% watched it all.",
+   "says": "My last short: 92% watched it all.",
+   "shows": "'92%' accent. Warm-paper palette, mono font, position lower",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "lower",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-024",
+   "category": "a-roll-hook",
+   "title": "Proof hook \u2014 That's $1,204 from a 40-second clip.",
+   "says": "That's $1,204 from a 40-second clip.",
+   "shows": "'$1,204' accent, number always accent. Warm-paper palette, mono font, position lower",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "lower",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-025",
+   "category": "a-roll-hook",
+   "title": "Proof hook \u2014 Same footage. 3x the retention.",
+   "says": "Same footage. 3x the retention.",
+   "shows": "'3x' accent. Warm-paper palette, mono font, position middle",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-026",
+   "category": "a-roll-hook",
+   "title": "Confession hook \u2014 I was editing this wrong for 2 years.",
+   "says": "I was editing this wrong for 2 years.",
+   "shows": "'wrong' accent, slightly lower third position. Warm-paper palette, mono font, position lower",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "lower",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-027",
+   "category": "a-roll-hook",
+   "title": "Confession hook \u2014 This almost made me quit.",
+   "says": "This almost made me quit.",
+   "shows": "'quit' accent, hold on face a beat longer. Warm-paper palette, mono font, position middle",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-028",
+   "category": "a-roll-hook",
+   "title": "Confession hook \u2014 My first video got 200 views.",
+   "says": "My first video got 200 views.",
+   "shows": "'200 views' accent. Warm-paper palette, mono font, position middle",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-029",
+   "category": "a-roll-hook",
+   "title": "Confession hook \u2014 I wasted $400 on a course.",
+   "says": "I wasted $400 on a course.",
+   "shows": "'$400' accent. Warm-paper palette, mono font, position middle",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-030",
+   "category": "a-roll-hook",
+   "title": "Confession hook \u2014 Nobody warned me about this.",
+   "says": "Nobody warned me about this.",
+   "shows": "'nobody' accent. Warm-paper palette, mono font, position middle",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-031",
+   "category": "a-roll-hook",
+   "title": "Warning hook \u2014 Stop deleting your drafts.",
+   "says": "Stop deleting your drafts.",
+   "shows": "'Stop' accent, card snaps harder. Warm-paper palette, mono font, position middle",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-032",
+   "category": "a-roll-hook",
+   "title": "Warning hook \u2014 Don't post before you fix the audio.",
+   "says": "Don't post before you fix the audio.",
+   "shows": "'audio' accent. Warm-paper palette, mono font, position lower",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "lower",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-033",
+   "category": "a-roll-hook",
+   "title": "Warning hook \u2014 Never hook with a question people don'...",
+   "says": "Never hook with a question people don't care about.",
+   "shows": "'Never' accent, 2-line wrap. Warm-paper palette, mono font, position lower",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "lower",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-034",
+   "category": "a-roll-hook",
+   "title": "Warning hook \u2014 This is why your video dies at second ...",
+   "says": "This is why your video dies at second 5.",
+   "shows": "'second 5' accent. Warm-paper palette, mono font, position lower",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "lower",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-035",
+   "category": "a-roll-hook",
+   "title": "Warning hook \u2014 Cut this one word from every script.",
+   "says": "Cut this one word from every script.",
+   "shows": "'one word' accent. Warm-paper palette, mono font, position lower",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "lower",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-036",
+   "category": "a-roll-hook",
+   "title": "Curiosity hook \u2014 Nobody talks about this enough.",
+   "says": "Nobody talks about this enough.",
+   "shows": "'nobody' accent, slow push-in 1.00-1.03. Warm-paper palette, mono font, position middle",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-037",
+   "category": "a-roll-hook",
+   "title": "Curiosity hook \u2014 The edit trick nobody explains.",
+   "says": "The edit trick nobody explains.",
+   "shows": "'trick' accent. Warm-paper palette, mono font, position middle",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-038",
+   "category": "a-roll-hook",
+   "title": "Curiosity hook \u2014 There's a reason it feels off.",
+   "says": "There's a reason it feels off.",
+   "shows": "'feels off' accent. Warm-paper palette, mono font, position middle",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-039",
+   "category": "a-roll-hook",
+   "title": "Curiosity hook \u2014 This changed how I edit forever.",
+   "says": "This changed how I edit forever.",
+   "shows": "'forever' accent. Warm-paper palette, mono font, position middle",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "AH-040",
+   "category": "a-roll-hook",
+   "title": "Curiosity hook \u2014 Watch what happens to the text.",
+   "says": "Watch what happens to the text.",
+   "shows": "'Watch' accent, caption itself demonstrates. Warm-paper palette, mono font, position middle",
+   "moves": "Slow push-in 1.00-1.03 across the hook; caption card pops on the keyword; no SFX over the first word",
+   "layout": {
+    "type": "hook",
+    "align": "center",
+    "caption_size": 64,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-click"
+   ]
+  },
+  {
+   "id": "BR-001",
+   "category": "b-roll",
+   "title": "Keyword insert",
+   "says": "momentum",
+   "shows": "One word at 150px mono over pushed-in blurred A-roll, accent colour. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "keyword",
+    "caption_size": 150,
+    "caps": "lower"
+   },
+   "audio": [
+    "shutter-soft"
+   ]
+  },
+  {
+   "id": "BR-002",
+   "category": "b-roll",
+   "title": "Keyword insert",
+   "says": "subtraction",
+   "shows": "Same pattern, word slightly above centre, background 12% blur. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "keyword",
+    "caption_size": 150,
+    "caps": "lower"
+   },
+   "audio": [
+    "shutter-soft"
+   ]
+  },
+  {
+   "id": "BR-003",
+   "category": "b-roll",
+   "title": "Keyword insert",
+   "says": "clarity",
+   "shows": "Word bottom third, tiny caption above it. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "keyword",
+    "caption_size": 150,
+    "caps": "lower"
+   },
+   "audio": [
+    "shutter-soft"
+   ]
+  },
+  {
+   "id": "BR-004",
+   "category": "b-roll",
+   "title": "Keyword insert",
+   "says": "promise",
+   "shows": "Word centred with thin outline version behind it. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "keyword",
+    "caption_size": 150,
+    "caps": "lower"
+   },
+   "audio": [
+    "shutter-soft"
+   ]
+  },
+  {
+   "id": "BR-005",
+   "category": "b-roll",
+   "title": "Keyword insert",
+   "says": "momentum",
+   "shows": "Diagonal drift: word slides 40px left while background pushes in. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "keyword",
+    "caption_size": 150,
+    "caps": "lower"
+   },
+   "audio": [
+    "shutter-soft"
+   ]
+  },
+  {
+   "id": "BR-006",
+   "category": "b-roll",
+   "title": "Keyword insert",
+   "says": "reps",
+   "shows": "Word typed on: letters appear over 300ms. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "keyword",
+    "caption_size": 150,
+    "caps": "lower"
+   },
+   "audio": [
+    "shutter-soft"
+   ]
+  },
+  {
+   "id": "BR-007",
+   "category": "b-roll",
+   "title": "Keyword insert",
+   "says": "signal",
+   "shows": "Word in box, box scales in from 0.9. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "keyword",
+    "caption_size": 150,
+    "caps": "lower"
+   },
+   "audio": [
+    "shutter-soft"
+   ]
+  },
+  {
+   "id": "BR-008",
+   "category": "b-roll",
+   "title": "Keyword insert",
+   "says": "retention",
+   "shows": "Word replaces the face briefly, background dims 20%. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "keyword",
+    "caption_size": 150,
+    "caps": "lower"
+   },
+   "audio": [
+    "shutter-soft"
+   ]
+  },
+  {
+   "id": "BR-009",
+   "category": "b-roll",
+   "title": "Badge 1/5",
+   "says": "First: the hook.",
+   "shows": "large '1/' top-right at 15% opacity behind caption. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "badge",
+    "badge": "1/5",
+    "caption_size": 62,
+    "caps": "sentence"
+   },
+   "audio": [
+    "ui-pop"
+   ]
+  },
+  {
+   "id": "BR-010",
+   "category": "b-roll",
+   "title": "Badge 2/5",
+   "says": "Second: pacing.",
+   "shows": "'2/' badge flips in with ui-tick. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "badge",
+    "badge": "2/5",
+    "caption_size": 62,
+    "caps": "sentence"
+   },
+   "audio": [
+    "ui-pop"
+   ]
+  },
+  {
+   "id": "BR-011",
+   "category": "b-roll",
+   "title": "Badge 3/5",
+   "says": "Third: captions.",
+   "shows": "'3/' badge, accent number, muted slash. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "badge",
+    "badge": "3/5",
+    "caption_size": 62,
+    "caps": "sentence"
+   },
+   "audio": [
+    "ui-pop"
+   ]
+  },
+  {
+   "id": "BR-012",
+   "category": "b-roll",
+   "title": "Badge 4/5",
+   "says": "Fourth: sound.",
+   "shows": "'4/' badge. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "badge",
+    "badge": "4/5",
+    "caption_size": 62,
+    "caps": "sentence"
+   },
+   "audio": [
+    "ui-pop"
+   ]
+  },
+  {
+   "id": "BR-013",
+   "category": "b-roll",
+   "title": "Badge 5/5",
+   "says": "Fifth: export.",
+   "shows": "'5/' badge, badge briefly scales 1.15 then settles. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "badge",
+    "badge": "5/5",
+    "caption_size": 62,
+    "caps": "sentence"
+   },
+   "audio": [
+    "ui-pop"
+   ]
+  },
+  {
+   "id": "BR-014",
+   "category": "b-roll",
+   "title": "Progress 25%",
+   "says": "Step one of four.",
+   "shows": "4px accent bar bottom, 25% filled, ticks forward with the word. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "progress",
+    "progress": 25,
+    "caption_size": 62,
+    "caps": "sentence"
+   },
+   "audio": [
+    "swipe"
+   ]
+  },
+  {
+   "id": "BR-015",
+   "category": "b-roll",
+   "title": "Progress 50%",
+   "says": "Step two, the important one.",
+   "shows": "bar at 50%, bar moves only on the beat. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "progress",
+    "progress": 50,
+    "caption_size": 62,
+    "caps": "sentence"
+   },
+   "audio": [
+    "swipe"
+   ]
+  },
+  {
+   "id": "BR-016",
+   "category": "b-roll",
+   "title": "Progress 75%",
+   "says": "Step three.",
+   "shows": "bar 75%, badge '3/' coincides. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "progress",
+    "progress": 75,
+    "caption_size": 62,
+    "caps": "sentence"
+   },
+   "audio": [
+    "swipe"
+   ]
+  },
+  {
+   "id": "BR-017",
+   "category": "b-roll",
+   "title": "Progress 90%",
+   "says": "Last step, watch closely.",
+   "shows": "bar 90%, slows to full. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "progress",
+    "progress": 90,
+    "caption_size": 62,
+    "caps": "sentence"
+   },
+   "audio": [
+    "swipe"
+   ]
+  },
+  {
+   "id": "BR-018",
+   "category": "b-roll",
+   "title": "Progress 100%",
+   "says": "Done. That's the loop.",
+   "shows": "bar completes, fades 200ms later. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "progress",
+    "progress": 100,
+    "caption_size": 62,
+    "caps": "sentence"
+   },
+   "audio": [
+    "swipe"
+   ]
+  },
+  {
+   "id": "BR-019",
+   "category": "b-roll",
+   "title": "Second angle",
+   "says": "Same sentence, camera B.",
+   "shows": "podcast B-cam cropped tighter, caption standard. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "insert",
+    "caption_size": 62,
+    "caps": "sentence"
+   },
+   "audio": [
+    "swipe"
+   ]
+  },
+  {
+   "id": "BR-020",
+   "category": "b-roll",
+   "title": "Second angle",
+   "says": "Look at the difference.",
+   "shows": "A/B micro-cut: 0.8s on B-cam then back. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "insert",
+    "caption_size": 62,
+    "caps": "sentence"
+   },
+   "audio": [
+    "swipe"
+   ]
+  },
+  {
+   "id": "BR-021",
+   "category": "b-roll",
+   "title": "Second angle",
+   "says": "This angle while I explain.",
+   "shows": "B-cam held 3s, subtle 1.02 push. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "insert",
+    "caption_size": 62,
+    "caps": "sentence"
+   },
+   "audio": [
+    "swipe"
+   ]
+  },
+  {
+   "id": "BR-022",
+   "category": "b-roll",
+   "title": "Screen capture",
+   "says": "Here's the timeline in my editor.",
+   "shows": "screen recording inset full-frame, cursor visible. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "insert",
+    "caption_size": 62,
+    "caps": "sentence"
+   },
+   "audio": [
+    "swipe"
+   ]
+  },
+  {
+   "id": "BR-023",
+   "category": "b-roll",
+   "title": "Screen capture",
+   "says": "This setting right here.",
+   "shows": "screen capture with accent circle drawn on the setting. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "insert",
+    "caption_size": 62,
+    "caps": "sentence"
+   },
+   "audio": [
+    "swipe"
+   ]
+  },
+  {
+   "id": "BR-024",
+   "category": "b-roll",
+   "title": "Screen capture",
+   "says": "Export preset: exactly this.",
+   "shows": "screen capture, values zoomed 130%, highlighted. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "insert",
+    "caption_size": 62,
+    "caps": "sentence"
+   },
+   "audio": [
+    "swipe"
+   ]
+  },
+  {
+   "id": "BR-025",
+   "category": "b-roll",
+   "title": "Screen capture",
+   "says": "Drag it onto the clip.",
+   "shows": "screen capture, cursor drag moment, whoosh on action. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "insert",
+    "caption_size": 62,
+    "caps": "sentence"
+   },
+   "audio": [
+    "swipe"
+   ]
+  },
+  {
+   "id": "BR-026",
+   "category": "b-roll",
+   "title": "Chart frame",
+   "says": "Retention graph, first 3 seconds.",
+   "shows": "line chart overlay, accent line, one number called out. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "insert",
+    "caption_size": 62,
+    "caps": "sentence"
+   },
+   "audio": [
+    "swipe"
+   ]
+  },
+  {
+   "id": "BR-027",
+   "category": "b-roll",
+   "title": "Chart frame",
+   "says": "Views per post, last 30 days.",
+   "shows": "bar chart overlay, single bar accent. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "insert",
+    "caption_size": 62,
+    "caps": "sentence"
+   },
+   "audio": [
+    "swipe"
+   ]
+  },
+  {
+   "id": "BR-028",
+   "category": "b-roll",
+   "title": "Chart frame",
+   "says": "Watch this dip.",
+   "shows": "chart with accent annotation at the dip. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "insert",
+    "caption_size": 62,
+    "caps": "sentence"
+   },
+   "audio": [
+    "swipe"
+   ]
+  },
+  {
+   "id": "BR-029",
+   "category": "b-roll",
+   "title": "Chart frame",
+   "says": "That's a 40% lift.",
+   "shows": "'40%' huge over chart. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "insert",
+    "caption_size": 62,
+    "caps": "sentence"
+   },
+   "audio": [
+    "swipe"
+   ]
+  },
+  {
+   "id": "BR-030",
+   "category": "b-roll",
+   "title": "Hands closeup",
+   "says": "Writing the script by hand.",
+   "shows": "hands-on-desk insert, shallow depth. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "insert",
+    "caption_size": 62,
+    "caps": "sentence"
+   },
+   "audio": [
+    "swipe"
+   ]
+  },
+  {
+   "id": "BR-031",
+   "category": "b-roll",
+   "title": "Hands closeup",
+   "says": "Old habit I kept.",
+   "shows": "hands typing insert, low angle. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "insert",
+    "caption_size": 62,
+    "caps": "sentence"
+   },
+   "audio": [
+    "swipe"
+   ]
+  },
+  {
+   "id": "BR-032",
+   "category": "b-roll",
+   "title": "Object insert",
+   "says": "The notebook where every hook lives.",
+   "shows": "notebook closeup, page turn. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "insert",
+    "caption_size": 62,
+    "caps": "sentence"
+   },
+   "audio": [
+    "swipe"
+   ]
+  },
+  {
+   "id": "BR-033",
+   "category": "b-roll",
+   "title": "Object insert",
+   "says": "This lens, that's it.",
+   "shows": "camera on desk, rack focus feel via zoom. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "insert",
+    "caption_size": 62,
+    "caps": "sentence"
+   },
+   "audio": [
+    "swipe"
+   ]
+  },
+  {
+   "id": "BR-034",
+   "category": "b-roll",
+   "title": "Object insert",
+   "says": "$12 whiteboard beat a $400 app.",
+   "shows": "'$12' accent over whiteboard insert. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "insert",
+    "caption_size": 62,
+    "caps": "sentence"
+   },
+   "audio": [
+    "swipe"
+   ]
+  },
+  {
+   "id": "BR-035",
+   "category": "b-roll",
+   "title": "Zoom detail",
+   "says": "Zoom into the caption itself.",
+   "shows": "A-roll frame zoomed 2x on the caption area. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "insert",
+    "caption_size": 62,
+    "caps": "sentence"
+   },
+   "audio": [
+    "swipe"
+   ]
+  },
+  {
+   "id": "BR-036",
+   "category": "b-roll",
+   "title": "Zoom detail",
+   "says": "See the 60ms pop? That's it.",
+   "shows": "2x zoom holds on pop moment. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "insert",
+    "caption_size": 62,
+    "caps": "sentence"
+   },
+   "audio": [
+    "swipe"
+   ]
+  },
+  {
+   "id": "BR-037",
+   "category": "b-roll",
+   "title": "Zoom detail",
+   "says": "The gap between cards matters.",
+   "shows": "zoom on card-to-card gap. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "insert",
+    "caption_size": 62,
+    "caps": "sentence"
+   },
+   "audio": [
+    "swipe"
+   ]
+  },
+  {
+   "id": "BR-038",
+   "category": "b-roll",
+   "title": "Freeze frame",
+   "says": "Freeze right on the cut.",
+   "shows": "hard freeze 1.2s, ui-click, caption 'right here' accent. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "insert",
+    "caption_size": 62,
+    "caps": "sentence"
+   },
+   "audio": [
+    "swipe"
+   ]
+  },
+  {
+   "id": "BR-039",
+   "category": "b-roll",
+   "title": "Freeze frame",
+   "says": "Freeze again. Feel the rhythm.",
+   "shows": "second freeze, half duration. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "insert",
+    "caption_size": 62,
+    "caps": "sentence"
+   },
+   "audio": [
+    "swipe"
+   ]
+  },
+  {
+   "id": "BR-040",
+   "category": "b-roll",
+   "title": "Freeze frame",
+   "says": "Pause on the mistake.",
+   "shows": "freeze with accent circle drawn on mistake. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "insert",
+    "caption_size": 62,
+    "caps": "sentence"
+   },
+   "audio": [
+    "swipe"
+   ]
+  },
+  {
+   "id": "BR-041",
+   "category": "b-roll",
+   "title": "Text-over-footage",
+   "says": "Four words is a full card.",
+   "shows": "footage darkened 25%, text carries the frame. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "keyword",
+    "caption_size": 150,
+    "caps": "lower"
+   },
+   "audio": [
+    "shutter-soft"
+   ]
+  },
+  {
+   "id": "BR-042",
+   "category": "b-roll",
+   "title": "Text-over-footage",
+   "says": "Numbers beat adjectives.",
+   "shows": "'Numbers' accent. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "keyword",
+    "caption_size": 150,
+    "caps": "lower"
+   },
+   "audio": [
+    "shutter-soft"
+   ]
+  },
+  {
+   "id": "BR-043",
+   "category": "b-roll",
+   "title": "Text-over-footage",
+   "says": "Faces beat everything.",
+   "shows": "'Faces' accent, face visible behind text. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "keyword",
+    "caption_size": 150,
+    "caps": "lower"
+   },
+   "audio": [
+    "shutter-soft"
+   ]
+  },
+  {
+   "id": "BR-044",
+   "category": "b-roll",
+   "title": "Silhouette frame",
+   "says": "Backlit, just outline.",
+   "shows": "subject as silhouette, caption the only bright element. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "keyword",
+    "caption_size": 150,
+    "caps": "lower"
+   },
+   "audio": [
+    "shutter-soft"
+   ]
+  },
+  {
+   "id": "BR-045",
+   "category": "b-roll",
+   "title": "Silhouette frame",
+   "says": "Style is what survives subtraction.",
+   "shows": "'subtraction' accent over silhouette. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "keyword",
+    "caption_size": 150,
+    "caps": "lower"
+   },
+   "audio": [
+    "shutter-soft"
+   ]
+  },
+  {
+   "id": "BR-046",
+   "category": "b-roll",
+   "title": "Transition bridge",
+   "says": "Okay, part two.",
+   "shows": "bridge frame: keyword '2' huge, 0.8s, into next section. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "keyword",
+    "caption_size": 150,
+    "caps": "lower"
+   },
+   "audio": [
+    "shutter-soft"
+   ]
+  },
+  {
+   "id": "BR-047",
+   "category": "b-roll",
+   "title": "Transition bridge",
+   "says": "Now the fun part.",
+   "shows": "bridge: 'fun' accent, riser underneath. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "keyword",
+    "caption_size": 150,
+    "caps": "lower"
+   },
+   "audio": [
+    "shutter-soft"
+   ]
+  },
+  {
+   "id": "BR-048",
+   "category": "b-roll",
+   "title": "Transition bridge",
+   "says": "Last one. Make it count.",
+   "shows": "bridge: 'last' accent, downer foreshadow. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "keyword",
+    "caption_size": 150,
+    "caps": "lower"
+   },
+   "audio": [
+    "shutter-soft"
+   ]
+  },
+  {
+   "id": "BR-049",
+   "category": "b-roll",
+   "title": "Reaction cutaway",
+   "says": "My face when the render finished.",
+   "shows": "reaction insert 1.5s, no caption. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "insert",
+    "caption_size": 62,
+    "caps": "sentence"
+   },
+   "audio": [
+    "swipe"
+   ]
+  },
+  {
+   "id": "BR-050",
+   "category": "b-roll",
+   "title": "Reaction cutaway",
+   "says": "Zero reaction. On purpose.",
+   "shows": "'Zero' accent over still insert. Talk continues underneath the insert",
+   "moves": "Entry pop with its SFX; insert holds 1.5-4s; exits on a cut seam, never a crossfade",
+   "layout": {
+    "type": "b-roll",
+    "align": "center",
+    "position": "middle",
+    "broll": "insert",
+    "caption_size": 62,
+    "caps": "sentence"
+   },
+   "audio": [
+    "swipe"
+   ]
+  },
+  {
+   "id": "FS-001",
+   "category": "full-screen",
+   "title": "FS statement \u2014 The flip",
+   "says": "Subtraction is the strategy.",
+   "shows": "Paper bg, 110px mono centred, 'Subtraction' accent. Full warm-paper background, no footage",
+   "moves": "Riser in (0.8s pre-roll), impact on reveal, 1.00-1.06 zoom across hold, whoosh out",
+   "layout": {
+    "type": "statement",
+    "align": "center",
+    "caption_size": 110,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "riser-short",
+    "impact-punchy"
+   ]
+  },
+  {
+   "id": "FS-002",
+   "category": "full-screen",
+   "title": "FS statement \u2014 The flip",
+   "says": "Attention is earned in cuts.",
+   "shows": "'cuts' accent, slight zoom-in. Full warm-paper background, no footage",
+   "moves": "Riser in (0.8s pre-roll), impact on reveal, 1.00-1.06 zoom across hold, whoosh out",
+   "layout": {
+    "type": "statement",
+    "align": "center",
+    "caption_size": 110,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "riser-short",
+    "impact-punchy"
+   ]
+  },
+  {
+   "id": "FS-003",
+   "category": "full-screen",
+   "title": "FS statement \u2014 The thesis",
+   "says": "Momentum over beauty.",
+   "shows": "two words two lines, both accent on activation. Full warm-paper background, no footage",
+   "moves": "Riser in (0.8s pre-roll), impact on reveal, 1.00-1.06 zoom across hold, whoosh out",
+   "layout": {
+    "type": "statement",
+    "align": "center",
+    "caption_size": 110,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "riser-short",
+    "impact-punchy"
+   ]
+  },
+  {
+   "id": "FS-004",
+   "category": "full-screen",
+   "title": "FS statement \u2014 The thesis",
+   "says": "The edit is the content.",
+   "shows": "'is the content' accent. Full warm-paper background, no footage",
+   "moves": "Riser in (0.8s pre-roll), impact on reveal, 1.00-1.06 zoom across hold, whoosh out",
+   "layout": {
+    "type": "statement",
+    "align": "center",
+    "caption_size": 110,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "riser-short",
+    "impact-punchy"
+   ]
+  },
+  {
+   "id": "FS-005",
+   "category": "full-screen",
+   "title": "FS statement \u2014 The rule",
+   "says": "Fix audio before anything.",
+   "shows": "'before anything' accent. Full warm-paper background, no footage",
+   "moves": "Riser in (0.8s pre-roll), impact on reveal, 1.00-1.06 zoom across hold, whoosh out",
+   "layout": {
+    "type": "statement",
+    "align": "center",
+    "caption_size": 110,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "riser-short",
+    "impact-punchy"
+   ]
+  },
+  {
+   "id": "FS-006",
+   "category": "full-screen",
+   "title": "FS statement \u2014 The rule",
+   "says": "One idea per scene.",
+   "shows": "'One' accent. Full warm-paper background, no footage",
+   "moves": "Riser in (0.8s pre-roll), impact on reveal, 1.00-1.06 zoom across hold, whoosh out",
+   "layout": {
+    "type": "statement",
+    "align": "center",
+    "caption_size": 110,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "riser-short",
+    "impact-punchy"
+   ]
+  },
+  {
+   "id": "FS-007",
+   "category": "full-screen",
+   "title": "FS statement \u2014 The hard truth",
+   "says": "Nobody owes you attention.",
+   "shows": "'owes' accent. Full warm-paper background, no footage",
+   "moves": "Riser in (0.8s pre-roll), impact on reveal, 1.00-1.06 zoom across hold, whoosh out",
+   "layout": {
+    "type": "statement",
+    "align": "center",
+    "caption_size": 110,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "riser-short",
+    "impact-punchy"
+   ]
+  },
+  {
+   "id": "FS-008",
+   "category": "full-screen",
+   "title": "FS statement \u2014 The hard truth",
+   "says": "Your first 3 seconds are the video.",
+   "shows": "'3 seconds' accent, stat-adjacent styling. Full warm-paper background, no footage",
+   "moves": "Riser in (0.8s pre-roll), impact on reveal, 1.00-1.06 zoom across hold, whoosh out",
+   "layout": {
+    "type": "statement",
+    "align": "center",
+    "caption_size": 110,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "riser-short",
+    "impact-punchy"
+   ]
+  },
+  {
+   "id": "FS-009",
+   "category": "full-screen",
+   "title": "FS statement \u2014 The promise",
+   "says": "Master this and nothing else matters.",
+   "shows": "'Master this' accent. Full warm-paper background, no footage",
+   "moves": "Riser in (0.8s pre-roll), impact on reveal, 1.00-1.06 zoom across hold, whoosh out",
+   "layout": {
+    "type": "statement",
+    "align": "center",
+    "caption_size": 110,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "riser-short",
+    "impact-punchy"
+   ]
+  },
+  {
+   "id": "FS-010",
+   "category": "full-screen",
+   "title": "FS statement \u2014 The promise",
+   "says": "Do this for 30 days.",
+   "shows": "'30 days' accent. Full warm-paper background, no footage",
+   "moves": "Riser in (0.8s pre-roll), impact on reveal, 1.00-1.06 zoom across hold, whoosh out",
+   "layout": {
+    "type": "statement",
+    "align": "center",
+    "caption_size": 110,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "riser-short",
+    "impact-punchy"
+   ]
+  },
+  {
+   "id": "FS-011",
+   "category": "full-screen",
+   "title": "FS statement \u2014 The close",
+   "says": "Ship it before it's perfect.",
+   "shows": "'Ship it' accent. Full warm-paper background, no footage",
+   "moves": "Riser in (0.8s pre-roll), impact on reveal, 1.00-1.06 zoom across hold, whoosh out",
+   "layout": {
+    "type": "statement",
+    "align": "center",
+    "caption_size": 110,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "riser-short",
+    "impact-punchy"
+   ]
+  },
+  {
+   "id": "FS-012",
+   "category": "full-screen",
+   "title": "FS statement \u2014 The close",
+   "says": "Done beats perfect. Every time.",
+   "shows": "'Done' accent, 'Every time' muted. Full warm-paper background, no footage",
+   "moves": "Riser in (0.8s pre-roll), impact on reveal, 1.00-1.06 zoom across hold, whoosh out",
+   "layout": {
+    "type": "statement",
+    "align": "center",
+    "caption_size": 110,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "riser-short",
+    "impact-punchy"
+   ]
+  },
+  {
+   "id": "FS-013",
+   "category": "full-screen",
+   "title": "FS question \u2014 Open curiosity",
+   "says": "What actually keeps people watching?",
+   "shows": "'keeps people' accent. Paper background, question mark accent",
+   "moves": "Riser in, softer impact, zoom-in; exits back to A-roll with whoosh",
+   "layout": {
+    "type": "question",
+    "align": "center",
+    "caption_size": 100,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "riser-short",
+    "impact-punchy"
+   ]
+  },
+  {
+   "id": "FS-014",
+   "category": "full-screen",
+   "title": "FS question \u2014 Open curiosity",
+   "says": "Why do your best ideas flop?",
+   "shows": "'flop' accent. Paper background, question mark accent",
+   "moves": "Riser in, softer impact, zoom-in; exits back to A-roll with whoosh",
+   "layout": {
+    "type": "question",
+    "align": "center",
+    "caption_size": 100,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "riser-short",
+    "impact-punchy"
+   ]
+  },
+  {
+   "id": "FS-015",
+   "category": "full-screen",
+   "title": "FS question \u2014 Direct question",
+   "says": "How long is your average hold?",
+   "shows": "'hold' accent. Paper background, question mark accent",
+   "moves": "Riser in, softer impact, zoom-in; exits back to A-roll with whoosh",
+   "layout": {
+    "type": "question",
+    "align": "center",
+    "caption_size": 100,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "riser-short",
+    "impact-punchy"
+   ]
+  },
+  {
+   "id": "FS-016",
+   "category": "full-screen",
+   "title": "FS question \u2014 Direct question",
+   "says": "When did you last cut a whole sentence?",
+   "shows": "'whole sentence' accent. Paper background, question mark accent",
+   "moves": "Riser in, softer impact, zoom-in; exits back to A-roll with whoosh",
+   "layout": {
+    "type": "question",
+    "align": "center",
+    "caption_size": 100,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "riser-short",
+    "impact-punchy"
+   ]
+  },
+  {
+   "id": "FS-017",
+   "category": "full-screen",
+   "title": "FS question \u2014 Rhetorical",
+   "says": "Sound design, or just noise?",
+   "shows": "'noise' accent. Paper background, question mark accent",
+   "moves": "Riser in, softer impact, zoom-in; exits back to A-roll with whoosh",
+   "layout": {
+    "type": "question",
+    "align": "center",
+    "caption_size": 100,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "riser-short",
+    "impact-punchy"
+   ]
+  },
+  {
+   "id": "FS-018",
+   "category": "full-screen",
+   "title": "FS question \u2014 Rhetorical",
+   "says": "Hook, or just a start?",
+   "shows": "'Hook' accent. Paper background, question mark accent",
+   "moves": "Riser in, softer impact, zoom-in; exits back to A-roll with whoosh",
+   "layout": {
+    "type": "question",
+    "align": "center",
+    "caption_size": 100,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "riser-short",
+    "impact-punchy"
+   ]
+  },
+  {
+   "id": "FS-019",
+   "category": "full-screen",
+   "title": "FS question \u2014 Challenge",
+   "says": "Could you cut this video in half?",
+   "shows": "'half' accent. Paper background, question mark accent",
+   "moves": "Riser in, softer impact, zoom-in; exits back to A-roll with whoosh",
+   "layout": {
+    "type": "question",
+    "align": "center",
+    "caption_size": 100,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "riser-short",
+    "impact-punchy"
+   ]
+  },
+  {
+   "id": "FS-020",
+   "category": "full-screen",
+   "title": "FS question \u2014 Challenge",
+   "says": "What would you delete first?",
+   "shows": "'delete' accent. Paper background, question mark accent",
+   "moves": "Riser in, softer impact, zoom-in; exits back to A-roll with whoosh",
+   "layout": {
+    "type": "question",
+    "align": "center",
+    "caption_size": 100,
+    "caps": "upper",
+    "position": "middle",
+    "keyword_accent": true
+   },
+   "audio": [
+    "riser-short",
+    "impact-punchy"
+   ]
+  },
+  {
+   "id": "FS-021",
+   "category": "full-screen",
+   "title": "FS list \u2014 List intro",
+   "says": "3 fixes. 8 minutes.",
+   "shows": "'3' at 200px accent, fixes and minutes small. Number rendered 200px accent",
+   "moves": "ui-tick on entry if item; riser+impact if intro; items stack in 200ms apart",
+   "layout": {
+    "type": "list",
+    "align": "center",
+    "caption_size": 84,
+    "caps": "upper",
+    "position": "middle",
+    "number_huge": true,
+    "keyword_accent": true
+   },
+   "audio": [
+    "riser-short",
+    "impact-punchy"
+   ]
+  },
+  {
+   "id": "FS-022",
+   "category": "full-screen",
+   "title": "FS list \u2014 List intro",
+   "says": "4 rules for every short.",
+   "shows": "'4' huge, 'rules' keyword accent. Number rendered 200px accent",
+   "moves": "ui-tick on entry if item; riser+impact if intro; items stack in 200ms apart",
+   "layout": {
+    "type": "list",
+    "align": "center",
+    "caption_size": 84,
+    "caps": "upper",
+    "position": "middle",
+    "number_huge": true,
+    "keyword_accent": true
+   },
+   "audio": [
+    "riser-short",
+    "impact-punchy"
+   ]
+  },
+  {
+   "id": "FS-023",
+   "category": "full-screen",
+   "title": "FS list \u2014 List intro",
+   "says": "Two rules. That's the system.",
+   "shows": "'Two' huge, stacked. Number rendered 200px accent",
+   "moves": "ui-tick on entry if item; riser+impact if intro; items stack in 200ms apart",
+   "layout": {
+    "type": "list",
+    "align": "center",
+    "caption_size": 84,
+    "caps": "upper",
+    "position": "middle",
+    "number_huge": true,
+    "keyword_accent": true
+   },
+   "audio": [
+    "riser-short",
+    "impact-punchy"
+   ]
+  },
+  {
+   "id": "FS-024",
+   "category": "full-screen",
+   "title": "FS list \u2014 List intro",
+   "says": "5 edits you can do today.",
+   "shows": "'5' huge, 'today' accent. Number rendered 200px accent",
+   "moves": "ui-tick on entry if item; riser+impact if intro; items stack in 200ms apart",
+   "layout": {
+    "type": "list",
+    "align": "center",
+    "caption_size": 84,
+    "caps": "upper",
+    "position": "middle",
+    "number_huge": true,
+    "keyword_accent": true
+   },
+   "audio": [
+    "riser-short",
+    "impact-punchy"
+   ]
+  },
+  {
+   "id": "FS-025",
+   "category": "full-screen",
+   "title": "FS list \u2014 List item",
+   "says": "1. Cut the pauses.",
+   "shows": "item number accent, rest ink, enters with ui-tick. Number rendered 200px accent",
+   "moves": "ui-tick on entry if item; riser+impact if intro; items stack in 200ms apart",
+   "layout": {
+    "type": "list",
+    "align": "center",
+    "caption_size": 84,
+    "caps": "upper",
+    "position": "middle",
+    "number_huge": true,
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-tick",
+    "impact-punchy"
+   ]
+  },
+  {
+   "id": "FS-026",
+   "category": "full-screen",
+   "title": "FS list \u2014 List item",
+   "says": "2. Tighten every gap.",
+   "shows": "'2.' accent, 300ms tick on entry. Number rendered 200px accent",
+   "moves": "ui-tick on entry if item; riser+impact if intro; items stack in 200ms apart",
+   "layout": {
+    "type": "list",
+    "align": "center",
+    "caption_size": 84,
+    "caps": "upper",
+    "position": "middle",
+    "number_huge": true,
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-tick",
+    "impact-punchy"
+   ]
+  },
+  {
+   "id": "FS-027",
+   "category": "full-screen",
+   "title": "FS list \u2014 List item",
+   "says": "3. Captions on everything.",
+   "shows": "'3.' accent. Number rendered 200px accent",
+   "moves": "ui-tick on entry if item; riser+impact if intro; items stack in 200ms apart",
+   "layout": {
+    "type": "list",
+    "align": "center",
+    "caption_size": 84,
+    "caps": "upper",
+    "position": "middle",
+    "number_huge": true,
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-tick",
+    "impact-punchy"
+   ]
+  },
+  {
+   "id": "FS-028",
+   "category": "full-screen",
+   "title": "FS list \u2014 List item",
+   "says": "4. Sound quiet, cuts loud.",
+   "shows": "'4.' accent, 'quiet' and 'loud' contrast accent. Number rendered 200px accent",
+   "moves": "ui-tick on entry if item; riser+impact if intro; items stack in 200ms apart",
+   "layout": {
+    "type": "list",
+    "align": "center",
+    "caption_size": 84,
+    "caps": "upper",
+    "position": "middle",
+    "number_huge": true,
+    "keyword_accent": true
+   },
+   "audio": [
+    "ui-tick",
+    "impact-punchy"
+   ]
+  },
+  {
+   "id": "FS-029",
+   "category": "full-screen",
+   "title": "FS stat \u2014 Revenue stat",
+   "says": "$1,204 from one 40-second clip.",
+   "shows": "'$1,204' at 240px, qualifier 40px below. Number 240px, qualifier 40px",
+   "moves": "riser-long in, impact-deep on reveal, hold 2.2s, whoosh out",
+   "layout": {
+    "type": "stat",
+    "align": "center",
+    "caption_size": 240,
+    "caps": "upper",
+    "position": "middle",
+    "number_huge": true
+   },
+   "audio": [
+    "riser-long",
+    "impact-deep"
+   ]
+  },
+  {
+   "id": "FS-030",
+   "category": "full-screen",
+   "title": "FS stat \u2014 Revenue stat",
+   "says": "12 videos. $8,300.",
+   "shows": "'$8,300' huge. Number 240px, qualifier 40px",
+   "moves": "riser-long in, impact-deep on reveal, hold 2.2s, whoosh out",
+   "layout": {
+    "type": "stat",
+    "align": "center",
+    "caption_size": 240,
+    "caps": "upper",
+    "position": "middle",
+    "number_huge": true
+   },
+   "audio": [
+    "riser-long",
+    "impact-deep"
+   ]
+  },
+  {
+   "id": "FS-031",
+   "category": "full-screen",
+   "title": "FS stat \u2014 Growth stat",
+   "says": "0 to 10,000 in 60 days.",
+   "shows": "'10,000' huge, '60 days' qualifier. Number 240px, qualifier 40px",
+   "moves": "riser-long in, impact-deep on reveal, hold 2.2s, whoosh out",
+   "layout": {
+    "type": "stat",
+    "align": "center",
+    "caption_size": 240,
+    "caps": "upper",
+    "position": "middle",
+    "number_huge": true
+   },
+   "audio": [
+    "riser-long",
+    "impact-deep"
+   ]
+  },
+  {
+   "id": "FS-032",
+   "category": "full-screen",
+   "title": "FS stat \u2014 Growth stat",
+   "says": "+212% watch-through.",
+   "shows": "'+212%' huge, sign accent. Number 240px, qualifier 40px",
+   "moves": "riser-long in, impact-deep on reveal, hold 2.2s, whoosh out",
+   "layout": {
+    "type": "stat",
+    "align": "center",
+    "caption_size": 240,
+    "caps": "upper",
+    "position": "middle",
+    "number_huge": true
+   },
+   "audio": [
+    "riser-long",
+    "impact-deep"
+   ]
+  },
+  {
+   "id": "FS-033",
+   "category": "full-screen",
+   "title": "FS stat \u2014 Time stat",
+   "says": "8 minutes instead of 2 hours.",
+   "shows": "'8 minutes' huge, '2 hours' struck-through muted. Number 240px, qualifier 40px",
+   "moves": "riser-long in, impact-deep on reveal, hold 2.2s, whoosh out",
+   "layout": {
+    "type": "stat",
+    "align": "center",
+    "caption_size": 240,
+    "caps": "upper",
+    "position": "middle",
+    "number_huge": true
+   },
+   "audio": [
+    "riser-long",
+    "impact-deep"
+   ]
+  },
+  {
+   "id": "FS-034",
+   "category": "full-screen",
+   "title": "FS stat \u2014 Time stat",
+   "says": "45 seconds. 4 takes.",
+   "shows": "'45 seconds' huge. Number 240px, qualifier 40px",
+   "moves": "riser-long in, impact-deep on reveal, hold 2.2s, whoosh out",
+   "layout": {
+    "type": "stat",
+    "align": "center",
+    "caption_size": 240,
+    "caps": "upper",
+    "position": "middle",
+    "number_huge": true
+   },
+   "audio": [
+    "riser-long",
+    "impact-deep"
+   ]
+  },
+  {
+   "id": "FS-035",
+   "category": "full-screen",
+   "title": "FS stat \u2014 Retention stat",
+   "says": "92% watched to the end.",
+   "shows": "'92%' huge, qualifier below. Number 240px, qualifier 40px",
+   "moves": "riser-long in, impact-deep on reveal, hold 2.2s, whoosh out",
+   "layout": {
+    "type": "stat",
+    "align": "center",
+    "caption_size": 240,
+    "caps": "upper",
+    "position": "middle",
+    "number_huge": true
+   },
+   "audio": [
+    "riser-long",
+    "impact-deep"
+   ]
+  },
+  {
+   "id": "FS-036",
+   "category": "full-screen",
+   "title": "FS stat \u2014 Retention stat",
+   "says": "70%+ is a working hook.",
+   "shows": "'70%+' huge. Number 240px, qualifier 40px",
+   "moves": "riser-long in, impact-deep on reveal, hold 2.2s, whoosh out",
+   "layout": {
+    "type": "stat",
+    "align": "center",
+    "caption_size": 240,
+    "caps": "upper",
+    "position": "middle",
+    "number_huge": true
+   },
+   "audio": [
+    "riser-long",
+    "impact-deep"
+   ]
+  },
+  {
+   "id": "FS-037",
+   "category": "full-screen",
+   "title": "FS stat \u2014 Count stat",
+   "says": "24 cuts in 38 seconds.",
+   "shows": "'24' huge, 'in 38 seconds' qualifier. Number 240px, qualifier 40px",
+   "moves": "riser-long in, impact-deep on reveal, hold 2.2s, whoosh out",
+   "layout": {
+    "type": "stat",
+    "align": "center",
+    "caption_size": 240,
+    "caps": "upper",
+    "position": "middle",
+    "number_huge": true
+   },
+   "audio": [
+    "riser-long",
+    "impact-deep"
+   ]
+  },
+  {
+   "id": "FS-038",
+   "category": "full-screen",
+   "title": "FS stat \u2014 Count stat",
+   "says": "1 idea. 0 wasted seconds.",
+   "shows": "'1' and '0' huge, stacked. Number 240px, qualifier 40px",
+   "moves": "riser-long in, impact-deep on reveal, hold 2.2s, whoosh out",
+   "layout": {
+    "type": "stat",
+    "align": "center",
+    "caption_size": 240,
+    "caps": "upper",
+    "position": "middle",
+    "number_huge": true
+   },
+   "audio": [
+    "riser-long",
+    "impact-deep"
+   ]
+  },
+  {
+   "id": "FS-039",
+   "category": "full-screen",
+   "title": "FS quote \u2014 Self quote",
+   "says": "\u201cCut it. If it hurts, cut twice.\u201d",
+   "shows": "quote line centred, em-dash 'me, every edit' below. Serif-feel weight, attribution 32px muted",
+   "moves": "soft riser, gentle impact-sub, slow zoom 1.00-1.04",
+   "layout": {
+    "type": "quote",
+    "align": "center",
+    "caption_size": 84,
+    "caps": "sentence",
+    "position": "middle",
+    "attribution": true
+   },
+   "audio": [
+    "riser-short",
+    "impact-sub"
+   ]
+  },
+  {
+   "id": "FS-040",
+   "category": "full-screen",
+   "title": "FS quote \u2014 Self quote",
+   "says": "\u201cThe pause is never just a pause.\u201d",
+   "shows": "quote with attribution '\u2014 notes to self'. Serif-feel weight, attribution 32px muted",
+   "moves": "soft riser, gentle impact-sub, slow zoom 1.00-1.04",
+   "layout": {
+    "type": "quote",
+    "align": "center",
+    "caption_size": 84,
+    "caps": "sentence",
+    "position": "middle",
+    "attribution": true
+   },
+   "audio": [
+    "riser-short",
+    "impact-sub"
+   ]
+  },
+  {
+   "id": "FS-041",
+   "category": "full-screen",
+   "title": "FS quote \u2014 Field quote",
+   "says": "\u201cKill your darlings.\u201d",
+   "shows": "attribution '\u2014 every editor, eventually'. Serif-feel weight, attribution 32px muted",
+   "moves": "soft riser, gentle impact-sub, slow zoom 1.00-1.04",
+   "layout": {
+    "type": "quote",
+    "align": "center",
+    "caption_size": 84,
+    "caps": "sentence",
+    "position": "middle",
+    "attribution": true
+   },
+   "audio": [
+    "riser-short",
+    "impact-sub"
+   ]
+  },
+  {
+   "id": "FS-042",
+   "category": "full-screen",
+   "title": "FS quote \u2014 Field quote",
+   "says": "\u201cMake it simple. Make it sing.\u201d",
+   "shows": "two-beat quote, 'sing' accent. Serif-feel weight, attribution 32px muted",
+   "moves": "soft riser, gentle impact-sub, slow zoom 1.00-1.04",
+   "layout": {
+    "type": "quote",
+    "align": "center",
+    "caption_size": 84,
+    "caps": "sentence",
+    "position": "middle",
+    "attribution": true
+   },
+   "audio": [
+    "riser-short",
+    "impact-sub"
+   ]
+  },
+  {
+   "id": "FS-043",
+   "category": "full-screen",
+   "title": "FS quote \u2014 Viewer quote",
+   "says": "\u201cWait, that's it?\u201d",
+   "shows": "comment-style quote, '\u2014 actual comment' below. Serif-feel weight, attribution 32px muted",
+   "moves": "soft riser, gentle impact-sub, slow zoom 1.00-1.04",
+   "layout": {
+    "type": "quote",
+    "align": "center",
+    "caption_size": 84,
+    "caps": "sentence",
+    "position": "middle",
+    "attribution": true
+   },
+   "audio": [
+    "riser-short",
+    "impact-sub"
+   ]
+  },
+  {
+   "id": "FS-044",
+   "category": "full-screen",
+   "title": "FS quote \u2014 Viewer quote",
+   "says": "\u201cI watched this three times.\u201d",
+   "shows": "comment-style, 'three' accent. Serif-feel weight, attribution 32px muted",
+   "moves": "soft riser, gentle impact-sub, slow zoom 1.00-1.04",
+   "layout": {
+    "type": "quote",
+    "align": "center",
+    "caption_size": 84,
+    "caps": "sentence",
+    "position": "middle",
+    "attribution": true
+   },
+   "audio": [
+    "riser-short",
+    "impact-sub"
+   ]
+  }
+ ]
+}
