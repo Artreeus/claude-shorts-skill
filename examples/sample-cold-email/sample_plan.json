@@ -1,0 +1,386 @@
+{
+ "version": 1,
+ "source": "inbox/cold-email-raw.mp4",
+ "theme": {
+  "palette": "warm-paper",
+  "font": "mono",
+  "caption_size": 62
+ },
+ "reframe": {
+  "offset_x": 0.5,
+  "offset_y": 0.5
+ },
+ "segments": [
+  {
+   "id": "S01",
+   "type": "a-roll-hook",
+   "src_start": 0.35,
+   "src_end": 2.88,
+   "text": "everyone thinks cold email is dead.",
+   "words": [
+    {
+     "w": "everyone",
+     "s": 0.38,
+     "e": 0.88
+    },
+    {
+     "w": "thinks",
+     "s": 0.88,
+     "e": 1.24
+    },
+    {
+     "w": "cold",
+     "s": 1.24,
+     "e": 1.62
+    },
+    {
+     "w": "email",
+     "s": 1.62,
+     "e": 2.04
+    },
+    {
+     "w": "is",
+     "s": 2.04,
+     "e": 2.28
+    },
+    {
+     "w": "dead.",
+     "s": 2.28,
+     "e": 2.74
+    }
+   ],
+   "caption_caps": "upper",
+   "broll": null,
+   "keyword": "everyone",
+   "frames": [
+    "AH-001"
+   ],
+   "sfx": "auto",
+   "hard_cut_in": false
+  },
+  {
+   "id": "S02",
+   "type": "a-roll",
+   "src_start": 3.51,
+   "src_end": 7.41,
+   "text": "Last month I booked 23 calls from 40 messages.",
+   "words": [
+    {
+     "w": "Last",
+     "s": 3.65,
+     "e": 4.02
+    },
+    {
+     "w": "month",
+     "s": 4.02,
+     "e": 4.44
+    },
+    {
+     "w": "I",
+     "s": 4.44,
+     "e": 4.62
+    },
+    {
+     "w": "booked",
+     "s": 4.62,
+     "e": 5.06
+    },
+    {
+     "w": "23",
+     "s": 5.06,
+     "e": 5.58
+    },
+    {
+     "w": "calls",
+     "s": 5.58,
+     "e": 6.02
+    },
+    {
+     "w": "from",
+     "s": 6.02,
+     "e": 6.3
+    },
+    {
+     "w": "40",
+     "s": 6.3,
+     "e": 6.72
+    },
+    {
+     "w": "messages.",
+     "s": 6.72,
+     "e": 7.36
+    }
+   ],
+   "caption_caps": "sentence",
+   "broll": null,
+   "keyword": null,
+   "frames": [
+    "AB-001"
+   ],
+   "sfx": "auto",
+   "hard_cut_in": false
+  },
+  {
+   "id": "S03",
+   "type": "a-roll",
+   "src_start": 8.9,
+   "src_end": 11.38,
+   "text": "Here is the only rule that matters.",
+   "words": [
+    {
+     "w": "Here",
+     "s": 8.95,
+     "e": 9.28
+    },
+    {
+     "w": "is",
+     "s": 9.28,
+     "e": 9.48
+    },
+    {
+     "w": "the",
+     "s": 9.48,
+     "e": 9.66
+    },
+    {
+     "w": "only",
+     "s": 9.66,
+     "e": 10.02
+    },
+    {
+     "w": "rule",
+     "s": 10.02,
+     "e": 10.42
+    },
+    {
+     "w": "that",
+     "s": 10.42,
+     "e": 10.68
+    },
+    {
+     "w": "matters.",
+     "s": 10.68,
+     "e": 11.24
+    }
+   ],
+   "caption_caps": "sentence",
+   "broll": null,
+   "keyword": null,
+   "frames": [
+    "AB-001"
+   ],
+   "sfx": "auto",
+   "hard_cut_in": true
+  },
+  {
+   "id": "S04",
+   "type": "b-roll",
+   "src_start": 11.96,
+   "src_end": 14.36,
+   "text": "Stop pitching in sentence one.",
+   "words": [
+    {
+     "w": "Stop",
+     "s": 12.1,
+     "e": 12.5
+    },
+    {
+     "w": "pitching",
+     "s": 12.5,
+     "e": 13.02
+    },
+    {
+     "w": "in",
+     "s": 13.02,
+     "e": 13.2
+    },
+    {
+     "w": "sentence",
+     "s": 13.2,
+     "e": 13.78
+    },
+    {
+     "w": "one.",
+     "s": 13.78,
+     "e": 14.22
+    }
+   ],
+   "caption_caps": "sentence",
+   "broll": {
+    "kind": "keyword",
+    "param": "pitching"
+   },
+   "keyword": "pitching",
+   "frames": [
+    "BR-001"
+   ],
+   "sfx": "auto",
+   "hard_cut_in": false
+  },
+  {
+   "id": "S05",
+   "type": "a-roll",
+   "src_start": 14.96,
+   "src_end": 19.01,
+   "text": "Write one specific observation only a human could notice.",
+   "words": [
+    {
+     "w": "Write",
+     "s": 15.1,
+     "e": 15.48
+    },
+    {
+     "w": "one",
+     "s": 15.48,
+     "e": 15.76
+    },
+    {
+     "w": "specific",
+     "s": 15.76,
+     "e": 16.38
+    },
+    {
+     "w": "observation",
+     "s": 16.38,
+     "e": 17.16
+    },
+    {
+     "w": "only",
+     "s": 17.16,
+     "e": 17.5
+    },
+    {
+     "w": "a",
+     "s": 17.5,
+     "e": 17.64
+    },
+    {
+     "w": "human",
+     "s": 17.64,
+     "e": 18.08
+    },
+    {
+     "w": "could",
+     "s": 18.08,
+     "e": 18.38
+    },
+    {
+     "w": "notice.",
+     "s": 18.38,
+     "e": 18.96
+    }
+   ],
+   "caption_caps": "sentence",
+   "broll": null,
+   "keyword": null,
+   "frames": [
+    "AB-001"
+   ],
+   "sfx": "auto",
+   "hard_cut_in": false
+  },
+  {
+   "id": "S06",
+   "type": "b-roll",
+   "src_start": 20.55,
+   "src_end": 22.92,
+   "text": "Then ask a seven word question.",
+   "words": [
+    {
+     "w": "Then",
+     "s": 20.6,
+     "e": 20.92
+    },
+    {
+     "w": "ask",
+     "s": 20.92,
+     "e": 21.26
+    },
+    {
+     "w": "a",
+     "s": 21.26,
+     "e": 21.4
+    },
+    {
+     "w": "seven",
+     "s": 21.4,
+     "e": 21.82
+    },
+    {
+     "w": "word",
+     "s": 21.82,
+     "e": 22.14
+    },
+    {
+     "w": "question.",
+     "s": 22.14,
+     "e": 22.78
+    }
+   ],
+   "caption_caps": "sentence",
+   "broll": {
+    "kind": "keyword",
+    "param": "question"
+   },
+   "keyword": "question",
+   "frames": [
+    "BR-001"
+   ],
+   "sfx": "auto",
+   "hard_cut_in": true
+  },
+  {
+   "id": "S07",
+   "type": "a-roll",
+   "src_start": 23.46,
+   "src_end": 25.84,
+   "text": "Relevance always beats volume.",
+   "words": [
+    {
+     "w": "Relevance",
+     "s": 23.6,
+     "e": 24.3
+    },
+    {
+     "w": "always",
+     "s": 24.3,
+     "e": 24.78
+    },
+    {
+     "w": "beats",
+     "s": 24.78,
+     "e": 25.18
+    },
+    {
+     "w": "volume.",
+     "s": 25.18,
+     "e": 25.8
+    }
+   ],
+   "caption_caps": "sentence",
+   "broll": null,
+   "keyword": null,
+   "frames": [
+    "AB-001"
+   ],
+   "sfx": "auto",
+   "hard_cut_in": false
+  }
+ ],
+ "fullscreens": [
+  {
+   "kind": "stat",
+   "text": "23",
+   "sub": "Last month I booked   calls from 40 messages",
+   "keyword": "23",
+   "id": "FS01",
+   "after": "S02",
+   "hold": 1.6,
+   "frames": [
+    "FS-029"
+   ]
+  }
+ ],
+ "outro": "downer",
+ "notes": "auto plan: 7 segments, 1 full-screen, target 32s"
+}

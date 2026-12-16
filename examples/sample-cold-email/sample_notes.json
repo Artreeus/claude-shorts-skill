@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "generated": "xtrox-local",
+  "replace_fullscreens": true,
+  "theme": {
+    "palette": "pure-dark",
+    "font": "grotesk",
+    "caption_size": 64
+  },
+  "segments": {
+    "S01": {
+      "keyword": "dead"
+    }
+  },
+  "fullscreens": [
+    {
+      "id": "FS01",
+      "kind": "stat",
+      "after": "S02",
+      "hold": 2.2,
+      "text": "23 CALLS",
+      "sub": "booked from 40 cold emails",
+      "keyword": "23",
+      "frames": ["FS-029"]
+    }
+  ],
+  "drop": [],
+  "comments": [
+    {
+      "frame": 0,
+      "seg": "S01",
+      "t": 1.2,
+      "text": "Switch to pure-dark palette and punch 'dead' as accent keyword"
+    }
+  ]
+}
