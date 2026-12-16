@@ -1,0 +1,56 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    name: Validate & Test (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python-version: ["3.11"]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install FFmpeg (Ubuntu)
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+
+      - name: Install FFmpeg (Windows)
+        if: runner.os == 'Windows'
+        run: choco install ffmpeg -y
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install numpy Pillow pytest ruff
+
+      - name: Run skill doctor diagnostics
+        run: python minimal-shorts/scripts/doctor.py
+
+      - name: Validate bundled skill assets & sample plan
+        run: |
+          python minimal-shorts/scripts/validate.py --assets --strict
+          python minimal-shorts/scripts/plan_edit.py examples/sample-cold-email/sample_transcript.json --auto --out examples/sample-cold-email/sample_plan.json
+          python minimal-shorts/scripts/validate.py --plan examples/sample-cold-email/sample_plan.json
+
+      - name: Run unit and integration E2E test suite
+        run: pytest -v
+
+      - name: Verify deterministic .skill bundle packaging
+        run: python minimal-shorts/scripts/package_skill.py --out dist/minimal-shorts.skill
