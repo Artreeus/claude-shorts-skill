@@ -1,15 +1,18 @@
 {
- "version": 1,
+ "version": 2,
  "source": "inbox/cold-email-raw.mp4",
  "theme": {
   "palette": "warm-paper",
   "font": "mono",
+  "caption_style": "minimal-pop",
   "caption_size": 62
  },
  "reframe": {
   "offset_x": 0.5,
-  "offset_y": 0.5
+  "offset_y": 0.5,
+  "mode": "auto"
  },
+ "bgm": null,
  "segments": [
   {
    "id": "S01",
@@ -56,7 +59,8 @@
     "AH-001"
    ],
    "sfx": "auto",
-   "hard_cut_in": false
+   "hard_cut_in": false,
+   "zoom_punch": false
   },
   {
    "id": "S02",
@@ -113,12 +117,13 @@
    ],
    "caption_caps": "sentence",
    "broll": null,
-   "keyword": null,
+   "keyword": "23",
    "frames": [
     "AB-001"
    ],
    "sfx": "auto",
-   "hard_cut_in": false
+   "hard_cut_in": false,
+   "zoom_punch": true
   },
   {
    "id": "S03",
@@ -170,7 +175,8 @@
     "AB-001"
    ],
    "sfx": "auto",
-   "hard_cut_in": true
+   "hard_cut_in": true,
+   "zoom_punch": false
   },
   {
    "id": "S04",
@@ -215,7 +221,8 @@
     "BR-001"
    ],
    "sfx": "auto",
-   "hard_cut_in": false
+   "hard_cut_in": false,
+   "zoom_punch": false
   },
   {
    "id": "S05",
@@ -272,12 +279,13 @@
    ],
    "caption_caps": "sentence",
    "broll": null,
-   "keyword": null,
+   "keyword": "one",
    "frames": [
     "AB-001"
    ],
    "sfx": "auto",
-   "hard_cut_in": false
+   "hard_cut_in": false,
+   "zoom_punch": true
   },
   {
    "id": "S06",
@@ -327,7 +335,8 @@
     "BR-001"
    ],
    "sfx": "auto",
-   "hard_cut_in": true
+   "hard_cut_in": true,
+   "zoom_punch": false
   },
   {
    "id": "S07",
@@ -359,12 +368,13 @@
    ],
    "caption_caps": "sentence",
    "broll": null,
-   "keyword": null,
+   "keyword": "always",
    "frames": [
     "AB-001"
    ],
    "sfx": "auto",
-   "hard_cut_in": false
+   "hard_cut_in": false,
+   "zoom_punch": true
   }
  ],
  "fullscreens": [
@@ -382,5 +392,5 @@
   }
  ],
  "outro": "downer",
- "notes": "auto plan: 7 segments, 1 full-screen, target 32s"
+ "notes": "auto plan: 7 segments, 1 full-screen, style=warm-paper/minimal-pop, target 30s"
 }

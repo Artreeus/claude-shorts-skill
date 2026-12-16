@@ -19,7 +19,7 @@ from pathlib import Path
 from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import read_json, write_json  # noqa: E402
+from common import VALID_CAPTION_STYLES, load_theme, read_json, write_json  # noqa: E402
 
 KEEP_INSIDE, KEEP_BETWEEN, KEEP_HARD = 0.18, 0.28, 0.10
 THRESH_INSIDE, THRESH_BETWEEN, THRESH_HARD = 0.40, 0.60, 1.50
@@ -54,12 +54,18 @@ FS_DEFAULT_FRAME = {
     "quote": "FS-039",
 }
 
-SCHEMA_DOC = """plan.json schema (version 1)
+SCHEMA_DOC = """plan.json schema (version 2)
 {
-  "version": 1,
+  "version": 2,
   "source": "input.mp4",
-  "theme": {"palette": "warm-paper", "font": "mono", "caption_size": 62},
-  "reframe": {"offset_x": 0.5, "offset_y": 0.5},
+  "theme": {
+    "palette": "warm-paper|obsidian-neon|linear-violet|apple-keynote|monochrome-ink|sunset-studio|pure-dark|mint-clinic|sand-editorial|ink-highcontrast",
+    "font": "mono|grotesk",
+    "caption_style": "minimal-pop|pill-highlight|karaoke-glow|editorial-clean|kinetic-stack",
+    "caption_size": 62
+  },
+  "reframe": {"offset_x": 0.5, "offset_y": 0.5, "mode": "auto|manual"},
+  "bgm": null | {"path": "music.mp3" | "procedural-ambient", "level_db": -24, "duck": true},
   "segments": [
     {"id": "S01", "type": "a-roll-hook|a-roll|b-roll",
      "src_start": 1.2, "src_end": 3.9,
@@ -68,6 +74,7 @@ SCHEMA_DOC = """plan.json schema (version 1)
      "caption_caps": "upper|sentence",
      "broll": null | {"kind": "keyword|badge|progress|insert", "param": "..."},
      "keyword": "talks",
+     "zoom_punch": false,
      "frames": ["AH-001"],
      "sfx": "auto" | "none" | {"cut": "whoosh-mid", "entry": null},
      "hard_cut_in": false}
@@ -81,13 +88,6 @@ SCHEMA_DOC = """plan.json schema (version 1)
   "outro": "downer",
   "notes": "free text — plan rationale"
 }
-notes.json (from xtrox/plan-review.html) overrides:
-{"version": 1, "generated": "xtrox-local",
- "theme": {"palette": "pure-dark", "font": "grotesk", "caption_size": 62},
- "segments": {"S03": {"type": "full-screen", "keyword": "x"}},
- "fullscreens": [{"id": "FS01", "kind": "stat", "after": "S04", "text": "92%", "sub": "watched it all"}],
- "drop": ["S07"],
- "comments": [{"frame": 3, "seg": "S03", "t": 8.4, "text": "make the keyword red"}]}
 """
 
 
@@ -227,7 +227,17 @@ def auto_plan(
     target: float,
     palette: str | None,
     keep_order: bool = False,
+    preset: str | None = None,
+    caption_style: str | None = None,
+    font: str | None = None,
 ) -> dict[str, Any]:
+    resolved_theme = load_theme(palette=palette, font=font, caption_style=caption_style, preset=preset)
+    theme_block = {
+        "palette": resolved_theme["name"],
+        "font": resolved_theme["font_family"],
+        "caption_style": resolved_theme["caption_style"],
+        "caption_size": int(resolved_theme.get("default_caption_size", 62)),
+    }
     words = transcript["words"]
     sentences = transcript["sentences"]
     source_dur = float(transcript.get("meta", {}).get("source_duration") or 0) or None
@@ -279,10 +289,11 @@ def auto_plan(
 
     if not merged:
         return {
-            "version": 1,
+            "version": 2,
             "source": None,
-            "theme": {"palette": palette or "warm-paper", "font": "mono", "caption_size": 62},
-            "reframe": {"offset_x": 0.5, "offset_y": 0.5},
+            "theme": theme_block,
+            "reframe": {"offset_x": 0.5, "offset_y": 0.5, "mode": "auto"},
+            "bgm": None,
             "segments": [],
             "fullscreens": [],
             "outro": "downer",
@@ -426,15 +437,37 @@ def auto_plan(
         else:
             prev_was_broll = False
 
+    # ---- 2-camera emphasis punch-ins on strong A-roll beats (scenes.md: max ~1 per 6s) ----
+    t_acc = 0.0
+    last_punch_t = -99.0
+    for idx_seg, seg in enumerate(plan_segments):
+        dur_s = seg["src_end"] - seg["src_start"]
+        if seg["type"] == "a-roll" and idx_seg > 0 and (t_acc - last_punch_t) >= 6.0:
+            sc = score_sentence(seg["words"], seg["text"])
+            if sc >= 3 and dur_s <= 6.5:
+                seg["zoom_punch"] = True
+                if not seg.get("keyword"):
+                    seg["keyword"] = _pick_hook_keyword(seg["words"])
+                last_punch_t = t_acc
+            else:
+                seg["zoom_punch"] = False
+        else:
+            seg["zoom_punch"] = False
+        t_acc += dur_s
+
     return {
-        "version": 1,
+        "version": 2,
         "source": None,
-        "theme": {"palette": palette or "warm-paper", "font": "mono", "caption_size": 62},
-        "reframe": {"offset_x": 0.5, "offset_y": 0.5},
+        "theme": theme_block,
+        "reframe": {"offset_x": 0.5, "offset_y": 0.5, "mode": "auto"},
+        "bgm": None,
         "segments": plan_segments,
         "fullscreens": fullscreens,
         "outro": "downer",
-        "notes": f"auto plan: {len(plan_segments)} segments, {len(fullscreens)} full-screen, target {target:.0f}s",
+        "notes": (
+            f"auto plan: {len(plan_segments)} segments, {len(fullscreens)} full-screen, "
+            f"style={theme_block['palette']}/{theme_block['caption_style']}, target {target:.0f}s"
+        ),
     }
 
 
@@ -560,6 +593,12 @@ def main() -> None:
     ap.add_argument("--auto", action="store_true", help="build plan automatically from the rule book")
     ap.add_argument("--target", type=float, default=TARGET_DUR, help="target duration seconds")
     ap.add_argument("--palette", default=None, help="theme palette override")
+    ap.add_argument("--preset", default=None, help="one-click style preset (creator-viral, ai-tech, podcast-editorial, ...)")
+    ap.add_argument("--caption-style", default=None, choices=list(VALID_CAPTION_STYLES), help="caption engine style")
+    ap.add_argument("--font", default=None, choices=["mono", "grotesk"], help="font stack override")
+    ap.add_argument("--reframe", default="auto", choices=["auto", "center"], help="smart speaker reframe or dead-center")
+    ap.add_argument("--ambient-bed", action="store_true", help="enable subtle royalty-free ducked ambient background pad")
+    ap.add_argument("--bgm", default=None, help="optional background music audio path (auto-ducked under voice)")
     ap.add_argument("--keep-order", action="store_true", help="never pull a stronger hook forward ahead of line 1")
     ap.add_argument("--out", default="work/plan.json")
     ap.add_argument("--source", default=None, help="video path to record in the plan")
@@ -588,8 +627,31 @@ def main() -> None:
         return
 
     transcript = read_json(args.input)
-    plan = auto_plan(transcript, args.target, args.palette, keep_order=args.keep_order)
-    plan["source"] = args.source or transcript.get("source")
+    plan = auto_plan(
+        transcript,
+        args.target,
+        args.palette,
+        keep_order=args.keep_order,
+        preset=args.preset,
+        caption_style=args.caption_style,
+        font=args.font,
+    )
+    src_video = args.source or transcript.get("source")
+    plan["source"] = src_video
+    if args.reframe == "auto" and src_video and Path(src_video).exists():
+        try:
+            from auto_reframe import detect_subject_offset
+            rf = detect_subject_offset(Path(src_video))
+            plan["reframe"] = {"offset_x": rf["offset_x"], "offset_y": rf["offset_y"], "mode": rf["method"]}
+        except Exception:
+            pass
+    elif args.reframe == "center":
+        plan["reframe"] = {"offset_x": 0.5, "offset_y": 0.5, "mode": "manual"}
+
+    if args.bgm:
+        plan["bgm"] = {"path": args.bgm, "level_db": -22, "duck": True}
+    elif args.ambient_bed:
+        plan["bgm"] = {"path": "procedural-ambient", "level_db": -25, "duck": True}
     if not plan["segments"]:
         raise SystemExit("plan came out empty — check the transcript")
     write_json(args.out, plan, indent=1)
