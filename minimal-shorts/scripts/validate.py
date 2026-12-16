@@ -22,7 +22,7 @@ from pathlib import Path
 from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import ASSETS, SFX_DIR, compute_timeline, read_json  # noqa: E402
+from common import ASSETS, SFX_DIR, VALID_CAPTION_STYLES, compute_timeline, read_json  # noqa: E402
 
 VALID_SEG_TYPES = {"a-roll-hook", "a-roll", "b-roll"}
 VALID_BROLL_KINDS = {"keyword", "badge", "progress", "insert"}
@@ -57,6 +57,9 @@ def validate_assets() -> tuple[list[str], list[str]]:
                     errors.append(f"palette '{name}' has invalid hex for '{key}': {val!r}")
             if pal.get("font") not in ("mono", "grotesk"):
                 errors.append(f"palette '{name}' has invalid font stack: {pal.get('font')!r}")
+            cstyle = pal.get("caption_style")
+            if cstyle is not None and cstyle not in VALID_CAPTION_STYLES:
+                errors.append(f"palette '{name}' has invalid caption_style: {cstyle!r}")
 
     # 2. sfx.json + 24 WAV files
     sfx_json = SFX_DIR / "sfx.json"
@@ -167,6 +170,9 @@ def validate_plan(plan: dict[str, Any]) -> tuple[list[str], list[str]]:
     pal = theme_cfg.get("palette", "warm-paper")
     if pal not in themes:
         errors.append(f"plan uses unknown theme palette '{pal}'")
+    cstyle = theme_cfg.get("caption_style")
+    if cstyle is not None and cstyle not in VALID_CAPTION_STYLES:
+        errors.append(f"plan uses unknown theme caption_style '{cstyle}'")
 
     segments = plan.get("segments") or []
     if not segments:

@@ -44,6 +44,14 @@ FONT_STACKS: dict[str, list[str]] = {
     ],
 }
 
+VALID_CAPTION_STYLES = (
+    "minimal-pop",
+    "pill-highlight",
+    "karaoke-glow",
+    "editorial-clean",
+    "kinetic-stack",
+)
+
 # Candidate font filenames (bold preferred) mapped to canonical family name
 FONT_FILE_CANDIDATES: dict[str, list[tuple[str, list[str]]]] = {
     "mono": [
@@ -75,16 +83,50 @@ def write_json(path: Path | str, data: Any, indent: int = 1) -> None:
     p.write_text(json.dumps(data, indent=indent, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
-def load_theme(palette: str | None = None, font: str | None = None) -> dict[str, Any]:
+def load_theme(
+    palette: str | None = None,
+    font: str | None = None,
+    caption_style: str | None = None,
+    preset: str | None = None,
+) -> dict[str, Any]:
     themes = read_json(ASSETS / "themes.json")
-    key = palette or "warm-paper"
+    presets = themes.get("style_presets", {})
+    preset_cfg: dict[str, Any] = {}
+    if preset:
+        if preset not in presets:
+            available_p = ", ".join(presets)
+            raise SystemExit(f"unknown style preset '{preset}'. available: {available_p}")
+        preset_cfg = dict(presets[preset])
+
+    key = palette or preset_cfg.get("palette") or "warm-paper"
     if key not in themes["palettes"]:
         available = ", ".join(themes["palettes"])
         raise SystemExit(f"unknown palette '{key}'. available: {available}")
     t = dict(themes["palettes"][key])
     t["name"] = key
-    t["font_family"] = font or t.get("font", "mono")
+    t["font_family"] = font or preset_cfg.get("font") or t.get("font", "mono")
+    cstyle = caption_style or preset_cfg.get("caption_style") or t.get("caption_style") or "minimal-pop"
+    if cstyle not in VALID_CAPTION_STYLES:
+        raise SystemExit(f"unknown caption_style '{cstyle}'. available: {', '.join(VALID_CAPTION_STYLES)}")
+    t["caption_style"] = cstyle
+    if "caption_size" in preset_cfg:
+        t["default_caption_size"] = int(preset_cfg["caption_size"])
     return t
+
+
+def hex_to_rgb(hex_color: str) -> tuple[int, int, int]:
+    h = hex_color.strip().lstrip("#")
+    if len(h) == 3:
+        h = "".join(ch * 2 for ch in h)
+    if len(h) != 6:
+        raise ValueError(f"invalid hex color: {hex_color!r}")
+    return int(h[0:2], 16), int(h[2:4], 16), int(h[4:6], 16)
+
+
+def is_dark_color(hex_color: str) -> bool:
+    r, g, b = hex_to_rgb(hex_color)
+    lum = (0.299 * r + 0.587 * g + 0.114 * b) / 255.0
+    return lum < 0.45
 
 
 def _system_font_dirs() -> list[Path]:

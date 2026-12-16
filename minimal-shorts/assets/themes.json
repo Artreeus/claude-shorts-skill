@@ -1,26 +1,140 @@
 {
-  "version": 1,
-  "note": "Palettes for minimal-shorts. 'font' selects the font stack (mono | grotesk). Keys: bg, ink, accent, muted, panel.",
+  "version": 2,
+  "note": "Curated minimal & modern creator palettes for minimal-shorts. 'font' selects default stack (mono | grotesk), 'caption_style' selects default caption preset.",
+  "style_presets": {
+    "creator-viral": {
+      "palette": "obsidian-neon",
+      "font": "grotesk",
+      "caption_style": "pill-highlight",
+      "caption_size": 66,
+      "label": "High-retention dark mode with electric lime active-word pill highlights"
+    },
+    "minimal-classic": {
+      "palette": "warm-paper",
+      "font": "mono",
+      "caption_style": "minimal-pop",
+      "caption_size": 62,
+      "label": "Signature warm editorial paper with crisp monospace pop captions"
+    },
+    "ai-tech": {
+      "palette": "linear-violet",
+      "font": "grotesk",
+      "caption_style": "karaoke-glow",
+      "caption_size": 64,
+      "label": "Sleek SaaS/AI dark aesthetic with soft ambient neon keyword glow"
+    },
+    "podcast-editorial": {
+      "palette": "sand-editorial",
+      "font": "grotesk",
+      "caption_style": "editorial-clean",
+      "caption_size": 58,
+      "label": "Calm, high-trust founder & podcast captions with underlined accents"
+    },
+    "documentary-vox": {
+      "palette": "monochrome-ink",
+      "font": "grotesk",
+      "caption_style": "kinetic-stack",
+      "caption_size": 68,
+      "label": "Cinema yellow & pure black documentary punchy kinetic beats"
+    },
+    "cupertino-clean": {
+      "palette": "apple-keynote",
+      "font": "grotesk",
+      "caption_style": "editorial-clean",
+      "caption_size": 60,
+      "label": "Bright keynote aesthetic for product demos and technical explainers"
+    }
+  },
   "palettes": {
     "warm-paper": {
-      "bg": "#FAF9F6", "ink": "#111111", "accent": "#E03616",
-      "muted": "#8A8A8A", "panel": "#F0EEE9", "font": "mono"
+      "bg": "#FAF9F6",
+      "ink": "#111111",
+      "accent": "#E03616",
+      "muted": "#8A8A8A",
+      "panel": "#F0EEE9",
+      "font": "mono",
+      "caption_style": "minimal-pop"
     },
     "pure-dark": {
-      "bg": "#0A0A0A", "ink": "#FFFFFF", "accent": "#3B82F6",
-      "muted": "#6B7280", "panel": "#141414", "font": "grotesk"
+      "bg": "#0A0A0A",
+      "ink": "#FFFFFF",
+      "accent": "#3B82F6",
+      "muted": "#6B7280",
+      "panel": "#141414",
+      "font": "grotesk",
+      "caption_style": "karaoke-glow"
+    },
+    "obsidian-neon": {
+      "bg": "#09090B",
+      "ink": "#FAFAFA",
+      "accent": "#A3E635",
+      "muted": "#71717A",
+      "panel": "#18181B",
+      "font": "grotesk",
+      "caption_style": "pill-highlight"
+    },
+    "linear-violet": {
+      "bg": "#0B0C10",
+      "ink": "#F3F4F6",
+      "accent": "#8B5CF6",
+      "muted": "#6B7280",
+      "panel": "#151722",
+      "font": "grotesk",
+      "caption_style": "karaoke-glow"
+    },
+    "apple-keynote": {
+      "bg": "#F5F5F7",
+      "ink": "#1D1D1F",
+      "accent": "#0071E3",
+      "muted": "#6E6E73",
+      "panel": "#E8E8ED",
+      "font": "grotesk",
+      "caption_style": "editorial-clean"
+    },
+    "monochrome-ink": {
+      "bg": "#050505",
+      "ink": "#FFFFFF",
+      "accent": "#FACC15",
+      "muted": "#737373",
+      "panel": "#141414",
+      "font": "grotesk",
+      "caption_style": "kinetic-stack"
+    },
+    "sunset-studio": {
+      "bg": "#120F16",
+      "ink": "#FDF8F5",
+      "accent": "#FB7185",
+      "muted": "#8B8096",
+      "panel": "#1E1924",
+      "font": "grotesk",
+      "caption_style": "pill-highlight"
     },
     "mint-clinic": {
-      "bg": "#F7FAF7", "ink": "#0F172A", "accent": "#0E9F6E",
-      "muted": "#64748B", "panel": "#EAF3EE", "font": "grotesk"
+      "bg": "#F7FAF7",
+      "ink": "#0F172A",
+      "accent": "#0E9F6E",
+      "muted": "#64748B",
+      "panel": "#EAF3EE",
+      "font": "grotesk",
+      "caption_style": "minimal-pop"
     },
     "sand-editorial": {
-      "bg": "#F6F1E7", "ink": "#1C1917", "accent": "#B45309",
-      "muted": "#78716C", "panel": "#EDE5D4", "font": "mono"
+      "bg": "#F6F1E7",
+      "ink": "#1C1917",
+      "accent": "#B45309",
+      "muted": "#78716C",
+      "panel": "#EDE5D4",
+      "font": "mono",
+      "caption_style": "editorial-clean"
     },
     "ink-highcontrast": {
-      "bg": "#FFFFFF", "ink": "#0A0A0A", "accent": "#EA580C",
-      "muted": "#57534E", "panel": "#F5F5F4", "font": "grotesk"
+      "bg": "#FFFFFF",
+      "ink": "#0A0A0A",
+      "accent": "#EA580C",
+      "muted": "#57534E",
+      "panel": "#F5F5F4",
+      "font": "grotesk",
+      "caption_style": "kinetic-stack"
     }
   }
 }
