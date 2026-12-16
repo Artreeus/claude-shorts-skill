@@ -3,69 +3,118 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Xtrox · plan &amp; review — minimal-shorts</title>
+<title>Xtrox Studio v2 · plan &amp; review — minimal-shorts</title>
 <style>
-:root{--bg:#F4F2ED;--paper:#FAF9F6;--ink:#111111;--accent:#E03616;--muted:#8A8A8A;--line:#E4E1DA;--panel:#F0EEE9;--ok:#0E9F6E}
+:root{
+  --bg:#F4F2ED;--paper:#FAF9F6;--surface:#FFFFFF;--ink:#111111;--accent:#E03616;
+  --muted:#78756F;--line:#E4E1DA;--panel:#EFECE6;--ok:#0E9F6E;--shadow:0 8px 28px rgba(17,17,17,.06)
+}
+body.dark{
+  --bg:#09090B;--paper:#111115;--surface:#16161C;--ink:#F4F4F5;--accent:#A3E635;
+  --muted:#8E8E98;--line:#27272F;--panel:#1E1E26;--ok:#22C55E;--shadow:0 12px 34px rgba(0,0,0,.45)
+}
 *{box-sizing:border-box;margin:0}
-body{background:var(--bg);color:var(--ink);font:14px/1.5 "JetBrains Mono","DejaVu Sans Mono","Consolas","Courier New",monospace;padding:0 0 84px}
-header{display:flex;align-items:center;gap:12px;padding:15px 22px;border-bottom:1px solid var(--line);background:var(--paper);position:sticky;top:0;z-index:50;flex-wrap:wrap}
-header h1{font-size:17px;letter-spacing:-.02em;margin-right:4px}
+body{background:var(--bg);color:var(--ink);font:13.5px/1.5 "Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;padding:0 0 88px;transition:background .18s,color .18s}
+code,.mono{font-family:"JetBrains Mono","DejaVu Sans Mono","Consolas",monospace}
+header{display:flex;align-items:center;gap:10px;padding:13px 22px;border-bottom:1px solid var(--line);background:var(--paper);position:sticky;top:0;z-index:50;flex-wrap:wrap;backdrop-filter:blur(12px)}
+header h1{font-size:16px;font-weight:800;letter-spacing:-.03em;margin-right:6px;display:flex;align-items:center;gap:6px}
 header h1 b{color:var(--accent)}
-.tag{padding:7px 14px;border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;font-size:13px;font-family:inherit}
-.tag.on{background:var(--ink);color:#fff;border-color:var(--ink)}
-.filebtn{padding:7px 14px;background:var(--accent);color:#fff;border:none;border-radius:999px;cursor:pointer;font:13px inherit}
-.filebtn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+header h1 .ver{font-size:10px;padding:2px 6px;border-radius:6px;background:var(--panel);color:var(--muted);font-weight:600}
+.tag{padding:6px 14px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;cursor:pointer;font-size:12.5px;font-weight:600;transition:all .15s}
+.tag.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.filebtn{padding:7px 14px;background:var(--accent);color:#09090B;font-weight:700;border:none;border-radius:999px;cursor:pointer;font-size:12.5px;transition:transform .1s,opacity .15s}
+body:not(.dark) .filebtn{color:#FFFFFF}
+.filebtn:hover{opacity:.92}
+.filebtn.ghost{background:var(--surface);color:var(--ink);border:1px solid var(--line);font-weight:600}
 .status{color:var(--muted);font-size:12px;margin-left:auto}
-main{max-width:1120px;margin:0 auto;padding:22px}
-.notice{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:18px;color:#444;font-size:13px}
+.iconbtn{padding:6px 11px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;font-size:13px}
+main{max-width:1280px;margin:0 auto;padding:20px 22px}
+.notice{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:13px 16px;margin-bottom:16px;color:var(--muted);font-size:12.5px}
 .notice b{color:var(--ink)}
-.draftbar{display:none;align-items:center;gap:10px;background:#FFF7ED;border:1px solid #FDBA74;border-radius:10px;padding:10px 14px;margin-bottom:14px;font-size:12px}
+.draftbar{display:none;align-items:center;gap:10px;background:rgba(234,88,12,.12);border:1px solid #FB923C;border-radius:10px;padding:10px 14px;margin-bottom:14px;font-size:12px}
 .draftbar.open{display:flex}
-/* ---- plan ---- */
-.globalbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:16px;background:var(--paper);padding:12px 14px;border:1px solid var(--line);border-radius:10px}
-.globalbar label{font-size:12px;color:var(--muted)}
-.rtpill{margin-left:auto;font-size:12px;padding:4px 10px;border-radius:999px;background:var(--panel);color:var(--ink);font-weight:700}
-.rtpill.good{background:#EAF3EE;color:var(--ok)}
-.rtpill.warn{background:#FEE2E2;color:var(--accent)}
-select,input[type=text],input[type=number],textarea{font:13px inherit;padding:7px 9px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink);outline:none}
-select:focus,input:focus,textarea:focus{border-color:var(--ink)}
-.seg{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:12px}
-.seg.dropped{opacity:.42}
-.seghead{display:flex;gap:10px;align-items:center;margin-bottom:8px;flex-wrap:wrap}
-.sid{color:var(--accent);font-weight:700}
-.typebadge{font-size:11px;padding:2px 8px;border-radius:999px;background:var(--panel);color:var(--muted)}
-.typebadge.hook{background:#111;color:#fff}
-.typebadge.b-roll{background:#111;color:var(--accent)}
-.segtext{font-size:14px;margin:4px 0 10px;line-height:1.45}
+
+/* ---- presets & controls ---- */
+.presetbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+.presetbar .lbl{font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin-right:4px}
+.presetpill{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;font-size:12px;font-weight:600;transition:all .15s}
+.presetpill:hover{border-color:var(--accent)}
+.presetpill.active{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.pdot{width:10px;height:10px;border-radius:50%;display:inline-block}
+
+.globalbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:18px;background:var(--paper);padding:12px 15px;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow)}
+.globalbar label{font-size:11.5px;font-weight:600;color:var(--muted)}
+.rtpill{font-size:12px;padding:4px 11px;border-radius:999px;background:var(--panel);color:var(--ink);font-weight:700}
+.rtpill.good{background:rgba(14,159,110,.15);color:var(--ok)}
+.rtpill.warn{background:rgba(224,54,22,.15);color:#EF4444}
+.scorepill{font-size:12px;padding:4px 11px;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:800;margin-left:auto}
+select,input[type=text],input[type=number],textarea{font:12.5px inherit;padding:6px 9px;border:1px solid var(--line);border-radius:7px;background:var(--surface);color:var(--ink);outline:none}
+select:focus,input:focus,textarea:focus{border-color:var(--accent)}
+
+/* ---- two-column plan studio ---- */
+.planlayout{display:grid;grid-template-columns:1fr 310px;gap:22px;align-items:start}
+@media(max-width:960px){.planlayout{grid-template-columns:1fr}}
+
+.seg{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:12px;transition:border-color .15s,box-shadow .15s}
+.seg:hover,.seg.focused{border-color:var(--accent);box-shadow:var(--shadow)}
+.seg.dropped{opacity:.40}
+.seghead{display:flex;gap:8px;align-items:center;margin-bottom:8px;flex-wrap:wrap}
+.sid{color:var(--accent);font-weight:800;font-family:"JetBrains Mono",monospace}
+.typebadge{font-size:11px;padding:2px 9px;border-radius:999px;background:var(--panel);color:var(--muted);font-weight:600}
+.typebadge.hook{background:var(--ink);color:var(--bg)}
+.typebadge.b-roll{background:rgba(224,54,22,.15);color:var(--accent)}
+.punchbadge{font-size:10.5px;padding:2px 7px;border-radius:6px;background:rgba(139,92,246,.16);color:#A78BFA;font-weight:700}
+.segtext{font-size:14.5px;margin:4px 0 11px;line-height:1.45;font-weight:500}
 .segctrls{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-.tstamp{color:var(--muted);font-size:11px;margin-left:auto}
-.mini{font-size:12px;padding:5px 10px;border:1px solid var(--line);background:#fff;border-radius:6px;cursor:pointer;font-family:inherit}
-.mini.warn{color:var(--accent);border-color:var(--accent)}
-.mini.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.tstamp{color:var(--muted);font-size:11px;margin-left:auto;font-family:"JetBrains Mono",monospace}
+.mini{font-size:12px;padding:5px 10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:7px;cursor:pointer;font-weight:600}
+.mini:hover{border-color:var(--muted)}
+.mini.warn{color:#EF4444;border-color:rgba(239,68,68,.4)}
+.mini.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .addfs{margin-top:10px;border-top:1px dashed var(--line);padding-top:10px;display:none}
 .addfs.open{display:block}
 .addfs .row{display:flex;gap:8px;margin-top:6px;flex-wrap:wrap;align-items:center}
-.fscard{background:var(--paper);border:1.5px solid var(--accent);border-radius:10px;padding:12px 14px;margin:-4px 0 14px 22px}
+.fscard{background:var(--paper);border:1.5px solid var(--accent);border-radius:12px;padding:12px 14px;margin:-4px 0 14px 20px}
 .fscard .fshead{display:flex;gap:8px;align-items:center;margin-bottom:8px;flex-wrap:wrap;font-size:12px}
 .fscard .fsrow{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+
+/* ---- sticky 9:16 phone previewer ---- */
+.previewdock{position:sticky;top:76px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:14px;box-shadow:var(--shadow)}
+.dockhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-size:12px;font-weight:700}
+.phoneshell{width:264px;height:470px;margin:0 auto;border-radius:30px;border:6px solid #1F1F24;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:center;align-items:center;box-shadow:0 14px 32px rgba(0,0,0,.28);transition:background .2s}
+.notch{position:absolute;top:8px;left:50%;transform:translateX(-50%);width:74px;height:18px;border-radius:999px;background:#09090B;z-index:10}
+.mocksubject{position:absolute;top:17%;width:58%;height:34%;border-radius:48% 48% 28% 28%;background:radial-gradient(ellipse at 50% 30%,rgba(140,140,150,.32),rgba(90,90,100,.14));pointer-events:none}
+.safezone{position:absolute;inset:64px 34px 88px 22px;border:1.5px dashed rgba(59,130,246,.65);border-radius:8px;pointer-events:none;z-index:8;display:none}
+.safezone.on{display:block}
+.safezone::after{content:"SAFE ZONE";position:absolute;top:4px;left:6px;font-size:8.5px;font-weight:800;color:#3B82F6;letter-spacing:.06em}
+.uichrome{position:absolute;inset:0;pointer-events:none;z-index:7;display:none}
+.uichrome.on{display:block}
+.uirail{position:absolute;right:8px;bottom:92px;display:flex;flex-direction:column;gap:10px;align-items:center;opacity:.55;font-size:13px}
+.uibottom{position:absolute;left:12px;bottom:14px;right:48px;opacity:.55;font-size:9.5px;line-height:1.35}
+.previewcap{position:relative;z-index:6;padding:0 16px;text-align:center;width:100%;margin-top:115px;word-wrap:break-word}
+.dockmeta{margin-top:10px;font-size:11.5px;color:var(--muted);text-align:center}
+
 /* ---- review ---- */
 .strip{display:flex;gap:10px;overflow-x:auto;padding:6px 2px 14px}
-.shot{flex:0 0 110px;cursor:pointer;border:2px solid transparent;border-radius:8px;background:#fff;padding:4px;position:relative}
+.shot{flex:0 0 110px;cursor:pointer;border:2px solid transparent;border-radius:10px;background:var(--surface);padding:4px;position:relative}
 .shot.on{border-color:var(--accent)}
-.shot img{width:100px;height:178px;object-fit:cover;border-radius:5px;display:block;background:#ddd}
-.shot .t{font-size:10px;color:var(--muted);text-align:center;padding-top:3px}
-.shot .annot-dot{position:absolute;top:8px;right:8px;background:var(--accent);color:#fff;font-size:10px;padding:1px 5px;border-radius:999px;font-weight:700}
-.viewer{display:none;grid-template-columns:minmax(0,380px) 1fr;gap:20px;margin-top:14px}
+.shot img{width:100px;height:178px;object-fit:cover;border-radius:6px;display:block;background:#222}
+.shot .t{font-size:10px;color:var(--muted);text-align:center;padding-top:3px;font-family:"JetBrains Mono",monospace}
+.shot .annot-dot{position:absolute;top:8px;right:8px;background:var(--accent);color:#09090B;font-size:10px;padding:1px 5px;border-radius:999px;font-weight:800}
+.viewer{display:none;grid-template-columns:minmax(0,380px) 1fr;gap:22px;margin-top:14px}
 .viewer.open{display:grid}
 .canvaswrap{position:relative;width:380px;max-width:100%}
-.canvaswrap img,.canvaswrap canvas{width:100%;display:block;border-radius:10px;border:1px solid var(--line)}
+.canvaswrap img,.canvaswrap canvas{width:100%;display:block;border-radius:12px;border:1px solid var(--line)}
 .canvaswrap canvas{position:absolute;inset:0;touch-action:none;cursor:crosshair}
-.tools{display:flex;gap:8px;align-items:center;margin-top:8px;flex-wrap:wrap}
+.vidbox{margin-bottom:14px;display:none}
+.vidbox.open{display:block}
+.vidbox video{width:100%;max-width:320px;border-radius:14px;border:1px solid var(--line);display:block}
+.tools{display:flex;gap:8px;align-items:center;margin-top:10px;flex-wrap:wrap}
 .swatch{width:22px;height:22px;border-radius:50%;border:2px solid #fff;outline:1px solid var(--line);cursor:pointer}
-.swatch.on{outline:2px solid var(--ink)}
+.swatch.on{outline:2.5px solid var(--accent)}
 .cmt{margin-top:12px}
-.cmt textarea{width:100%;min-height:76px;resize:vertical}
-.shotlist{margin-top:12px;font-size:12px;color:var(--muted);line-height:1.6}
+.cmt textarea{width:100%;min-height:80px;resize:vertical}
+.shotlist{margin-top:12px;font-size:12px;color:var(--muted);line-height:1.65}
 .exportbar{position:fixed;bottom:0;left:0;right:0;background:var(--paper);border-top:1px solid var(--line);padding:12px 22px;display:flex;gap:12px;align-items:center;z-index:60}
 .hint{color:var(--muted);font-size:12px}
 @media(max-width:800px){.viewer.open{grid-template-columns:1fr}}
@@ -73,44 +122,81 @@ select:focus,input:focus,textarea:focus{border-color:var(--ink)}
 </head>
 <body>
 <header>
-  <h1><b>Xtrox</b> · plan &amp; review</h1>
-  <span class="tag on" id="tabPlan">Plan</span>
-  <span class="tag" id="tabReview">Review</span>
+  <h1><b>Xtrox</b> Studio <span class="ver">v2.0</span></h1>
+  <span class="tag on" id="tabPlan">Plan &amp; Style</span>
+  <span class="tag" id="tabReview">Frame Review</span>
   <input type="file" id="planFile" accept=".json" hidden>
   <input type="file" id="revFile" accept=".json" hidden>
   <input type="file" id="thumbFiles" accept="image/*" multiple hidden>
-  <button class="filebtn" onclick="planFile.click()">1 · load plan.json</button>
-  <button class="filebtn ghost" onclick="revFile.click()">2 · load review.json</button>
-  <button class="filebtn ghost" onclick="thumbFiles.click()">3 · load thumbnails</button>
-  <span class="status" id="status">nothing loaded</span>
+  <input type="file" id="vidFile" accept="video/*" hidden>
+  <button class="filebtn" onclick="planFile.click()">1 · plan.json</button>
+  <button class="filebtn ghost" onclick="revFile.click()">2 · review.json</button>
+  <button class="filebtn ghost" onclick="thumbFiles.click()">3 · thumbnails</button>
+  <button class="filebtn ghost" onclick="vidFile.click()">4 · short.mp4</button>
+  <span class="status" id="status">no project loaded</span>
+  <button class="iconbtn" id="themeToggle" title="Toggle Dark / Light Studio">☾ Dark</button>
 </header>
 
 <main>
   <div class="notice" id="hint">
-    <b>Workflow.</b> Load <b>plan.json</b> (from the edit's <code>work/</code> folder), then <b>review.json</b> and the
-    thumbnails from <code>work/review/</code>. On the <b>Plan</b> page pick colours, font, and scene type per line — or leave
-    "Let Claude do it" active. On the <b>Review</b> page click any timeline frame, draw annotations on it, and save notes.
-    Export <b>notes.json</b> and pass it to <code>plan_edit.py --apply-notes notes.json</code>. Everything runs offline.
+    <b>Creator Studio.</b> Pick a one-click <b>Style Preset</b> or customize your <b>Palette + Caption Engine</b> with live 9:16 phone preview. Switch to <b>Frame Review</b> to play the rendered MP4, draw frame annotations (<code>←/→</code> navigate, <code>Ctrl+Z</code> undo), and export <b>notes.json</b> back to Claude. 100% local &amp; offline.
   </div>
 
   <div class="draftbar" id="draftBar">
-    <span>Found an unsaved local draft for this plan.</span>
+    <span>Unsaved local studio draft detected for this plan.</span>
     <button class="mini on" id="restoreDraft">restore draft</button>
     <button class="mini" id="discardDraft">discard</button>
   </div>
 
   <section id="pagePlan">
-    <div class="globalbar">
-      <label>palette</label><select id="gPalette"></select>
-      <label>font</label><select id="gFont"><option value="mono">mono</option><option value="grotesk">grotesk</option></select>
-      <label>caption px</label><input type="number" id="gSize" min="36" max="110" style="width:72px" value="62">
-      <span class="rtpill" id="rtPill">runtime: —</span>
+    <div class="presetbar" id="presetBar">
+      <span class="lbl">Quick Vibes:</span>
     </div>
-    <div id="segList"></div>
-    <button class="mini" id="addFsAny">+ full-screen scene at end</button>
+
+    <div class="globalbar">
+      <label>Palette</label><select id="gPalette"></select>
+      <label>Caption Style</label><select id="gCapStyle"></select>
+      <label>Font</label><select id="gFont"><option value="mono">mono</option><option value="grotesk">grotesk</option></select>
+      <label>Size</label><input type="number" id="gSize" min="36" max="110" style="width:66px" value="62">
+      <label style="display:inline-flex;align-items:center;gap:5px;cursor:pointer">
+        <input type="checkbox" id="gAmbient"> Ambient Bed
+      </label>
+      <span class="rtpill" id="rtPill">runtime: —</span>
+      <span class="scorepill" id="scorePill">Retention: —</span>
+    </div>
+
+    <div class="planlayout">
+      <div>
+        <div id="segList"></div>
+        <button class="mini" id="addFsAny">+ full-screen scene at end</button>
+      </div>
+
+      <aside class="previewdock">
+        <div class="dockhead">
+          <span>Live 9:16 Preview</span>
+          <label style="font-weight:500;cursor:pointer;display:flex;align-items:center;gap:5px">
+            <input type="checkbox" id="toggleSafe" checked> Safe Zones
+          </label>
+        </div>
+        <div class="phoneshell" id="phoneShell">
+          <div class="notch"></div>
+          <div class="mocksubject" id="mockSubject"></div>
+          <div class="safezone on" id="safeBox"></div>
+          <div class="uichrome on" id="uiChrome">
+            <div class="uirail"><span>♥</span><span>💬</span><span>🔖</span><span>↗</span></div>
+            <div class="uibottom"><b>@creator</b><br>Minimal retention edit · original sound</div>
+          </div>
+          <div class="previewcap" id="previewCap">Load plan.json or click any line to preview style</div>
+        </div>
+        <div class="dockmeta" id="dockMeta">warm-paper · minimal-pop</div>
+      </aside>
+    </div>
   </section>
 
   <section id="pageReview" style="display:none">
+    <div class="vidbox" id="vidBox">
+      <video id="vidPlayer" controls playsinline></video>
+    </div>
     <div class="strip" id="strip"></div>
     <div class="viewer" id="viewer">
       <div>
@@ -119,10 +205,11 @@ select:focus,input:focus,textarea:focus{border-color:var(--ink)}
           <canvas id="draw"></canvas>
         </div>
         <div class="tools">
-          <span class="swatch" data-c="#E03616" style="background:#E03616" title="Accent red"></span>
-          <span class="swatch" data-c="#111111" style="background:#111111" title="Ink"></span>
-          <span class="swatch" data-c="#FFFFFF" style="background:#FFFFFF" title="White"></span>
+          <span class="swatch" data-c="#E03616" style="background:#E03616" title="Red"></span>
+          <span class="swatch" data-c="#A3E635" style="background:#A3E635" title="Neon Lime"></span>
           <span class="swatch" data-c="#3B82F6" style="background:#3B82F6" title="Blue"></span>
+          <span class="swatch" data-c="#FFFFFF" style="background:#FFFFFF" title="White"></span>
+          <span class="swatch" data-c="#111111" style="background:#111111" title="Black"></span>
           <select id="penSize"><option>3</option><option selected>5</option><option>9</option><option>14</option></select>
           <button class="mini" id="undoPen">undo</button>
           <button class="mini" id="redoPen">redo</button>
@@ -132,8 +219,8 @@ select:focus,input:focus,textarea:focus{border-color:var(--ink)}
       <div>
         <div id="shotInfo"></div>
         <div class="cmt">
-          <textarea id="cmtBox" placeholder="comment on this frame — what should change?"></textarea>
-          <button class="mini on" id="saveCmt" style="margin-top:8px">save comment</button>
+          <textarea id="cmtBox" placeholder="leave frame direction for Claude (e.g. 'punch in tighter, highlight 23 in lime')"></textarea>
+          <button class="mini on" id="saveCmt" style="margin-top:8px">save frame note</button>
         </div>
         <div class="shotlist" id="cmtLog"></div>
       </div>
@@ -152,48 +239,98 @@ select:focus,input:focus,textarea:focus{border-color:var(--ink)}
 const $ = id => document.getElementById(id);
 let plan = null, review = null, thumbs = {}, edits = {}, comments = [],
     strokesByShot = {}, redoByShot = {}, currentShot = null,
-    drawing = false, dirty = false;
-const statusParts = { plan: "", review: "", thumbs: 0 };
+    previewTarget = null, drawing = false, dirty = false;
+const statusParts = { plan: "", review: "", thumbs: 0, video: "" };
 
 const PALETTES = {
-  "warm-paper": ["#FAF9F6","#111111","#E03616"],
-  "pure-dark": ["#0A0A0A","#FFFFFF","#3B82F6"],
-  "mint-clinic": ["#F7FAF7","#0F172A","#0E9F6E"],
-  "sand-editorial": ["#F6F1E7","#1C1917","#B45309"],
-  "ink-highcontrast": ["#FFFFFF","#0A0A0A","#EA580C"]
+  "warm-paper":      { bg:"#FAF9F6", ink:"#111111", accent:"#E03616", panel:"#F0EEE9", font:"mono",    style:"minimal-pop" },
+  "obsidian-neon":   { bg:"#09090B", ink:"#FAFAFA", accent:"#A3E635", panel:"#18181B", font:"grotesk", style:"pill-highlight" },
+  "linear-violet":   { bg:"#0B0C10", ink:"#F3F4F6", accent:"#8B5CF6", panel:"#151722", font:"grotesk", style:"karaoke-glow" },
+  "apple-keynote":   { bg:"#F5F5F7", ink:"#1D1D1F", accent:"#0071E3", panel:"#E8E8ED", font:"grotesk", style:"editorial-clean" },
+  "monochrome-ink":  { bg:"#050505", ink:"#FFFFFF", accent:"#FACC15", panel:"#141414", font:"grotesk", style:"kinetic-stack" },
+  "sunset-studio":   { bg:"#120F16", ink:"#FDF8F5", accent:"#FB7185", panel:"#1E1924", font:"grotesk", style:"pill-highlight" },
+  "pure-dark":       { bg:"#0A0A0A", ink:"#FFFFFF", accent:"#3B82F6", panel:"#141414", font:"grotesk", style:"karaoke-glow" },
+  "mint-clinic":     { bg:"#F7FAF7", ink:"#0F172A", accent:"#0E9F6E", panel:"#EAF3EE", font:"grotesk", style:"minimal-pop" },
+  "sand-editorial":  { bg:"#F6F1E7", ink:"#1C1917", accent:"#B45309", panel:"#EDE5D4", font:"mono",    style:"editorial-clean" },
+  "ink-highcontrast":{ bg:"#FFFFFF", ink:"#0A0A0A", accent:"#EA580C", panel:"#F5F5F4", font:"grotesk", style:"kinetic-stack" }
 };
+
+const PRESETS = [
+  { id:"creator-viral",     name:"Creator Viral",     palette:"obsidian-neon",  font:"grotesk", style:"pill-highlight",  size:66 },
+  { id:"minimal-classic",   name:"Minimal Classic",   palette:"warm-paper",     font:"mono",    style:"minimal-pop",     size:62 },
+  { id:"ai-tech",           name:"AI / Tech Glow",    palette:"linear-violet",  font:"grotesk", style:"karaoke-glow",    size:64 },
+  { id:"podcast-editorial", name:"Podcast Editorial", palette:"sand-editorial", font:"grotesk", style:"editorial-clean", size:58 },
+  { id:"documentary-vox",   name:"Documentary Vox",   palette:"monochrome-ink", font:"grotesk", style:"kinetic-stack",   size:68 },
+  { id:"cupertino-clean",   name:"Cupertino Clean",   palette:"apple-keynote",  font:"grotesk", style:"editorial-clean", size:60 }
+];
+
+const CAP_STYLES = [
+  ["minimal-pop",     "minimal-pop (spring accent)"],
+  ["pill-highlight",  "pill-highlight (viral capsule)"],
+  ["karaoke-glow",    "karaoke-glow (neon halo)"],
+  ["editorial-clean", "editorial-clean (calm underline)"],
+  ["kinetic-stack",   "kinetic-stack (1-2w punchy)"]
+];
+
 const TYPES = ["a-roll-hook","a-roll","b-roll","full-screen"];
 const FS_KINDS = ["statement","question","list","stat","quote"];
 
 function esc(s) {
-  return String(s ?? "")
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;");
+  return String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
 }
 
-function updateStatus() {
-  const parts = [];
-  if (statusParts.plan) parts.push(statusParts.plan);
-  if (statusParts.review) parts.push(statusParts.review);
-  if (statusParts.thumbs > 0) parts.push(statusParts.thumbs + " thumbs");
-  $("status").textContent = parts.length ? parts.join(" · ") : "nothing loaded";
+function isDarkHex(hex) {
+  const h = hex.replace("#","");
+  const r = parseInt(h.slice(0,2),16), g = parseInt(h.slice(2,4),16), b = parseInt(h.slice(4,6),16);
+  return (0.299*r + 0.587*g + 0.114*b)/255 < 0.48;
 }
 
-function markDirty() {
-  dirty = true;
-  $("dirty").textContent = "unsaved edits — export notes.json before closing";
-  updateRuntimePill();
+/* ---------- studio dark mode ---------- */
+function applyStudioDark(on) {
+  document.body.classList.toggle("dark", on);
+  $("themeToggle").textContent = on ? "☀ Light" : "☾ Dark";
+  localStorage.setItem("xtrox_studio_dark", on ? "1" : "0");
 }
+applyStudioDark(localStorage.getItem("xtrox_studio_dark") === "1");
+$("themeToggle").onclick = () => applyStudioDark(!document.body.classList.contains("dark"));
 
-function draftKey() {
-  return "xtrox_" + (plan?.source || "plan");
-}
+/* ---------- init controls ---------- */
+Object.entries(PALETTES).forEach(([k, v]) => {
+  const o = document.createElement("option");
+  o.value = k; o.textContent = k;
+  $("gPalette").appendChild(o);
+});
+CAP_STYLES.forEach(([val, label]) => {
+  const o = document.createElement("option");
+  o.value = val; o.textContent = label;
+  $("gCapStyle").appendChild(o);
+});
+PRESETS.forEach(pr => {
+  const pal = PALETTES[pr.palette];
+  const btn = document.createElement("button");
+  btn.className = "presetpill";
+  btn.dataset.pid = pr.id;
+  btn.innerHTML = `<span class="pdot" style="background:${pal.accent};outline:2px solid ${pal.bg}"></span>${esc(pr.name)}`;
+  btn.onclick = () => {
+    if (!plan) {
+      plan = { version: 2, theme: {}, segments: [], fullscreens: [] };
+    }
+    plan.theme = { palette: pr.palette, font: pr.font, caption_style: pr.style, caption_size: pr.size };
+    $("gPalette").value = pr.palette;
+    $("gCapStyle").value = pr.style;
+    $("gFont").value = pr.font;
+    $("gSize").value = pr.size;
+    document.querySelectorAll(".presetpill").forEach(x => x.classList.toggle("active", x.dataset.pid === pr.id));
+    renderPreview();
+    markDirty();
+  };
+  $("presetBar").appendChild(btn);
+});
 
-function swatchColor() {
-  return document.querySelector(".swatch.on")?.dataset.c || "#E03616";
-}
+$("toggleSafe").onchange = e => {
+  $("safeBox").classList.toggle("on", e.target.checked);
+  $("uiChrome").classList.toggle("on", e.target.checked);
+};
 
 (function initSwatches() {
   const sws = document.querySelectorAll(".swatch");
@@ -203,50 +340,148 @@ function swatchColor() {
     s.classList.add("on");
   });
 })();
+function swatchColor() { return document.querySelector(".swatch.on")?.dataset.c || "#E03616"; }
 
-Object.keys(PALETTES).forEach(k => {
-  const o = document.createElement("option");
-  o.value = k;
-  o.textContent = k;
-  $("gPalette").appendChild(o);
-});
-$("gPalette").value = "warm-paper";
+function updateStatus() {
+  const parts = [];
+  if (statusParts.plan) parts.push(statusParts.plan);
+  if (statusParts.review) parts.push(statusParts.review);
+  if (statusParts.thumbs > 0) parts.push(statusParts.thumbs + " thumbs");
+  if (statusParts.video) parts.push(statusParts.video);
+  $("status").textContent = parts.length ? parts.join(" · ") : "no project loaded";
+}
 
-function updateRuntimePill() {
-  const pill = $("rtPill");
-  if (!plan || !plan.segments) {
+function markDirty() {
+  dirty = true;
+  $("dirty").textContent = "unsaved studio changes — export notes.json";
+  updateMetrics();
+  renderPreview();
+}
+
+function draftKey() { return "xtrox2_" + (plan?.source || "plan"); }
+
+function updateMetrics() {
+  const pill = $("rtPill"), sp = $("scorePill");
+  if (!plan || !plan.segments?.length) {
     pill.textContent = "runtime: —";
-    pill.className = "rtpill";
+    sp.textContent = "Retention: —";
     return;
   }
+  const activeSegs = plan.segments.filter(s => !edits[s.id]?.drop);
   let aroll = 0;
-  plan.segments.forEach(s => {
-    if (!edits[s.id]?.drop) aroll += Math.max(0, s.src_end - s.src_start);
-  });
+  activeSegs.forEach(s => aroll += Math.max(0, s.src_end - s.src_start));
   let fsDur = 0;
-  (plan.fullscreens || []).forEach(f => {
-    if (!edits[f.after]?.drop) fsDur += Number(f.hold || 2.0);
-  });
+  const activeFs = (plan.fullscreens || []).filter(f => !edits[f.after]?.drop);
+  activeFs.forEach(f => fsDur += Number(f.hold || 2.0));
   const total = aroll + fsDur;
-  pill.textContent = `runtime ≈ ${total.toFixed(1)}s (${aroll.toFixed(1)}s talk + ${fsDur.toFixed(1)}s scenes)`;
-  pill.className = "rtpill " + (total >= 25 && total <= 55 ? "good" : "warn");
+
+  pill.textContent = `${total.toFixed(1)}s (${aroll.toFixed(1)}s talk + ${fsDur.toFixed(1)}s cards)`;
+  pill.className = "rtpill " + (total >= 24 && total <= 55 ? "good" : "warn");
+
+  // Live retention score estimate
+  const hookWords = (activeSegs[0]?.text || "").split(/\s+/).filter(Boolean).length;
+  let score = 50;
+  if (hookWords > 0 && hookWords <= 12) score += 16; else if (hookWords <= 16) score += 10;
+  if (total >= 24 && total <= 46) score += 14; else if (total >= 18 && total <= 56) score += 9;
+  if (activeFs.length >= 1) score += 10;
+  const brolls = activeSegs.filter(s => (edits[s.id]?.type || s.type) === "b-roll").length;
+  if (brolls >= 1) score += 6;
+  if (/\d/.test(activeSegs.map(s => s.text).join(" "))) score += 4;
+  score = Math.min(100, score);
+  sp.textContent = `Retention: ${score}/100`;
 }
+
+/* ---------- Live 9:16 Phone Simulator ---------- */
+function renderPreview() {
+  const palName = $("gPalette").value || "warm-paper";
+  const cstyle = $("gCapStyle").value || "minimal-pop";
+  const fontFam = $("gFont").value || "mono";
+  const pal = PALETTES[palName] || PALETTES["warm-paper"];
+  const shell = $("phoneShell"), cap = $("previewCap"), subj = $("mockSubject");
+
+  const isFs = previewTarget?.isFs;
+  shell.style.background = isFs
+    ? `radial-gradient(circle at 50% 45%, ${pal.accent}22, ${pal.bg} 72%)`
+    : `linear-gradient(180deg, ${pal.panel}, ${pal.bg})`;
+  shell.style.color = pal.ink;
+  cap.style.fontFamily = fontFam === "mono"
+    ? '"JetBrains Mono","Consolas",monospace'
+    : '"Inter",-apple-system,sans-serif';
+
+  $("dockMeta").textContent = `${palName} · ${cstyle} · ${fontFam}`;
+
+  if (isFs) {
+    subj.style.display = "none";
+    cap.style.marginTop = "0";
+    const fs = previewTarget.data;
+    cap.innerHTML = `
+      <div style="display:inline-block;padding:2px 10px;border-radius:999px;border:1px solid ${pal.accent};color:${pal.accent};font-size:9px;font-weight:800;margin-bottom:12px">${esc((fs.kind || "KEY POINT").toUpperCase())}</div>
+      <div style="font-size:${fs.kind==='stat'?'38px':'20px'};font-weight:800;line-height:1.15;color:${fs.kind==='stat'?pal.accent:pal.ink}">${esc(fs.text || "KEY POINT")}</div>
+      ${fs.sub ? `<div style="font-size:11px;color:${pal.muted || '#888'};margin-top:8px">${esc(fs.sub)}</div>` : ""}
+      <div style="width:36px;height:3px;background:${pal.accent};margin:12px auto 0;border-radius:3px"></div>`;
+    return;
+  }
+
+  subj.style.display = "";
+  cap.style.marginTop = "125px";
+  const seg = previewTarget?.data || plan?.segments?.[0];
+  const sampleText = seg?.text || "Everyone thinks cold email is dead.";
+  const segType = seg ? (edits[seg.id]?.type || seg.type) : "a-roll-hook";
+  const kw = (seg ? (edits[seg.id]?.keyword ?? seg.keyword) : "dead") || "";
+
+  if (segType === "b-roll" && (kw || seg?.broll?.param)) {
+    const hero = (kw || seg?.broll?.param || "FOCUS").toUpperCase();
+    cap.style.marginTop = "0";
+    cap.innerHTML = `<div style="font-size:30px;font-weight:900;color:${pal.accent};text-shadow:${cstyle==='karaoke-glow'?`0 0 18px ${pal.accent}`:'none'}">${esc(hero)}</div>`;
+    return;
+  }
+
+  const maxW = cstyle === "kinetic-stack" ? 2 : (cstyle === "editorial-clean" ? 5 : 3);
+  const words = sampleText.trim().split(/\s+/).slice(0, maxW);
+  const pillFg = isDarkHex(pal.accent) ? "#FFFFFF" : "#09090B";
+
+  const htmlWords = words.map((w, idx) => {
+    const disp = (cstyle === "kinetic-stack" || segType === "a-roll-hook") && cstyle !== "editorial-clean"
+      ? w.toUpperCase() : w;
+    const bare = w.replace(/[.,!?";:]/g, "").toLowerCase();
+    const isHit = (kw && bare === kw.toLowerCase()) || /\d/.test(bare) || idx === Math.min(1, words.length - 1);
+
+    if (cstyle === "pill-highlight" && isHit) {
+      return `<span style="background:${pal.accent};color:${pillFg};padding:2px 7px;border-radius:7px;font-weight:800">${esc(disp)}</span>`;
+    }
+    if (cstyle === "karaoke-glow" && isHit) {
+      return `<span style="color:${pal.accent};text-shadow:0 0 14px ${pal.accent};font-weight:800">${esc(disp)}</span>`;
+    }
+    if (cstyle === "editorial-clean" && isHit) {
+      return `<span style="color:${pal.accent};text-decoration:underline;text-underline-offset:3px;font-weight:700">${esc(disp)}</span>`;
+    }
+    if (isHit) {
+      return `<span style="color:${pal.accent};font-weight:800">${esc(disp)}</span>`;
+    }
+    return `<span style="opacity:.84;font-weight:700">${esc(disp)}</span>`;
+  }).join(" ");
+
+  cap.innerHTML = `<div style="font-size:${cstyle==='kinetic-stack'?'18px':'15.5px'};line-height:1.35">${htmlWords}</div>`;
+}
+renderPreview();
 
 /* ---------- loading ---------- */
 $("planFile").onchange = e => {
-  const f = e.target.files[0];
-  if (!f) return;
+  const f = e.target.files[0]; if (!f) return;
   f.text().then(t => {
     plan = JSON.parse(t);
-    plan.theme = plan.theme || { palette: "warm-paper", font: "mono", caption_size: 62 };
+    const palDef = PALETTES[plan.theme?.palette] || PALETTES["warm-paper"];
+    plan.theme = {
+      palette: plan.theme?.palette || "warm-paper",
+      font: plan.theme?.font || palDef.font,
+      caption_style: plan.theme?.caption_style || palDef.style,
+      caption_size: plan.theme?.caption_size || 62
+    };
     plan.fullscreens = plan.fullscreens || [];
-    edits = {};
-    comments = [];
-    strokesByShot = {};
-    redoByShot = {};
-    dirty = false;
-    $("dirty").textContent = "";
-    statusParts.plan = `plan: ${plan.segments?.length || 0} segments, ${plan.fullscreens.length} full-screens`;
+    edits = {}; comments = []; strokesByShot = {}; redoByShot = {};
+    previewTarget = plan.segments?.[0] ? { isFs: false, data: plan.segments[0] } : null;
+    dirty = false; $("dirty").textContent = "";
+    statusParts.plan = `plan: ${plan.segments?.length || 0} segs, ${plan.fullscreens.length} scenes`;
     updateStatus();
     renderPlan();
 
@@ -261,9 +496,8 @@ $("planFile").onchange = e => {
           if (d.strokesByShot) strokesByShot = d.strokesByShot;
           if (d.theme) plan.theme = { ...plan.theme, ...d.theme };
           if (d.fullscreens) plan.fullscreens = d.fullscreens;
-          renderPlan();
-          renderStrip();
-          markDirty();
+          if (d.bgm !== undefined) plan.bgm = d.bgm;
+          renderPlan(); renderStrip(); markDirty();
         } catch (_) {}
         $("draftBar").classList.remove("open");
       };
@@ -276,8 +510,7 @@ $("planFile").onchange = e => {
 };
 
 $("revFile").onchange = e => {
-  const f = e.target.files[0];
-  if (!f) return;
+  const f = e.target.files[0]; if (!f) return;
   f.text().then(t => {
     review = JSON.parse(t);
     statusParts.review = `review: ${review.shots?.length || 0} frames`;
@@ -287,8 +520,7 @@ $("revFile").onchange = e => {
 };
 
 $("thumbFiles").onchange = e => {
-  const files = [...e.target.files];
-  files.forEach(f => {
+  [...e.target.files].forEach(f => {
     const r = new FileReader();
     r.onload = () => {
       thumbs[f.name] = r.target.result;
@@ -303,79 +535,81 @@ $("thumbFiles").onchange = e => {
   });
 };
 
-/* ---------- plan page ---------- */
+$("vidFile").onchange = e => {
+  const f = e.target.files[0]; if (!f) return;
+  $("vidPlayer").src = URL.createObjectURL(f);
+  $("vidBox").classList.add("open");
+  statusParts.video = f.name;
+  updateStatus();
+  setTab(false);
+};
+
+/* ---------- tabs ---------- */
 $("tabPlan").onclick = () => setTab(true);
 $("tabReview").onclick = () => setTab(false);
-
 function setTab(planTab) {
   $("pagePlan").style.display = planTab ? "" : "none";
   $("pageReview").style.display = planTab ? "none" : "";
   $("tabPlan").classList.toggle("on", planTab);
   $("tabReview").classList.toggle("on", !planTab);
-  if (!planTab && !review && plan) {
-    alert("Load review.json + thumbnails from work/review/ to annotate timeline frames.");
-  }
 }
 
+/* ---------- plan rendering ---------- */
 function renderPlan() {
   if (!plan) return;
   $("gPalette").value = plan.theme?.palette || "warm-paper";
+  $("gCapStyle").value = plan.theme?.caption_style || (PALETTES[plan.theme?.palette]?.style || "minimal-pop");
   $("gFont").value = plan.theme?.font || "mono";
   $("gSize").value = plan.theme?.caption_size || 62;
+  $("gAmbient").checked = Boolean(plan.bgm);
 
   const list = $("segList");
   list.innerHTML = "";
   const fsByAfter = {};
-  (plan.fullscreens || []).forEach(fs => {
-    (fsByAfter[fs.after] = fsByAfter[fs.after] || []).push(fs);
-  });
+  (plan.fullscreens || []).forEach(fs => (fsByAfter[fs.after] = fsByAfter[fs.after] || []).push(fs));
 
   (plan.segments || []).forEach(seg => {
     const ed = edits[seg.id] || {};
     const curType = ed.type || seg.type;
     const el = document.createElement("div");
     el.className = "seg" + (ed.drop ? " dropped" : "");
+    const punchHtml = seg.zoom_punch ? `<span class="punchbadge">1.06× punch-in</span>` : "";
     el.innerHTML = `
       <div class="seghead">
         <span class="sid">${esc(seg.id)}</span>
         <span class="typebadge ${curType.includes("hook") ? "hook" : ""} ${esc(curType)}">${esc(curType)}</span>
-        <span class="tstamp">src ${Number(seg.src_start).toFixed(2)}s – ${Number(seg.src_end).toFixed(2)}s</span>
+        ${punchHtml}
+        <span class="tstamp">${Number(seg.src_start).toFixed(2)}s – ${Number(seg.src_end).toFixed(2)}s</span>
       </div>
       <div class="segtext">${esc(seg.text || "(no text)")}</div>
       <div class="segctrls">
         <select data-k="type">${TYPES.map(t => `<option value="${esc(t)}" ${t === curType ? "selected" : ""}>${esc(t)}</option>`).join("")}</select>
         <input type="text" data-k="keyword" placeholder="accent keyword" value="${esc(ed.keyword ?? seg.keyword ?? "")}" size="15">
         <button class="mini ${ed.auto ? "on" : ""}" data-k="auto">${ed.auto ? "auto ✓" : "Let Claude do it"}</button>
-        <button class="mini warn" data-k="drop">${ed.drop ? "restore" : "drop line"}</button>
-        <button class="mini" data-k="fs">+ full-screen after</button>
+        <button class="mini warn" data-k="drop">${ed.drop ? "restore" : "drop"}</button>
+        <button class="mini" data-k="fs">+ card after</button>
       </div>
       <div class="addfs" data-fs>
         <div class="row">
           <select data-k="fsKind">${FS_KINDS.map(k => `<option value="${esc(k)}">${esc(k)}</option>`).join("")}</select>
-          <input type="text" data-k="fsText" placeholder="big text (e.g. 92%)" size="18">
-          <input type="text" data-k="fsSub" placeholder="qualifier / subtext" size="22">
-          <input type="number" data-k="fsHold" step="0.2" min="1.2" max="4.5" value="2.0" style="width:68px" title="Hold seconds">
-          <button class="mini on" data-k="fsAdd">add card</button>
+          <input type="text" data-k="fsText" placeholder="headline (e.g. 23 CALLS)" size="18">
+          <input type="text" data-k="fsSub" placeholder="qualifier below" size="20">
+          <input type="number" data-k="fsHold" step="0.2" min="1.2" max="4.5" value="2.0" style="width:64px">
+          <button class="mini on" data-k="fsAdd">add</button>
         </div>
       </div>`;
+
+    el.onmouseenter = () => { previewTarget = { isFs: false, data: seg }; renderPreview(); };
+    el.onclick = () => { previewTarget = { isFs: false, data: seg }; renderPreview(); };
 
     el.querySelectorAll("[data-k]").forEach(node => {
       const k = node.dataset.k;
       if (node.tagName === "BUTTON") {
-        node.onclick = () => {
-          if (k === "auto") {
-            edits[seg.id] = { ...edits[seg.id], auto: !edits[seg.id]?.auto };
-            renderPlan();
-            markDirty();
-          }
-          if (k === "drop") {
-            edits[seg.id] = { ...edits[seg.id], drop: !edits[seg.id]?.drop };
-            renderPlan();
-            markDirty();
-          }
-          if (k === "fs") {
-            el.querySelector("[data-fs]").classList.toggle("open");
-          }
+        node.onclick = ev => {
+          ev.stopPropagation();
+          if (k === "auto") { edits[seg.id] = { ...edits[seg.id], auto: !edits[seg.id]?.auto }; renderPlan(); markDirty(); }
+          if (k === "drop") { edits[seg.id] = { ...edits[seg.id], drop: !edits[seg.id]?.drop }; renderPlan(); markDirty(); }
+          if (k === "fs") { el.querySelector("[data-fs]").classList.toggle("open"); }
           if (k === "fsAdd") {
             const fs = {
               id: "FS" + String((plan.fullscreens?.length || 0) + 1).padStart(2, "0"),
@@ -384,17 +618,16 @@ function renderPlan() {
               text: el.querySelector('[data-k="fsText"]').value.trim() || "KEY POINT",
               sub: el.querySelector('[data-k="fsSub"]').value.trim() || "",
               hold: parseFloat(el.querySelector('[data-k="fsHold"]').value) || 2.0,
-              keyword: null,
-              frames: []
+              keyword: null, frames: []
             };
             plan.fullscreens.push(fs);
-            statusParts.plan = `plan: ${plan.segments.length} segments, ${plan.fullscreens.length} full-screens`;
-            updateStatus();
-            renderPlan();
-            markDirty();
+            previewTarget = { isFs: true, data: fs };
+            statusParts.plan = `plan: ${plan.segments.length} segs, ${plan.fullscreens.length} scenes`;
+            updateStatus(); renderPlan(); markDirty();
           }
         };
       } else {
+        node.onclick = ev => ev.stopPropagation();
         node.onchange = () => {
           if (k === "type" || k === "keyword") {
             edits[seg.id] = { ...edits[seg.id], [k]: node.value };
@@ -406,34 +639,33 @@ function renderPlan() {
     });
     list.appendChild(el);
 
-    // Inline full-screen cards anchored after this segment
     (fsByAfter[seg.id] || []).forEach(fs => {
       const card = document.createElement("div");
       card.className = "fscard";
       card.innerHTML = `
         <div class="fshead">
           <b style="color:var(--accent)">${esc(fs.id)}</b>
-          <span>full-screen after <b>${esc(seg.id)}</b></span>
-          <button class="mini warn" style="margin-left:auto" data-del="${esc(fs.id)}">remove scene</button>
+          <span>full-screen card after <b>${esc(seg.id)}</b></span>
+          <button class="mini warn" style="margin-left:auto" data-del="${esc(fs.id)}">remove</button>
         </div>
         <div class="fsrow">
           <select data-fsk="kind">${FS_KINDS.map(k => `<option value="${esc(k)}" ${k === fs.kind ? "selected" : ""}>${esc(k)}</option>`).join("")}</select>
-          <input type="text" data-fsk="text" value="${esc(fs.text)}" size="20" placeholder="main headline">
-          <input type="text" data-fsk="sub" value="${esc(fs.sub || "")}" size="22" placeholder="subtext">
-          <input type="text" data-fsk="keyword" value="${esc(fs.keyword || "")}" size="12" placeholder="accent word">
-          <input type="number" data-fsk="hold" step="0.2" min="1.2" max="5.0" value="${Number(fs.hold || 2.0)}" style="width:68px" title="hold (s)">
+          <input type="text" data-fsk="text" value="${esc(fs.text)}" size="18" placeholder="headline">
+          <input type="text" data-fsk="sub" value="${esc(fs.sub || "")}" size="20" placeholder="subtext">
+          <input type="text" data-fsk="keyword" value="${esc(fs.keyword || "")}" size="11" placeholder="accent">
+          <input type="number" data-fsk="hold" step="0.2" min="1.2" max="5.0" value="${Number(fs.hold || 2.0)}" style="width:64px">
         </div>`;
+      card.onmouseenter = () => { previewTarget = { isFs: true, data: fs }; renderPreview(); };
       card.querySelector("[data-del]").onclick = () => {
         plan.fullscreens = plan.fullscreens.filter(x => x.id !== fs.id);
-        statusParts.plan = `plan: ${plan.segments.length} segments, ${plan.fullscreens.length} full-screens`;
-        updateStatus();
-        renderPlan();
-        markDirty();
+        statusParts.plan = `plan: ${plan.segments.length} segs, ${plan.fullscreens.length} scenes`;
+        updateStatus(); renderPlan(); markDirty();
       };
       card.querySelectorAll("[data-fsk]").forEach(inp => {
         inp.onchange = () => {
           const key = inp.dataset.fsk;
           fs[key] = key === "hold" ? (parseFloat(inp.value) || 2.0) : inp.value;
+          previewTarget = { isFs: true, data: fs };
           markDirty();
         };
       });
@@ -441,29 +673,40 @@ function renderPlan() {
     });
   });
 
-  updateRuntimePill();
+  updateMetrics();
+  renderPreview();
 }
 
-$("gPalette").onchange = () => { if (!plan) return; plan.theme.palette = $("gPalette").value; markDirty(); };
-$("gFont").onchange = () => { if (!plan) return; plan.theme.font = $("gFont").value; markDirty(); };
-$("gSize").onchange = () => { if (!plan) return; plan.theme.caption_size = parseInt($("gSize").value, 10) || 62; markDirty(); };
+$("gPalette").onchange = () => {
+  const palName = $("gPalette").value;
+  if (plan) plan.theme.palette = palName;
+  document.querySelectorAll(".presetpill").forEach(x => x.classList.remove("active"));
+  markDirty();
+};
+$("gCapStyle").onchange = () => {
+  if (plan) plan.theme.caption_style = $("gCapStyle").value;
+  document.querySelectorAll(".presetpill").forEach(x => x.classList.remove("active"));
+  markDirty();
+};
+$("gFont").onchange = () => { if (plan) plan.theme.font = $("gFont").value; markDirty(); };
+$("gSize").onchange = () => { if (plan) plan.theme.caption_size = parseInt($("gSize").value, 10) || 62; markDirty(); };
+$("gAmbient").onchange = e => {
+  if (!plan) return;
+  plan.bgm = e.target.checked ? { path: "procedural-ambient", level_db: -25, duck: true } : null;
+  markDirty();
+};
+
 $("addFsAny").onclick = () => {
   if (!plan || !plan.segments?.length) return;
   const last = plan.segments[plan.segments.length - 1];
-  plan.fullscreens.push({
+  const fs = {
     id: "FS" + String(plan.fullscreens.length + 1).padStart(2, "0"),
-    kind: "statement",
-    after: last.id,
-    text: "KEY TAKEAWAY",
-    sub: "",
-    hold: 2.0,
-    keyword: null,
-    frames: []
-  });
-  statusParts.plan = `plan: ${plan.segments.length} segments, ${plan.fullscreens.length} full-screens`;
-  updateStatus();
-  renderPlan();
-  markDirty();
+    kind: "statement", after: last.id, text: "KEY TAKEAWAY", sub: "", hold: 2.0, keyword: null, frames: []
+  };
+  plan.fullscreens.push(fs);
+  previewTarget = { isFs: true, data: fs };
+  statusParts.plan = `plan: ${plan.segments.length} segs, ${plan.fullscreens.length} scenes`;
+  updateStatus(); renderPlan(); markDirty();
 };
 
 /* ---------- review page ---------- */
@@ -489,17 +732,15 @@ function renderStrip() {
 
 function currentStrokes() {
   if (currentShot === null) return [];
-  if (!strokesByShot[currentShot]) strokesByShot[currentShot] = [];
-  return strokesByShot[currentShot];
+  return (strokesByShot[currentShot] = strokesByShot[currentShot] || []);
 }
-
 function currentRedo() {
   if (currentShot === null) return [];
-  if (!redoByShot[currentShot]) redoByShot[currentShot] = [];
-  return redoByShot[currentShot];
+  return (redoByShot[currentShot] = redoByShot[currentShot] || []);
 }
 
 function openShot(i) {
+  if (!review || i < 0 || i >= review.shots.length) return;
   currentShot = i;
   document.querySelectorAll(".shot").forEach(s => s.classList.toggle("on", +s.dataset.i === i));
   const sh = review.shots[i];
@@ -507,6 +748,9 @@ function openShot(i) {
   $("viewer").classList.add("open");
   $("shotInfo").innerHTML = `<b style="color:var(--accent)">${esc(sh.seg || sh.kind)}</b> @ ${Number(sh.t).toFixed(2)}s — <span style="color:var(--muted)">${esc(sh.text || "")}</span>`;
   $("cmtBox").value = comments.find(c => c.shot === i)?.text || "";
+  if ($("vidPlayer").src) {
+    try { $("vidPlayer").currentTime = Number(sh.t) || 0; } catch (_) {}
+  }
   const img = $("bigImg"), cv = $("draw");
   const syncCanvas = () => {
     cv.width = img.clientWidth || 380;
@@ -530,8 +774,7 @@ function pos(e) {
 }
 function startDraw(e) {
   if (currentShot === null) return;
-  e.preventDefault();
-  drawing = true;
+  e.preventDefault(); drawing = true;
   redoByShot[currentShot] = [];
   const list = currentStrokes();
   list.push({ c: swatchColor(), w: +$("penSize").value, pts: [pos(e)] });
@@ -547,9 +790,7 @@ function moveDraw(e) {
 }
 function endDraw() {
   if (!drawing) return;
-  drawing = false;
-  renderStrip();
-  markDirty();
+  drawing = false; renderStrip(); markDirty();
 }
 cv.addEventListener("mousedown", startDraw);
 cv.addEventListener("mousemove", moveDraw);
@@ -561,17 +802,11 @@ cv.addEventListener("touchend", endDraw);
 function paintStroke(st) {
   if (!st || !st.pts?.length) return;
   const ctx = cv.getContext("2d");
-  ctx.strokeStyle = st.c;
-  ctx.lineWidth = st.w;
-  ctx.lineCap = "round";
-  ctx.lineJoin = "round";
-  const p = st.pts;
-  ctx.beginPath();
-  ctx.moveTo(p[0][0], p[0][1]);
+  ctx.strokeStyle = st.c; ctx.lineWidth = st.w; ctx.lineCap = "round"; ctx.lineJoin = "round";
+  const p = st.pts; ctx.beginPath(); ctx.moveTo(p[0][0], p[0][1]);
   for (let i = 1; i < p.length; i++) ctx.lineTo(p[i][0], p[i][1]);
   ctx.stroke();
 }
-
 function repaint() {
   const ctx = cv.getContext("2d");
   ctx.clearRect(0, 0, cv.width, cv.height);
@@ -580,30 +815,26 @@ function repaint() {
 
 $("undoPen").onclick = () => {
   const list = currentStrokes();
-  if (list.length) {
-    currentRedo().push(list.pop());
-    repaint();
-    renderStrip();
-    markDirty();
-  }
+  if (list.length) { currentRedo().push(list.pop()); repaint(); renderStrip(); markDirty(); }
 };
 $("redoPen").onclick = () => {
   const r = currentRedo();
-  if (r.length) {
-    currentStrokes().push(r.pop());
-    repaint();
-    renderStrip();
-    markDirty();
-  }
+  if (r.length) { currentStrokes().push(r.pop()); repaint(); renderStrip(); markDirty(); }
 };
 $("clearPen").onclick = () => {
   if (currentShot === null) return;
-  strokesByShot[currentShot] = [];
-  redoByShot[currentShot] = [];
-  repaint();
-  renderStrip();
-  markDirty();
+  strokesByShot[currentShot] = []; redoByShot[currentShot] = [];
+  repaint(); renderStrip(); markDirty();
 };
+
+// Keyboard shortcuts in Review tab
+window.addEventListener("keydown", e => {
+  if ($("pageReview").style.display === "none") return;
+  if (["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement?.tagName)) return;
+  if (e.key === "ArrowRight" && currentShot !== null) openShot(currentShot + 1);
+  if (e.key === "ArrowLeft" && currentShot !== null) openShot(currentShot - 1);
+  if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "z") { e.preventDefault(); $("undoPen").click(); }
+});
 
 $("saveCmt").onclick = () => {
   if (currentShot === null) return;
@@ -612,32 +843,26 @@ $("saveCmt").onclick = () => {
   if (txt) {
     if (ex) ex.text = txt;
     else comments.push({
-      shot: currentShot,
-      t: review.shots[currentShot].t,
-      seg: review.shots[currentShot].seg,
-      text: txt,
-      thumb: review.shots[currentShot].thumb
+      shot: currentShot, t: review.shots[currentShot].t,
+      seg: review.shots[currentShot].seg, text: txt, thumb: review.shots[currentShot].thumb
     });
   } else if (ex) {
     comments = comments.filter(c => c !== ex);
   }
-  renderStrip();
-  markDirty();
-  renderCmtLog();
+  renderStrip(); markDirty(); renderCmtLog();
 };
 
 function renderCmtLog() {
   $("cmtLog").innerHTML = comments.length
     ? comments.map((c, i) => `${i + 1}. <b>${Number(c.t).toFixed(1)}s (${esc(c.seg || "end")})</b> — ${esc(c.text)}`).join("<br>")
-    : "no comments saved yet";
+    : "no frame notes saved yet";
 }
 
 /* ---------- export ---------- */
 function download(name, obj) {
   const a = document.createElement("a");
   a.href = URL.createObjectURL(new Blob([JSON.stringify(obj, null, 2)], { type: "application/json" }));
-  a.download = name;
-  a.click();
+  a.download = name; a.click();
 }
 
 function buildNotes() {
@@ -654,20 +879,20 @@ function buildNotes() {
   Object.entries(strokesByShot).forEach(([idx, list]) => {
     if (list && list.length) {
       const sh = review?.shots?.[+idx];
-      drawings[idx] = {
-        frame: +idx,
-        t: sh?.t ?? null,
-        seg: sh?.seg ?? null,
-        stroke_count: list.length,
-        strokes: list
-      };
+      drawings[idx] = { frame: +idx, t: sh?.t ?? null, seg: sh?.seg ?? null, stroke_count: list.length, strokes: list };
     }
   });
   return {
-    version: 1,
+    version: 2,
     generated: "xtrox-local",
     replace_fullscreens: true,
-    theme: plan?.theme || { palette: "warm-paper", font: "mono", caption_size: 62 },
+    theme: plan?.theme || {
+      palette: $("gPalette").value,
+      font: $("gFont").value,
+      caption_style: $("gCapStyle").value,
+      caption_size: parseInt($("gSize").value, 10) || 62
+    },
+    bgm: plan?.bgm || null,
     segments: segOv,
     fullscreens: plan?.fullscreens || [],
     drop,
@@ -679,8 +904,7 @@ function buildNotes() {
 $("expNotes").onclick = () => {
   if (!plan) { alert("load plan.json first"); return; }
   download("notes.json", buildNotes());
-  dirty = false;
-  $("dirty").textContent = "exported notes.json";
+  dirty = false; $("dirty").textContent = "exported notes.json ✓";
   localStorage.removeItem(draftKey());
 };
 
@@ -698,15 +922,10 @@ $("expPlan").onclick = () => {
   download("plan.json", p);
 };
 
-/* localStorage autosave */
 setInterval(() => {
   if (plan && dirty) {
     localStorage.setItem(draftKey(), JSON.stringify({
-      edits,
-      comments,
-      strokesByShot,
-      theme: plan.theme,
-      fullscreens: plan.fullscreens
+      edits, comments, strokesByShot, theme: plan.theme, fullscreens: plan.fullscreens, bgm: plan.bgm
     }));
   }
 }, 2500);

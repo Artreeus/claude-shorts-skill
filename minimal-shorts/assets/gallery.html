@@ -1,24 +1,30 @@
 <!doctype html><html><head><meta charset="utf-8"><title>minimal-shorts · reference frames (194)</title>
 <style>
-:root { --bg:#F4F2ED; --paper:#FAF9F6; --ink:#111111; --accent:#E03616; --muted:#8A8A8A; --line:#E4E1DA; }
+:root { --bg:#F4F2ED; --paper:#FAF9F6; --ink:#111111; --accent:#E03616; --muted:#8A8A8A; --line:#E4E1DA; --card:#FFFFFF; --phone-ink:#111111; }
+body.dark-ui { --bg:#09090B; --card:#141419; --line:#27272F; }
 * { box-sizing:border-box; margin:0 }
-body { background:var(--bg); color:var(--ink); font:14px/1.5 "DejaVu Sans Mono","Courier New",monospace; padding:24px }
-header { max-width:1400px; margin:0 auto 18px; display:flex; gap:14px; align-items:center; flex-wrap:wrap }
+body { background:var(--bg); color:var(--ink); font:13.5px/1.5 "Inter","DejaVu Sans Mono","Courier New",monospace; padding:24px; transition:background .18s }
+body.dark-ui header h1, body.dark-ui .ftitle { color:#F4F4F5 }
+body.dark-ui .frow { color:#A1A1AA }
+header { max-width:1400px; margin:0 auto 18px; display:flex; gap:12px; align-items:center; flex-wrap:wrap }
 h1 { font-size:18px; letter-spacing:-.02em }
 .count { color:var(--muted); font-size:12px }
-input#q, select { font:13px "DejaVu Sans Mono",monospace; padding:7px 10px; border:1px solid var(--line); background:#fff; border-radius:6px; outline:none }
-input#q { width:280px }
-.tag { padding:6px 11px; border:1px solid var(--line); border-radius:999px; cursor:pointer; font-size:12px; background:#fff }
-.tag.on { background:var(--ink); color:#fff; border-color:var(--ink) }
-.grid { max-width:1400px; margin:0 auto; display:grid; grid-template-columns:repeat(auto-fill,minmax(215px,1fr)); gap:18px }
-.frame { background:#fff; border:1px solid var(--line); border-radius:10px; overflow:hidden }
-.phone { aspect-ratio:9/16; background:var(--paper); position:relative; display:flex; align-items:center; justify-content:center; padding:8px; border-bottom:1px solid var(--line) }
-.sil { position:absolute; top:16%; width:64%; height:34%; border-radius:46% 46% 30% 30%; background:radial-gradient(ellipse at 50% 30%, #E8E4DC 0%, #DBD6CB 70%); opacity:.9 }
+input#q, select { font:12.5px inherit; padding:7px 10px; border:1px solid var(--line); background:var(--card); color:inherit; border-radius:7px; outline:none }
+body.dark-ui input#q, body.dark-ui select { color:#F4F4F5 }
+input#q { width:250px }
+.tag { padding:6px 12px; border:1px solid var(--line); border-radius:999px; cursor:pointer; font-size:12px; background:var(--card); font-weight:600 }
+body.dark-ui .tag { color:#E4E4E7 }
+.tag.on { background:var(--accent); color:#fff; border-color:var(--accent) }
+.grid { max-width:1400px; margin:0 auto; display:grid; grid-template-columns:repeat(auto-fill,minmax(218px,1fr)); gap:18px }
+.frame { background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; transition:transform .14s,border-color .14s }
+.frame:hover { transform:translateY(-2px); border-color:var(--accent) }
+.phone { aspect-ratio:9/16; background:var(--paper); color:var(--phone-ink); position:relative; display:flex; align-items:center; justify-content:center; padding:8px; border-bottom:1px solid var(--line); transition:background .2s,color .2s }
+.sil { position:absolute; top:16%; width:64%; height:34%; border-radius:46% 46% 30% 30%; background:radial-gradient(ellipse at 50% 30%, rgba(150,145,138,.28) 0%, rgba(120,115,108,.16) 70%); opacity:.9 }
 .stage { position:relative; z-index:2; width:100%; text-align:center }
 .cap, .boxed, .underlined { line-height:1.25; letter-spacing:-.01em }
 .kw { color:var(--accent); font-weight:700 }
 .muted { color:var(--muted) }
-.boxed { border:1.5px solid var(--ink); display:inline-block; padding:2px 5px; border-radius:3px }
+.boxed { border:1.5px solid var(--phone-ink); display:inline-block; padding:2px 5px; border-radius:3px }
 .underlined { text-decoration:underline; text-decoration-color:var(--accent); text-decoration-thickness:2px; text-underline-offset:3px }
 .stackw { margin:2px 0 }
 .huge { color:var(--accent); font-weight:700; line-height:1 }
@@ -29,7 +35,10 @@ input#q { width:280px }
 .pbar { position:absolute; bottom:10px; left:12%; width:76%; height:3px; background:var(--line); z-index:3 }
 .pbar i { display:block; height:100%; background:var(--accent) }
 .meta { padding:10px 12px 12px; font-size:11px; line-height:1.45 }
-.fid { color:var(--accent); font-weight:700; font-size:11px }
+.fid { color:var(--accent); font-weight:700; font-size:11px; cursor:pointer; display:inline-block }
+.fid:hover::after { content:" · copy id"; color:var(--muted); font-weight:400 }
+.toast { position:fixed; bottom:20px; right:20px; background:#111; color:#fff; padding:8px 14px; border-radius:999px; font-size:12px; opacity:0; pointer-events:none; transition:opacity .2s; z-index:99 }
+.toast.show { opacity:1 }
 .ftitle { font-weight:700; margin:2px 0 6px }
 .frow { color:#555; margin-top:3px }
 .frow b { color:var(--muted); font-weight:600; margin-right:4px }
@@ -42,10 +51,23 @@ footer { max-width:1400px; margin:26px auto; color:var(--muted); font-size:12px 
   <input id="q" placeholder="search says / shows / moves…">
   <select id="cat"><option value="">all categories</option>
   <option>a-roll-hook</option><option>a-roll-body</option><option>b-roll</option><option>full-screen</option></select>
+  <select id="palSel" title="Preview all 194 frames in any palette">
+    <option value="warm-paper">palette: warm-paper</option>
+    <option value="obsidian-neon">palette: obsidian-neon</option>
+    <option value="linear-violet">palette: linear-violet</option>
+    <option value="apple-keynote">palette: apple-keynote</option>
+    <option value="monochrome-ink">palette: monochrome-ink</option>
+    <option value="sunset-studio">palette: sunset-studio</option>
+    <option value="pure-dark">palette: pure-dark</option>
+    <option value="mint-clinic">palette: mint-clinic</option>
+    <option value="sand-editorial">palette: sand-editorial</option>
+    <option value="ink-highcontrast">palette: ink-highcontrast</option>
+  </select>
   <span style="flex:1"></span>
   <span class="tag on" data-c="">all</span><span class="tag" data-c="a-roll-hook">hooks</span>
   <span class="tag" data-c="a-roll-body">body</span><span class="tag" data-c="b-roll">b-roll</span>
   <span class="tag" data-c="full-screen">full-screen</span>
+  <button class="tag" id="darkBtn" type="button">☾ Dark UI</button>
 </header>
 <div class="grid" id="grid"><article class="frame a-roll-body" data-cat="a-roll-body" data-text="caption standard so the first thing you fix is pacing. face centred, sentence-case mono caption at 64% height, no keyword accent. warm-paper palette, mono captions">
   <div class="phone"><div class="stage"><div class="sil"></div><div class="cap" style="font-size:11px"><span class="muted">So</span> <span class="">the</span> <span class="kw">first</span> <span class="">thing</span> <span class="">you</span> <span class="">fix</span> <span class="muted">is</span> <span class="">pacing.</span></div></div></div>
@@ -2181,10 +2203,24 @@ footer { max-width:1400px; margin:26px auto; color:var(--muted); font-size:12px 
     <div class="frow"><b>audio</b> riser-short · impact-sub</div>
   </div>
 </article></div>
-<footer>Each frame's <b>layout</b> block in frames.json is an executable spec — captions.py and build_video.py consume these parameters. Cite frame ids in your plan.</footer>
+<footer>Each frame's <b>layout</b> block in frames.json is an executable spec — captions.py and build_video.py consume these parameters. Click any frame ID to copy it.</footer>
+<div class="toast" id="toast">Copied frame ID</div>
 <script>
-const q=document.getElementById('q'),cat=document.getElementById('cat'),count=document.getElementById('count');
-const tags=[...document.querySelectorAll('.tag')];let cur='';
+const PALETTES={
+  "warm-paper":{paper:"#FAF9F6",ink:"#111111",accent:"#E03616",muted:"#8A8A8A",dark:false},
+  "obsidian-neon":{paper:"#09090B",ink:"#FAFAFA",accent:"#A3E635",muted:"#71717A",dark:true},
+  "linear-violet":{paper:"#0B0C10",ink:"#F3F4F6",accent:"#8B5CF6",muted:"#6B7280",dark:true},
+  "apple-keynote":{paper:"#F5F5F7",ink:"#1D1D1F",accent:"#0071E3",muted:"#6E6E73",dark:false},
+  "monochrome-ink":{paper:"#050505",ink:"#FFFFFF",accent:"#FACC15",muted:"#737373",dark:true},
+  "sunset-studio":{paper:"#120F16",ink:"#FDF8F5",accent:"#FB7185",muted:"#8B8096",dark:true},
+  "pure-dark":{paper:"#0A0A0A",ink:"#FFFFFF",accent:"#3B82F6",muted:"#6B7280",dark:true},
+  "mint-clinic":{paper:"#F7FAF7",ink:"#0F172A",accent:"#0E9F6E",muted:"#64748B",dark:false},
+  "sand-editorial":{paper:"#F6F1E7",ink:"#1C1917",accent:"#B45309",muted:"#78716C",dark:false},
+  "ink-highcontrast":{paper:"#FFFFFF",ink:"#0A0A0A",accent:"#EA580C",muted:"#57534E",dark:false}
+};
+const q=document.getElementById('q'),cat=document.getElementById('cat'),count=document.getElementById('count'),
+      palSel=document.getElementById('palSel'),darkBtn=document.getElementById('darkBtn'),toast=document.getElementById('toast');
+const tags=[...document.querySelectorAll('.tag[data-c]')];let cur='';
 function apply(){
   const term=q.value.toLowerCase(),c=cat.value||cur;
   let n=0;
@@ -2196,4 +2232,25 @@ function apply(){
 }
 q.oninput=apply;cat.onchange=apply;
 tags.forEach(t=>t.onclick=()=>{tags.forEach(x=>x.classList.remove('on'));t.classList.add('on');cur=t.dataset.c;apply();});
+palSel.onchange=()=>{
+  const p=PALETTES[palSel.value]||PALETTES["warm-paper"];
+  const r=document.documentElement.style;
+  r.setProperty('--paper',p.paper);r.setProperty('--phone-ink',p.ink);
+  r.setProperty('--accent',p.accent);r.setProperty('--muted',p.muted);
+  document.body.classList.toggle('dark-ui',p.dark);
+  darkBtn.textContent=document.body.classList.contains('dark-ui')?'☀ Light UI':'☾ Dark UI';
+};
+darkBtn.onclick=()=>{
+  document.body.classList.toggle('dark-ui');
+  darkBtn.textContent=document.body.classList.contains('dark-ui')?'☀ Light UI':'☾ Dark UI';
+};
+document.querySelectorAll('.fid').forEach(el=>{
+  el.onclick=()=>{
+    const id=el.textContent.trim();
+    navigator.clipboard?.writeText(id);
+    toast.textContent='Copied '+id+' to clipboard';
+    toast.classList.add('show');
+    setTimeout(()=>toast.classList.remove('show'),1400);
+  };
+});
 </script></body></html>
