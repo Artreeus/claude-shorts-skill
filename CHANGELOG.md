@@ -4,6 +4,19 @@ All notable changes to `claude-shorts-skill` (`minimal-shorts`) are documented i
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.0] - 2026-12-17
+
+### Added
+- **6 One-Click Creator Style Presets (`--preset`)**: `creator-viral`, `minimal-classic`, `ai-tech`, `podcast-editorial`, `documentary-vox`, and `cupertino-clean`.
+- **5 Modern ASS v4+ Caption Engines (`captions.py`)**: Added `pill-highlight` (rounded active-word capsule badges), `karaoke-glow` (dual-layer Gaussian neon halo), `editorial-clean` (calm 3–4 word phrases with underlined accents), and `kinetic-stack` (1–2 word uppercase upward micro-slide) alongside upgraded spring-pop `minimal-pop`.
+- **10 Curated Creator Palettes (`assets/themes.json`)**: Added `obsidian-neon`, `linear-violet`, `apple-keynote`, `monochrome-ink`, and `sunset-studio`.
+- **Smart Speaker Auto-Reframing (`scripts/auto_reframe.py`)**: Locates off-center `16:9` speakers via OpenCV face detection or zero-dependency FFmpeg + NumPy portrait-motion & skin/edge saliency.
+- **2-Camera Emphasis Punch-Ins (`zoom_punch`)**: Automatic `1.065×` tight B-angle framing on high-scoring A-roll lines (`>= 6.0 s` spacing).
+- **Studio Motion-Design Full-Screen Cards (`build_video.py`)**: Radial ambient accent aura, anti-banding film grain, rounded eyebrow category pills, and elevated quote panels.
+- **Sidechain-Ducked BGM & Royalty-Free Ambient Pad (`--bgm`, `--ambient-bed`)**: Built-in procedural suspended-fifth analog pad synthesizer plus FFmpeg `sidechaincompress` voice ducking.
+- **Retention Scorecard & Multi-Platform Social Pack (`scripts/social_pack.py`)**: Scores edits `0–100` across 6 retention metrics and exports ready-to-paste copy for TikTok, Instagram Reels, YouTube Shorts, and LinkedIn.
+- **Xtrox Studio v2 (`xtrox/plan-review.html`) & Live Palette Gallery (`assets/gallery.html`)**: Added Dark/Light Studio mode, live `9:16` phone simulator with toggleable UI safe-zone overlays, live Retention Score pill, integrated MP4 video playback, keyboard shortcuts, and live 10-palette re-theming across all 194 reference frames.
+
 ## [1.0.0] - 2026-12-17
 
 ### Added

@@ -1,182 +1,139 @@
 ---
 name: minimal-shorts
 description: >
-  Premium minimal vertical short-form video editing for talking-head and podcast
-  clips. Takes raw footage, cuts pauses and filler words, plans scenes, builds
-  word-synced pop captions, sidecar SRT/VTT subtitles, and full-screen text
-  scenes, mixes procedural sound design, and renders a finished 9:16 MP4 with
-  FFmpeg + Whisper. Use whenever the user wants to edit a video or clip into a
-  short/vertical video, mentions TikTok / Reels / Shorts / captions / pause
-  removal / jump cuts / retention editing / minimal style, gives you a
-  talking-head or podcast file with words like "make this a short", "edit this
-  video", "cut the silences", or says "edit this video in the minimal style" —
-  even when they just attach a video file with no other instructions.
+  Modern studio-grade vertical short-form video editor for talking-head, founder,
+  and podcast clips. Cuts dead air and filler words, auto-reframes off-center
+  16:9 speakers into 9:16, adds 2-camera emphasis punch-ins, burns 5 modern
+  word-synced caption styles (minimal-pop, pill-highlight, karaoke-glow,
+  editorial-clean, kinetic-stack) across 10 curated palettes, renders textured
+  full-screen motion cards, mixes procedural SFX + sidechain-ducked ambient/BGM
+  beds to -14 LUFS, and outputs a Retention Scorecard + ready-to-post TikTok /
+  Reels / Shorts / LinkedIn social copy pack. Trigger whenever the user wants to
+  turn a clip into a short/vertical video, mentions TikTok / Reels / Shorts /
+  viral captions / pill highlights / pause removal / jump cuts / retention
+  editing / minimal style, or simply attaches a video file to edit.
 ---
 
-# Minimal Short-Form Editor
+# Modern Minimal Short-Form Studio (`v2.0`)
 
-Turn a talking-head or podcast clip into a premium minimal vertical short:
-tight cuts, word-synced pop captions, intentional full-screen text pivots, and
-restrained sound design. The method is distilled from frame-by-frame breakdowns
-of 25 reference shorts; the rules exist because they measurably hold viewer
-retention, so follow them even when they feel strict.
+Turn raw talking-head, screen-talk, or podcast footage into a high-retention,
+studio-grade `9:16` vertical short (`1080×1920`, `30 fps`, `-14 LUFS`) — 100%
+locally with FFmpeg, Pillow, NumPy, and Whisper.
 
-## Non-negotiables (the quality bar)
+## Non-negotiables (the retention bar)
 
-1. **No dead air.** Any silence over ~0.40 s inside a sentence, or over ~0.60 s
-   between sentences, gets tightened (with 30 ms word pre-roll so consonants
-   never clip). Gaps > 1.5 s become hard cuts with a subtle seam whoosh.
-2. **Hook first.** Segment 1 (`a-roll-hook`) is always first and delivers a
-   payoff promise within 2 seconds — the strongest claim, question, or concrete
-   number from the source. Never open with filler ("so, uh").
-3. **Captions always on.** Word-synced pop captions, 1–3 words per card, theme
-   colours with high-contrast background outline, positioned inside the
-   universal platform-safe box (`references/platform-specs.md`).
-4. **One idea per scene.** A-roll for the talk; B-roll pushed-in blurred keyword
-   overlays for second-half momentum; full-screen scenes only at pivot lines
-   (`stat`, `list`, `quote`, `statement`, `question`), max ~1 per 15 s.
-5. **Sound is a whisper, not a soundtrack.** SFX punctuate cuts and reveals at
-   low level (-20 to -12 dB rel to voice, never over the hook's first word).
-6. **Target 25–55 s.** Prefer ~30–35 s when the source allows. Cut the weakest
-   third of lines rather than shipping bloated runtime.
+1. **Zero dead air.** Intra-sentence gaps `>0.40 s` tighten to `0.18 s`;
+   inter-sentence gaps `>0.60 s` tighten to `0.28 s` (with `30 ms` word pre-roll
+   so consonants never clip); gaps `>1.50 s` become hard cuts with a seam whoosh.
+2. **Hook first.** Segment `S01` (`a-roll-hook`) is always first and lands a
+   payoff promise within `2 s` — strongest claim, number, or contradiction
+   pulled forward if chronological line 1 is weak.
+3. **Smart 9:16 framing + 2-cam momentum.** Horizontal `16:9` clips run speaker
+   saliency/face auto-reframing (`auto_reframe.py`) so off-center hosts stay
+   centered, plus automatic `1.065×` emphasis punch-ins (`zoom_punch`) on strong
+   beats (max 1 every `6 s`).
+4. **Modern caption craft.** Match the caption engine to the creator's niche
+   using the 6 one-click **Style Presets** or 5 **Caption Styles** below,
+   anchored inside the universal UI safe box (`references/platform-specs.md`).
+5. **Restrained sound + optional ducked bed.** 24 procedural SFX sit `-20` to
+   `-12 dB` under the voice (never on the hook's opening word). Optional BGM or
+   royalty-free `--ambient-bed` auto-ducks via `sidechaincompress`.
+6. **Target 25–55 s (sweet spot 28–42 s).** Cut the weakest third of lines
+   rather than shipping bloated runtime.
 
-Read `references/rules.md` before your first plan of a session, and whenever an
-output "feels off" and you cannot immediately articulate why.
+## One-Click Creator Style Presets (`--preset`)
+
+Pick the preset that fits the user's request or niche (defined in `assets/themes.json`):
+
+| Preset (`--preset`) | Palette | Caption Engine | Best For / User Vibe |
+|---|---|---|---|
+| `creator-viral` | `obsidian-neon` (Lime `#A3E635` on `#09090B`) | `pill-highlight` | High-energy creator shorts, Submagic/Hormozi rounded active-word pill capsules |
+| `minimal-classic` *(default)* | `warm-paper` (Red `#E03616` on `#FAF9F6`) | `minimal-pop` | Signature editorial warm paper + JetBrains Mono spring-pop captions |
+| `ai-tech` | `linear-violet` (Violet `#8B5CF6` on `#0B0C10`) | `karaoke-glow` | AI, SaaS, developer & dark-mode videos with dual-layer neon keyword halo |
+| `podcast-editorial` | `sand-editorial` (Amber `#B45309` on `#F6F1E7`) | `editorial-clean` | Calm 3–4 word founder/podcast phrases with underlined accents (LinkedIn/X favorite) |
+| `documentary-vox` | `monochrome-ink` (Yellow `#FACC15` on `#050505`) | `kinetic-stack` | 1–2 word punchy uppercase documentary beats with upward kinetic micro-slide |
+| `cupertino-clean` | `apple-keynote` (Blue `#0071E3` on `#F5F5F7`) | `editorial-clean` | Clean product demos, Apple/Linear keynote explainers |
+
+All **10 palettes** (`warm-paper`, `obsidian-neon`, `linear-violet`, `apple-keynote`,
+`monochrome-ink`, `sunset-studio`, `pure-dark`, `mint-clinic`, `sand-editorial`,
+`ink-highcontrast`) and **5 caption styles** (`minimal-pop`, `pill-highlight`,
+`karaoke-glow`, `editorial-clean`, `kinetic-stack`) can also be mixed freely via
+`--palette` and `--caption-style`.
 
 ## Workflow
 
-Work inside a project folder: `<project>/work/` for intermediates,
-`<project>/output/` for renders. Starter shape lives in `assets/template/`
-(`project.json`, `inbox/`, `work/`, `output/`).
+Work inside `<project>/work/` for intermediates and `<project>/output/` for deliverables.
 
-### Phase 0 — Preflight (first run or unfamiliar machine)
+### Fastest Path — Single-Command Studio Pipeline
 
-```bash
-python <skill>/scripts/doctor.py
-```
-
-Verifies Python 3.9+, FFmpeg + filters (`ass`, `drawtext`, `loudnorm`,
-`zoompan`, `silencedetect`), Pillow/NumPy/faster-whisper, system fonts, all 24
-WAVs, and all 194 reference frames.
-
-### Phase 1 — Ingest
+When the user says *"edit this video"* or *"make this a viral short"*:
 
 ```bash
-python <skill>/scripts/transcribe.py input.mp4 --out work/transcript.json
+python <skill>/scripts/run_pipeline.py input.mp4 \
+  --project . \
+  --preset creator-viral \
+  --ambient-bed \
+  --target 32
 ```
 
-`transcript.json` gives word-level timestamps, sentence segmentation, filler
-spans, and a pause map. Read or skim the sentences before planning — never
-guess timestamps.
+This runs all 5 phases automatically and delivers:
+- `output/<name>-short.mp4` (`1080×1920`, `30 fps`, `-14 LUFS`, `+faststart`)
+- `output/<name>-short-cover.jpg` (hook-peak poster thumbnail)
+- `output/<name>-short.srt` (platform closed-caption sidecar)
+- `output/<name>-short-social.md` + `.json` (**0–100 Retention Scorecard**, 3 A/B hook titles, cover text, and ready-to-post TikTok / Reels / Shorts / LinkedIn copy)
+- `work/review/review.json` + chronological thumbnails for **Xtrox Studio v2**
 
-If `faster-whisper` is unavailable and cannot be installed, pass
-`--fallback-silence` (and optionally `--script transcript.txt`) for FFmpeg
-`silencedetect` speech-island timing (`references/rules.md` § 10).
+### Step-by-Step Control (Collaborative Mode)
 
-### Phase 2 — Plan & Validate
-
-Write `work/plan.json` (inspect schema via `python <skill>/scripts/plan_edit.py --schema`):
-
-```bash
-python <skill>/scripts/plan_edit.py work/transcript.json --auto --target 32 --palette warm-paper --out work/plan.json
-python <skill>/scripts/validate.py --plan work/plan.json
-```
-
-Two collaboration modes:
-- **Plan with the user**: present the numbered line list with durations,
-  proposed scene types (`a-roll-hook`, `a-roll`, `b-roll`, plus `fullscreens`),
-  the opening hook, and dropped lines. Confirm before rendering when >40% of
-  source speech is cut or reordered.
-- **Let Claude do it**: generate and refine `work/plan.json` against
-  `references/scenes.md`, validate with `validate.py --plan`, summarize in 6
-  lines (hook, segment count, full-screens, runtime, theme, dropped lines), and
-  render immediately. (Or run `scripts/run_pipeline.py` for single-command
-  execution.)
-
-### Phase 3 — Build & Export
-
-```bash
-python <skill>/scripts/build_video.py input.mp4 work/plan.json --out output/short.mp4
-python <skill>/scripts/review.py output/short.mp4 work/plan.json --out work/review
-```
-
-`build_video.py` executes the 5-stage render:
-- Pause cuts + 9:16 Lanczos crop (`reframe.offset_x` / `offset_y`), subtle hook
-  punch-in, and B-roll background push-in + blur
-- Full-screen typography cards (`PIL`) with keyword accents and `1.00→1.06`
-  smooth zoompan
-- Burned ASS pop captions via `libass` (with automatic `drawtext` fallback)
-- Recipe-driven SFX mix + `-14 LUFS` EBU R128 loudness normalization
-- Exports `output/short.mp4`, `output/short-cover.jpg`, and `output/short.srt`
-  (use `scripts/export_subtitles.py` if WebVTT `.vtt` is also needed)
-
-### Phase 4 — Review Loop (Xtrox)
-
-Open `xtrox/plan-review.html` (double-click; 100% offline). The user loads
-`work/plan.json`, `work/review/review.json`, and thumbnails, tweaks palettes,
-fonts, keywords, and inline full-screen scenes on the **Plan** tab, and draws
-per-frame annotations + comments on the **Review** tab. When they send back
-`notes.json`:
-
-```bash
-python <skill>/scripts/plan_edit.py work/plan.json --apply-notes notes.json --out work/plan.json
-python <skill>/scripts/validate.py --plan work/plan.json
-python <skill>/scripts/build_video.py input.mp4 work/plan.json --out output/short-v2.mp4
-```
-
-If the user prefers plain-text feedback ("drop line 7, add a stat card after
-line 3"), apply the edits directly to `work/plan.json`, run `validate.py`, and
-rebuild. Two review rounds is normal; do not over-polish indefinitely.
-
-## Sound & Reference Library
-
-- **SFX Pack (`assets/sfx/`)**: 24 deterministic procedural WAVs across 6
-  families (`whoosh`, `glitch`, `riser`, `impact`, `ui`, `capture`), peak
-  normalised to `-6 dBFS`. Event levels live in `references/sfx-recipe.md`.
-  Regenerate anytime via `python <skill>/scripts/make_sfx.py`.
-- **Reference Frames (`assets/frames.json`, `assets/gallery.html`)**: 194
-  executable reference specs (40 hooks, 60 body, 50 b-roll, 44 full-screen).
-  Consult `references/frames-guide.md` and cite frame IDs (`frames: ["FS-029"]`)
-  instead of inventing off-style layouts.
-
-## Failure Modes & Fixes
-
-See `references/troubleshooting.md` for full diagnostics. Quick rules:
-- **Missing FFmpeg** → point user to `install.bat` (Windows) or `install.sh`
-  (macOS/Linux).
-- **Whisper download fails** → retry once, try `--model tiny.en`, or use
-  `--fallback-silence`; never fabricate timestamps.
-- **No `libass` in FFmpeg** → `build_video.py` falls back to `drawtext`
-  automatically; mention Gyan/Homebrew full FFmpeg for animated word pops.
-- **Source > 10 min** → transcribe once, then plan and render one chapter clip
-  (25–55 s) at a time.
+1. **Preflight**: `python <skill>/scripts/doctor.py`
+2. **Transcribe**: `python <skill>/scripts/transcribe.py input.mp4 --out work/transcript.json` (pass `--fallback-silence` if `faster-whisper` is unavailable)
+3. **Auto-Reframe & Plan**:
+   ```bash
+   python <skill>/scripts/plan_edit.py work/transcript.json --auto --preset minimal-classic --source input.mp4 --out work/plan.json
+   python <skill>/scripts/validate.py --plan work/plan.json
+   ```
+4. **Build Video & Social Pack**:
+   ```bash
+   python <skill>/scripts/build_video.py input.mp4 work/plan.json --out output/short.mp4
+   python <skill>/scripts/review.py output/short.mp4 work/plan.json --out work/review
+   python <skill>/scripts/social_pack.py work/plan.json --out-dir output --stem short
+   ```
+5. **Xtrox Studio v2 Review Loop**:
+   Open `xtrox/plan-review.html` (offline, dark/light mode). The user previews all
+   10 palettes & 5 caption styles in the live `9:16` phone simulator (with safe
+   zones), scrubs `short.mp4`, draws frame notes, and exports `notes.json`:
+   ```bash
+   python <skill>/scripts/plan_edit.py work/plan.json --apply-notes notes.json --out work/plan.json
+   python <skill>/scripts/build_video.py input.mp4 work/plan.json --out output/short-v2.mp4
+   ```
 
 ## File Map
 
 ```text
-SKILL.md                         skill entry point & workflow
-references/rules.md              the full rule book (pacing, captions, colour, audio)
-references/scenes.md             scene-type catalog + sequencing rules
-references/sfx-recipe.md         event -> sound -> level mapping
-references/frames-guide.md       how to query frames.json / gallery.html
-references/platform-specs.md     TikTok / Reels / Shorts / LinkedIn safe zones
-references/troubleshooting.md    field diagnostics for FFmpeg, VFR, fonts, Whisper
-scripts/doctor.py                environment & toolchain health check
+SKILL.md                         agent skill entry point & preset guide
+references/rules.md              retention, pause-cutting, caption, and audio rule book
+references/scenes.md             scene catalog (hook, a-roll, b-roll, full-screen)
+references/sfx-recipe.md         24-sound event -> WAV -> dB mixing recipe
+references/frames-guide.md       executable reference frame guide (194 frames)
+references/platform-specs.md     TikTok / Reels / Shorts / LinkedIn UI safe zones
+references/troubleshooting.md    FFmpeg, VFR, font, and offline fallback playbook
+scripts/doctor.py                environment & FFmpeg filter health check
 scripts/transcribe.py            faster-whisper ASR + silencedetect fallback
-scripts/plan_edit.py             auto-planner, schema doc, and Xtrox notes merger
-scripts/validate.py              asset & plan.json schema validator
-scripts/captions.py              word-synced ASS pop caption engine
-scripts/export_subtitles.py      SRT & WebVTT sidecar subtitle exporter
-scripts/build_video.py           5-stage 9:16 FFmpeg assembler & loudnorm mixer
+scripts/auto_reframe.py          smart speaker saliency & face 9:16 crop solver
+scripts/plan_edit.py             auto-planner, 2-cam punch-ins, presets & notes merger
+scripts/validate.py              strict asset & plan.json schema validator
+scripts/captions.py              5-style ASS v4+ word-synced caption engine
+scripts/export_subtitles.py      SubRip (.srt) & WebVTT (.vtt) sidecar exporter
+scripts/build_video.py           5-stage FFmpeg assembler, motion cards & BGM ducker
 scripts/review.py                chronological timeline thumbnail extractor
-scripts/run_pipeline.py          single-command end-to-end orchestrator
+scripts/social_pack.py           0-100 Retention Scorecard & multi-platform copy pack
+scripts/run_pipeline.py          single-command end-to-end studio orchestrator
 scripts/make_sfx.py              deterministic procedural 24-WAV synthesizer
-scripts/package_skill.py         reproducible .skill bundle packager
-assets/sfx/                      24 WAV sound effects + sfx.json
+scripts/package_skill.py         reproducible .skill archive packager
+assets/themes.json               6 one-click presets + 10 modern creator palettes
 assets/frames.json               194 annotated reference frame specs
-assets/gallery.html              offline browsable reference board
-assets/themes.json               5 curated minimal palettes + font stacks
-assets/template/                 starter project folder template
-xtrox/plan-review.html           offline Plan + frame-annotation Review web app
+assets/gallery.html              offline 10-palette live reference frame browser
+assets/sfx/                      24 procedural WAVs + sfx.json
+xtrox/plan-review.html           Xtrox Studio v2 (dark mode, 9:16 live preview, MP4 player)
 install.bat / install.sh         one-command Windows & macOS/Linux installers
 ```

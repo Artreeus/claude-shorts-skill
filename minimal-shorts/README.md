@@ -1,47 +1,29 @@
-# minimal-shorts — Minimal Short-Form Video Editor Skill for Claude Code
+# minimal-shorts (`v2.0`) — Modern Short-Form Studio for Claude Code
 
-Give Claude a raw talking-head or podcast clip and it edits it into a studio-grade minimal vertical short (`1080×1920`, `30 fps`, `-14 LUFS`): cuts silences and filler words, structures the hook and visual rhythm, burns word-synced pop captions (plus `.srt`/`.vtt` sidecars), renders full-screen typographic pivots, mixes subtle procedural sound effects, and extracts an interactive timeline for offline review in **Xtrox**.
+Turn raw talking-head, founder, and podcast clips into viral, studio-grade `9:16` shorts (`1080×1920`, `30 fps`, `-14 LUFS`) locally — zero watermarks, zero SaaS subscriptions.
 
-Distilled from frame-by-frame retention breakdowns of 25 reference shorts.
+## What's New in `v2.0`
 
-## What's Inside
-
-| Component | Location | Description |
-|---|---|---|
-| **Editing Skill & Rules** | `SKILL.md`, `references/` | Retention rule book, scene catalog, SFX mixing recipe, platform safe-zone specs, and troubleshooting playbook |
-| **Deterministic Pipeline** | `scripts/` | `doctor`, `transcribe`, `plan_edit`, `validate`, `captions`, `export_subtitles`, `build_video`, `review`, `run_pipeline`, `make_sfx`, `package_skill` |
-| **Procedural SFX Pack** | `assets/sfx/` | 24 deterministic 48 kHz WAVs across 6 families (`whoosh`, `glitch`, `riser`, `impact`, `ui`, `capture`) normalised to `-6 dBFS` |
-| **Reference Frame Library** | `assets/frames.json`, `assets/gallery.html` | 194 executable frame layouts (40 hooks, 60 body, 50 B-roll, 44 full-screen) with offline visual browser |
-| **Xtrox Plan & Review App** | `xtrox/plan-review.html` | Zero-dependency offline app to tweak palettes, keywords, and full-screen cards or draw directly on rendered timeline frames |
-| **Cross-Platform Installers** | `install.bat`, `install.sh` | One-command setup for Windows, macOS, and Linux |
+- **6 One-Click Creator Vibes (`--preset`)**: `creator-viral`, `minimal-classic`, `ai-tech`, `podcast-editorial`, `documentary-vox`, `cupertino-clean`
+- **5 Modern ASS Caption Engines (`--caption-style`)**: `pill-highlight` (active-word rounded capsule), `karaoke-glow` (dual-layer neon halo), `minimal-pop` (spring pop), `editorial-clean` (calm underlined phrases), `kinetic-stack` (1–2 word upward snap)
+- **10 Curated Palettes**: Added `obsidian-neon`, `linear-violet`, `apple-keynote`, `monochrome-ink`, and `sunset-studio`
+- **Smart Speaker Auto-Reframing (`auto_reframe.py`)** + **2-Cam Emphasis Punch-Ins**
+- **Studio Motion Cards**: Radial ambient aura + anti-banding film grain + eyebrow category pills
+- **Sidechain-Ducked BGM (`--bgm`) & Royalty-Free Procedural Ambient Bed (`--ambient-bed`)**
+- **Retention Scorecard (`0–100`) & Multi-Platform Social Copy Pack (`social_pack.py`)**
+- **Xtrox Studio v2 (`xtrox/plan-review.html`)**: Dark mode, live 9:16 phone simulator with TikTok/Reels safe-zone overlays, MP4 video player, and frame drawing annotations
 
 ## Quick Install
 
-### Windows
-Double-click `install.bat` (or run `.\install.bat` in PowerShell/CMD). It checks Python 3.9+ and FFmpeg (offering `winget install Gyan.FFmpeg` if missing), installs Python dependencies, copies the skill to `%USERPROFILE%\.claude\skills\minimal-shorts`, initializes `%USERPROFILE%\Xtrox\first-project`, and runs `doctor.py`.
+- **Windows**: Double-click `install.bat` (or `.\install.bat`)
+- **macOS / Linux**: `bash install.sh`
 
-### macOS & Linux
-```bash
-bash install.sh
-```
-Installs dependencies, copies the skill into `~/.claude/skills/minimal-shorts`, sets up `~/Xtrox/first-project`, and verifies the environment with `doctor.py` and `validate.py --assets`.
-
-## Usage in Claude Code
-
-Open Claude Code in any folder containing a clip and say:
-
-> `"edit this video in the minimal style (inbox/podcast-clip.mp4)"`
-
-Or run the deterministic CLI pipeline directly:
+## One-Command Studio Run
 
 ```bash
-# 1. Verify toolchain
-python scripts/doctor.py
-
-# 2. Single-command end-to-end build
-python scripts/run_pipeline.py inbox/clip.mp4 --project . --palette warm-paper --target 32
-
-# 3. Apply Xtrox review notes and render v2
-python scripts/plan_edit.py work/plan.json --apply-notes notes.json --out work/plan.json
-python scripts/build_video.py inbox/clip.mp4 work/plan.json --out output/clip-short-v2.mp4
+python scripts/run_pipeline.py inbox/clip.mp4 \
+  --project . \
+  --preset creator-viral \
+  --ambient-bed \
+  --target 32
 ```

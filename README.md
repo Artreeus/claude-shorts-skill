@@ -1,51 +1,66 @@
-# claude-shorts-skill (`minimal-shorts`)
+# claude-shorts-skill (`minimal-shorts` v2.0)
 
 [![CI](https://github.com/Artreeus/claude-shorts-skill/actions/workflows/ci.yml/badge.svg)](https://github.com/Artreeus/claude-shorts-skill/actions/workflows/ci.yml)
+[![Version](https://img.shields.io/badge/Release-v2.0.0-A3E635.svg)](CHANGELOG.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB.svg)](pyproject.toml)
-[![FFmpeg 6+](https://img.shields.io/badge/FFmpeg-6%2B%20%28libass%20%2B%20loudnorm%29-007808.svg)](minimal-shorts/references/platform-specs.md)
-[![Claude Code Skill](https://img.shields.io/badge/Claude%20Code-Agent%20Skill-E03616.svg)](minimal-shorts/SKILL.md)
+[![FFmpeg 6+](https://img.shields.io/badge/FFmpeg-6%2B%20Local%20Engine-007808.svg)](minimal-shorts/references/platform-specs.md)
+[![Claude Code Skill](https://img.shields.io/badge/Claude%20Code-Studio%20Skill-E03616.svg)](minimal-shorts/SKILL.md)
 
-**Turn raw talking-head and podcast clips into studio-grade minimal vertical shorts (`1080×1920`, `30 fps`, `-14 LUFS`) directly inside Claude Code.**
+**Turn raw talking-head, founder, and podcast clips into viral, studio-grade `9:16` shorts (`1080×1920`, `30 fps`, `-14 LUFS`) right inside Claude Code — 100% local, zero watermarks, zero monthly SaaS fees.**
 
-`claude-shorts-skill` packages the **`minimal-shorts`** skill: an opinionated, deterministic short-form video editing engine distilled from frame-by-frame retention breakdowns of 25 reference shorts. Give Claude a raw clip and it cuts dead air and filler words, selects or pulls forward the strongest opening hook, burns word-synced pop captions (with `.srt`/`.vtt` closed-caption sidecars), inserts full-screen typographic pivots, mixes subtle `-6 dBFS` procedural sound effects, and generates an offline **Xtrox** timeline for visual frame annotation and iterative review.
-
----
-
-## Highlights
-
-- **Zero Dead Air & Smart Hook Placement** — Tightens intra-sentence silences (`>0.40 s → 0.18 s`), inter-sentence pauses (`>0.60 s → 0.28 s`), and long pauses (`>1.50 s → hard cut + whoosh`) with `30 ms` word pre-roll so consonants never clip. Automatically promotes the highest-scoring hook to `S01`.
-- **Word-Synced Pop Captions + Sidecars** — `1–3` word ASS v4+ cards with `120 ms` `90% → 100%` pop, active-word accent highlighting, `85%` inactive-word contrast, high-legibility background outlines, `\p1` vector list progress bars, automatic `drawtext` fallback when `libass` is absent, and `.srt`/`.vtt` sidecar export.
-- **Full-Screen Typographic Pivots & Blurred B-Roll** — Pillow-rendered `statement`, `question`, `list`, `stat`, and `quote` cards with token-level accent highlights and smooth `1.00 → 1.06` Lanczos `zoompan`, paired with pushed-in blurred B-roll keyword overlays.
-- **24 Procedural Sound Effects (`assets/sfx/`)** — Deterministic `48 kHz` 16-bit WAV synthesis across 6 families (`whoosh`, `glitch`, `riser`, `impact`, `ui`, `capture`), mixed `-20` to `-12 dB` beneath the voice and loudness-normalised to `-14 LUFS` (`-1.5 dBTP`).
-- **194 Executable Reference Frames (`assets/frames.json` + `gallery.html`)** — Searchable offline board of 40 hooks, 60 body layouts, 50 B-roll patterns, and 44 full-screen cards.
-- **Offline Xtrox Plan & Review App (`xtrox/plan-review.html`)** — Zero-server single-file web UI to switch palettes/fonts, edit inline full-screen scenes, draw directly on timeline frames (with undo/redo), and export `notes.json` back to Claude.
+Drop a raw video into Claude Code and say *"make this a viral short"*. **`minimal-shorts` v2.0** transcribes word-by-word, cuts dead air and filler words, auto-centers off-axis `16:9` speakers into `9:16`, adds 2-camera emphasis punch-ins, burns your choice of **5 modern creator caption engines** across **10 curated palettes**, renders textured full-screen motion-design cards, mixes subtle procedural sound effects + sidechain-ducked ambient music, scores your edit `0–100` on retention telemetry, and writes ready-to-paste copy for **TikTok, Instagram Reels, YouTube Shorts, and LinkedIn**.
 
 ---
 
-## Architecture
+## Why Creators & Developers Love It
+
+| Feature | Cloud Clipping SaaS ($29–$49/mo) | `claude-shorts-skill` (v2.0) |
+|---|---|---|
+| **Cost & Watermarks** | Monthly paywall, credit caps, watermarks | **$0 forever · MIT open-source · zero watermarks** |
+| **Privacy** | Uploads raw footage to third-party servers | **100% local** (FFmpeg + faster-whisper + offline UI) |
+| **Caption Craft** | Generic templates | **5 ASS v4+ engines** (`pill-highlight`, `karaoke-glow`, `minimal-pop`, `editorial-clean`, `kinetic-stack`) |
+| **16:9 → 9:16 Reframing** | Often crops half a face in podcasts | **Smart speaker saliency & face auto-reframe** + **2-cam emphasis punch-ins** |
+| **Sound Design & Music** | Loud stock loops or copyright strikes | **24 `-6 dBFS` procedural WAVs** + **royalty-free sidechain-ducked ambient pad** |
+| **Visual Review Loop** | Locked web editor | **Xtrox Studio v2** (offline dark-mode app, live 9:16 phone preview, safe zones, frame drawing) |
+| **Publish Packaging** | Video file only | **MP4 + Cover JPG + `.srt`/`.vtt` + `0–100` Retention Scorecard + multi-platform copy** |
+
+---
+
+## 6 One-Click Creator Style Presets (`--preset`)
+
+Switch the entire aesthetic — palette, font stack, caption engine, and sizing — in a single flag or prompt:
+
+| Preset | Palette | Caption Style | Aesthetic Vibe |
+|---|---|---|---|
+| `creator-viral` | `obsidian-neon` (`#09090B` + Electric Lime `#A3E635`) | `pill-highlight` | Rounded active-word neon capsule badges — built for maximum scroll-stop on TikTok & Reels |
+| `minimal-classic` | `warm-paper` (`#FAF9F6` + Vermilion `#E03616`) | `minimal-pop` | Signature editorial warm paper + crisp JetBrains Mono spring-pop typography |
+| `ai-tech` | `linear-violet` (`#0B0C10` + Violet `#8B5CF6`) | `karaoke-glow` | Linear/Raycast dark aesthetic with dual-layer Gaussian neon keyword halo |
+| `podcast-editorial` | `sand-editorial` (`#F6F1E7` + Warm Amber `#B45309`) | `editorial-clean` | Calm 3–4 word founder/podcast phrases with underlined accents — high trust on LinkedIn & X |
+| `documentary-vox` | `monochrome-ink` (`#050505` + Cinema Yellow `#FACC15`) | `kinetic-stack` | 1–2 word uppercase documentary beats with upward kinetic micro-slide |
+| `cupertino-clean` | `apple-keynote` (`#F5F5F7` + Keynote Blue `#0071E3`) | `editorial-clean` | Bright, high-clarity keynote look for product launches and dev demos |
+
+Plus 4 additional mix-and-match palettes in [`assets/themes.json`](minimal-shorts/assets/themes.json): `sunset-studio` (coral rose), `pure-dark` (electric blue), `mint-clinic` (emerald), and `ink-highcontrast` (punchy orange).
+
+---
+
+## Prompt Cheat Sheet (Inside Claude Code)
+
+Once installed, just talk naturally to Claude Code in any folder:
 
 ```text
-inbox/clip.mp4
-   │
-   ├─► 1. transcribe.py      ──► work/transcript.json   (faster-whisper word timings + silencedetect fallback)
-   ├─► 2. plan_edit.py       ──► work/plan.json         (hook scoring, pause cuts, fullscreen & B-roll promotion)
-   ├─► 3. validate.py        ──► pre-render check       (schema, hook position, frame/SFX references, runtime budget)
-   ├─► 4. build_video.py     ──► output/short.mp4       (9:16 crop, scenes, ASS/drawtext captions, SFX, -14 LUFS)
-   │                             output/short-cover.jpg (hook-peak poster thumbnail)
-   │                             output/short.srt       (closed-caption sidecar)
-   └─► 5. review.py          ──► work/review/           (chronological thumbnails + review.json for Xtrox UI)
-                                      │
-                             xtrox/plan-review.html ──► notes.json ──► plan_edit.py --apply-notes ──► v2 render
+"Edit raw-podcast.mp4 into a viral short with pill highlights and an ambient bed"
+"Turn demo.mov into a 30s AI-tech short with glowing violet captions"
+"Edit founder-talk.mp4 in the podcast editorial style for LinkedIn and give me the social copy"
+"Cut all silences from take3.mp4 in the Vox documentary yellow style, target 28 seconds"
+"Apply notes.json from Xtrox and render v2"
 ```
-
-See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and [docs/AUDIT_REPORT.md](docs/AUDIT_REPORT.md) for deep technical details.
 
 ---
 
-## Installation
+## 60-Second Quickstart
 
-### Option A — One-Command Installer
+### 1. Install (One Command)
 
 **Windows:**
 ```powershell
@@ -57,129 +72,56 @@ See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and [docs/AUDIT_REPORT.md](docs
 bash minimal-shorts/install.sh
 ```
 
-Both installers verify **Python 3.9+** and **FFmpeg 6+**, install Python dependencies (`faster-whisper`, `numpy`, `Pillow`, `av<14`), install the skill to `~/.claude/skills/minimal-shorts`, create a non-destructive starter workspace at `~/Xtrox/first-project`, and run `doctor.py` + `validate.py --assets`.
-
-### Option B — `.skill` Bundle or Manual Copy
-
-Copy `minimal-shorts/` into `~/.claude/skills/minimal-shorts` (or import `minimal-shorts.skill`), then verify your environment:
+### 2. Run the Full Studio Pipeline from CLI
 
 ```bash
-python -m pip install -r requirements.txt
-python minimal-shorts/scripts/doctor.py
-```
-
----
-
-## Quickstart
-
-### 1. Inside Claude Code (Natural Language)
-
-Open Claude Code in any folder with a video clip and prompt:
-
-> `"edit this video in the minimal style (inbox/take-1.mp4)"`
-
-Claude runs transcription, plans the cut (either collaboratively with you or autonomously), validates `work/plan.json`, renders the 9:16 master MP4 + cover JPG + SRT, and prepares the Xtrox review package.
-
-### 2. Direct CLI Pipeline
-
-```bash
-# Single-command end-to-end execution
-python minimal-shorts/scripts/run_pipeline.py inbox/take-1.mp4 \
+python minimal-shorts/scripts/run_pipeline.py inbox/clip.mp4 \
   --project ./my-short \
-  --palette warm-paper \
+  --preset creator-viral \
+  --ambient-bed \
   --target 32
-
-# Or step-by-step control:
-python minimal-shorts/scripts/transcribe.py inbox/take-1.mp4 --out work/transcript.json --model small.en
-python minimal-shorts/scripts/plan_edit.py work/transcript.json --auto --target 32 --out work/plan.json
-python minimal-shorts/scripts/validate.py --plan work/plan.json
-python minimal-shorts/scripts/build_video.py inbox/take-1.mp4 work/plan.json --out output/short-v1.mp4
-python minimal-shorts/scripts/review.py output/short-v1.mp4 work/plan.json --out work/review
 ```
 
-### 3. Iterative Xtrox Review Loop
-
-1. Open `minimal-shorts/xtrox/plan-review.html` in any browser (offline, zero uploads).
-2. Load `work/plan.json`, `work/review/review.json`, and `work/review/thumb_*.jpg`.
-3. Adjust palettes, keywords, or inline full-screen scenes, draw annotations on frames, and click **export notes.json**.
-4. Apply overrides and render `v2`:
-   ```bash
-   python minimal-shorts/scripts/plan_edit.py work/plan.json --apply-notes notes.json --out work/plan.json
-   python minimal-shorts/scripts/build_video.py inbox/take-1.mp4 work/plan.json --out output/short-v2.mp4
-   ```
+Every build outputs a complete **Publish Bundle** in `output/`:
+- `clip-short.mp4` — Master `1080×1920` H.264/AAC @ `30 fps`, loudness-normalised to `-14 LUFS`
+- `clip-short-cover.jpg` — Hook-peak thumbnail framed inside Instagram's `4:5` profile grid safe area
+- `clip-short.srt` — Frame-accurate closed captions (run `export_subtitles.py --vtt` for WebVTT)
+- `clip-short-social.md` & `.json` — **`0–100` Retention Scorecard**, 3 A/B title hooks, cover overlay copy, and platform captions for YouTube Shorts, Reels, TikTok, and LinkedIn
 
 ---
 
-## Built-In Minimal Themes (`assets/themes.json`)
+## Xtrox Studio v2 & Live 194-Frame Reference Board
 
-| Palette | Background | Ink | Accent | Typography | Best Fit |
-|---|---|---|---|---|---|
-| `warm-paper` *(default)* | `#FAF9F6` | `#111111` | `#E03616` | `mono` | Essays, business, design, universal premium look |
-| `pure-dark` | `#0A0A0A` | `#FFFFFF` | `#3B82F6` | `grotesk` | AI, software engineering, developer tools |
-| `mint-clinic` | `#F7FAF7` | `#0F172A` | `#0E9F6E` | `grotesk` | Health, science, finance, productivity |
-| `sand-editorial` | `#F6F1E7` | `#1C1917` | `#B45309` | `mono` | Founders, storytelling, podcasts |
-| `ink-highcontrast` | `#FFFFFF` | `#0A0A0A` | `#EA580C` | `grotesk` | High-tempo commentary, sports, punchy lists |
+- **Xtrox Studio v2 ([`minimal-shorts/xtrox/plan-review.html`](minimal-shorts/xtrox/plan-review.html))** — Double-click in any browser (100% offline). Features Dark/Light Studio mode, one-click vibe presets, a **Live 9:16 Phone Simulator** with toggleable TikTok/Reels UI safe-zone overlays, live Retention Score calculation, integrated MP4 playback, per-frame freehand drawing annotations (`Ctrl+Z` undo/redo, `←/→` frame stepping), and `notes.json` export.
+- **Interactive Reference Gallery ([`minimal-shorts/assets/gallery.html`](minimal-shorts/assets/gallery.html))** — Browse all **194 executable reference frames** (distilled from 25 viral reference shorts), preview the entire board live across all **10 color palettes**, and click any frame ID (`AH-001`, `FS-029`, `BR-014`) to copy it to your clipboard.
 
 ---
 
-## Repository Layout
+## Pipeline Architecture
 
-```text
-claude-shorts-skill/
-├── minimal-shorts/                  # Installable Claude Code skill root
-│   ├── SKILL.md                     # Agent skill instructions & trigger spec
-│   ├── README.md                    # Skill quick reference
-│   ├── install.bat                  # One-click Windows installer
-│   ├── install.sh                   # One-command macOS / Linux installer
-│   ├── references/                  # Progressive-disclosure domain guides
-│   │   ├── rules.md                 # Retention, pacing, captions, themes, audio rules
-│   │   ├── scenes.md                # Scene catalog (hook, a-roll, b-roll, full-screen)
-│   │   ├── sfx-recipe.md            # Event -> WAV -> dB mixing table
-│   │   ├── frames-guide.md          # Executable reference frame guide
-│   │   ├── platform-specs.md        # TikTok / Reels / Shorts / LinkedIn safe zones
-│   │   └── troubleshooting.md       # FFmpeg, VFR, font, and offline fallback playbook
-│   ├── scripts/                     # Deterministic Python 3.9+ CLI modules
-│   │   ├── common.py                # Theme loader, OS font resolver, ffprobe, timeline
-│   │   ├── doctor.py                # Environment & FFmpeg filter health check
-│   │   ├── transcribe.py            # faster-whisper + silencedetect fallback
-│   │   ├── plan_edit.py             # Auto-planner, schema doc, idempotent notes merger
-│   │   ├── validate.py              # Asset & JSON schema validator
-│   │   ├── captions.py              # ASS v4+ word-synced pop caption compiler
-│   │   ├── export_subtitles.py      # SubRip (.srt) & WebVTT (.vtt) sidecar exporter
-│   │   ├── build_video.py           # 5-stage 9:16 FFmpeg assembler & loudnorm mixer
-│   │   ├── review.py                # Chronological timeline thumbnail extractor
-│   │   ├── run_pipeline.py          # Single-command end-to-end runner
-│   │   ├── make_sfx.py              # Procedural 24-WAV synthesizer (NumPy)
-│   │   └── package_skill.py         # Reproducible .skill archive packager
-│   ├── assets/
-│   │   ├── themes.json              # 5 minimal colour palettes & font stacks
-│   │   ├── frames.json              # 194 annotated reference frame specs
-│   │   ├── gallery.html             # Offline filterable reference frame board
-│   │   ├── sfx/                     # 24 procedural WAV files + sfx.json
-│   │   └── template/                # Starter project folder shape
-│   ├── xtrox/
-│   │   └── plan-review.html         # Offline Plan & frame-drawing Review web app
-│   └── evals/
-│       └── evals.json               # Skill evaluation assertions
-├── minimal-shorts.skill             # Distributable packaged skill bundle
-├── examples/sample-cold-email/      # Ready-to-run transcript, plan, and review notes
-├── tests/                           # Unit & end-to-end FFmpeg integration tests
-├── docs/                            # Architecture & engineering audit documentation
-├── .github/workflows/ci.yml         # Cross-platform Ubuntu & Windows CI
-├── pyproject.toml                   # Python packaging & tool configuration
-└── CHANGELOG.md                     # Release history
+```mermaid
+flowchart LR
+    IN["Raw Clip (16:9 / 9:16)"] --> T["transcribe.py\nWhisper ASR / Silencedetect"]
+    IN --> AR["auto_reframe.py\nSpeaker Saliency & Face Crop"]
+    T --> P["plan_edit.py\nHook Pull-Forward + 2-Cam Punch-Ins"]
+    AR --> P
+    P --> V["validate.py\nSchema & Safe-Zone Guard"]
+    V --> B["build_video.py\n5-Style ASS + Motion Cards + Ducked BGM"]
+    B --> OUT["MP4 + Cover JPG + SRT"]
+    P --> SP["social_pack.py\n0-100 Retention Score + Social Copy"]
+    OUT --> R["review.py"] --> X["Xtrox Studio v2\nLive 9:16 Preview & Frame Notes"]
+    X -->|notes.json| P
 ```
 
+See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and [docs/AUDIT_REPORT.md](docs/AUDIT_REPORT.md) for full engineering details.
+
 ---
 
-## Testing & Verification
+## Verification & Testing
 
 ```bash
-# 1. Toolchain & asset diagnostics
 python minimal-shorts/scripts/doctor.py
 python minimal-shorts/scripts/validate.py --assets --strict
-
-# 2. Full unit + E2E FFmpeg render test suite
 python -m unittest discover -s tests -v
 ```
 
@@ -187,4 +129,4 @@ python -m unittest discover -s tests -v
 
 ## License
 
-Released under the [MIT License](LICENSE).
+Released under the [MIT License](LICENSE). Star the repo if `claude-shorts-skill` saves your editing workflow!
