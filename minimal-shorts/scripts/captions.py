@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
-"""captions.py — word-synced pop captions as ASS subtitles + structured cards.
+"""captions.py — modern word-synced ASS v4+ caption engine with 5 creator styles.
 
-Cards of 1-3 words; the active word renders in accent colour (or full ink) with a
-120 ms scale pop while inactive words sit at 85% opacity; numbers/$/% always take
-accent; badges and progress bars for list segments ride along as ASS vector events.
+Supported caption styles (plan.theme.caption_style):
+  - minimal-pop      (default) 1-3 words, crisp spring pop, active accent, 84% inactive
+  - pill-highlight   active word wrapped in a high-contrast rounded accent capsule badge
+  - karaoke-glow     dual-layer Gaussian neon halo behind active keywords & numbers
+  - editorial-clean  calm 2-4 word sentence-case phrases with underlined accent keywords
+  - kinetic-stack    punchy 1-2 word uppercase beats with upward kinetic micro-slide
+
 All times are FINAL-timeline seconds (build_video passes the segment offsets).
 """
 from __future__ import annotations
@@ -12,9 +16,17 @@ import re
 from pathlib import Path
 from typing import Any
 
-from common import hex_to_ass
+from common import VALID_CAPTION_STYLES, hex_to_ass, is_dark_color
 
 NUMISH = re.compile(r"(\$|\d|%)")
+
+STYLE_CARD_LIMITS: dict[str, tuple[int, int]] = {
+    "minimal-pop": (3, 18),
+    "pill-highlight": (3, 18),
+    "karaoke-glow": (3, 19),
+    "editorial-clean": (4, 26),
+    "kinetic-stack": (2, 14),
+}
 
 
 def split_cards(words: list[dict[str, Any]], max_words: int = 3, max_chars: int = 18) -> list[list[dict[str, Any]]]:
@@ -72,8 +84,19 @@ def wl_e(card: list[dict[str, Any]]) -> float:
     return float(card[-1]["e"])
 
 
+def _resolve_caption_style(plan: dict[str, Any], theme: dict[str, Any] | None = None) -> str:
+    cstyle = (
+        plan.get("theme", {}).get("caption_style")
+        or (theme or {}).get("caption_style")
+        or "minimal-pop"
+    )
+    return cstyle if cstyle in VALID_CAPTION_STYLES else "minimal-pop"
+
+
 def build_caption_cards(plan: dict[str, Any], seg_offsets: dict[str, float]) -> list[dict[str, Any]]:
     """Build final-timeline caption cards for SRT/VTT export and drawtext fallback."""
+    cstyle = _resolve_caption_style(plan)
+    max_w, max_c = STYLE_CARD_LIMITS.get(cstyle, (3, 18))
     out: list[dict[str, Any]] = []
     for seg in plan.get("segments", []):
         if seg["id"] not in seg_offsets:
@@ -82,7 +105,11 @@ def build_caption_cards(plan: dict[str, Any], seg_offsets: dict[str, float]) -> 
         words = [{**w, "s": w["s"] + delta, "e": w["e"] + delta} for w in seg.get("words", [])]
         if not words:
             continue
-        caps_mode = seg.get("caption_caps") or ("upper" if seg["type"] == "a-roll-hook" else "sentence")
+        default_caps = "upper" if (seg["type"] == "a-roll-hook" or cstyle == "kinetic-stack") else "sentence"
+        if cstyle == "editorial-clean" and seg["type"] != "a-roll-hook":
+            caps_mode = "sentence"
+        else:
+            caps_mode = "upper" if cstyle == "kinetic-stack" else (seg.get("caption_caps") or default_caps)
 
         if seg["type"] == "b-roll" and (seg.get("broll") or {}).get("kind") == "keyword":
             kw_big = str(seg["broll"]["param"]).upper()
@@ -96,7 +123,7 @@ def build_caption_cards(plan: dict[str, Any], seg_offsets: dict[str, float]) -> 
             })
             continue
 
-        cards = split_cards(words)
+        cards = split_cards(words, max_words=max_w, max_chars=max_c)
         for ci, card in enumerate(cards):
             start = max(0.0, card[0]["s"])
             nxt = cards[ci + 1][0]["s"] if ci + 1 < len(cards) else wl_e(card)
@@ -119,14 +146,30 @@ def render_ass(
     seg_offsets: dict[str, float],
     font: str,
 ) -> tuple[str, list[float]]:
+    cstyle = _resolve_caption_style(plan, theme)
+    max_w, max_c = STYLE_CARD_LIMITS.get(cstyle, (3, 18))
+
+    # Over live talking-head video, dark themes use light ink + dark outline;
+    # light themes use dark ink + crisp paper outline.
     ink = hex_to_ass(theme["ink"])
     accent = hex_to_ass(theme["accent"])
-    outline = hex_to_ass(theme["bg"], 0.94)
+    outline = hex_to_ass(theme["bg"], 0.95)
+    shadow = hex_to_ass("#000000", 0.38)
     muted_track = hex_to_ass(theme.get("muted", "#8A8A8A"), 0.45)
     transparent = hex_to_ass(theme["bg"], 0.0)
 
+    # High-contrast foreground ink when rendered inside an accent-colored pill capsule
+    pill_fg_hex = "#FFFFFF" if is_dark_color(theme["accent"]) else "#09090B"
+    pill_ink = hex_to_ass(pill_fg_hex)
+
     card_times: list[float] = []
-    base_size = int(plan.get("theme", {}).get("caption_size", 62) or 62)
+    base_size = int(
+        plan.get("theme", {}).get("caption_size")
+        or theme.get("default_caption_size")
+        or 62
+    )
+    spacing = 2.0 if cstyle == "kinetic-stack" else (0.6 if cstyle == "editorial-clean" else 1.4)
+    outline_w = 3.2 if cstyle != "editorial-clean" else 2.6
 
     lines = [
         "[Script Info]",
@@ -140,8 +183,10 @@ def render_ass(
         "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, "
         "Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, "
         "Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-        f"Style: Cap,{font},{base_size},{ink},{ink},{outline},{transparent},"
-        f"-1,0,0,0,100,100,1.4,0,1,3.0,0,5,90,90,300,1",
+        f"Style: Cap,{font},{base_size},{ink},{ink},{outline},{shadow},"
+        f"-1,0,0,0,100,100,{spacing},0,1,{outline_w:.1f},1.0,5,90,90,300,1",
+        f"Style: Glow,{font},{base_size},{accent},{accent},{accent},{transparent},"
+        f"-1,0,0,0,100,100,{spacing},0,1,9.0,0,5,90,90,300,1",
         f"Style: Bar,{font},24,{accent},{accent},{transparent},{transparent},"
         f"0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1",
         "",
@@ -158,29 +203,42 @@ def render_ass(
             continue
 
         is_hook = seg["type"] == "a-roll-hook"
-        caps_mode = seg.get("caption_caps") or ("upper" if is_hook else "sentence")
-        size = round(base_size * (1.12 if is_hook else 1.0))
+        if cstyle == "kinetic-stack":
+            caps_mode = "upper"
+        elif cstyle == "editorial-clean" and not is_hook:
+            caps_mode = "sentence"
+        else:
+            caps_mode = seg.get("caption_caps") or ("upper" if is_hook else "sentence")
+
+        scale_mult = 1.14 if is_hook else (1.08 if cstyle == "kinetic-stack" else 1.0)
+        size = round(base_size * scale_mult)
         size_tag = f"\\fs{size}" if size != base_size else ""
         kw = choose_keyword(seg)
 
-        pos_key = seg.get("position") or ("lower" if is_hook and len(seg.get("text", "")) > 40 else "middle")
-        pos_y = {"middle": 1220, "lower": 1360, "top": 420}.get(pos_key, 1220)
+        default_pos = "lower" if (cstyle == "editorial-clean" or (is_hook and len(seg.get("text", "")) > 40)) else "middle"
+        pos_key = seg.get("position") or default_pos
+        pos_y = {"middle": 1220, "lower": 1340, "top": 420}.get(pos_key, 1220)
 
-        # B-roll keyword: one big 144px accent word over pushed-in/blurred footage (rules.md § 6 & § 7)
+        # B-roll keyword: 148px hero word over pushed-in blurred footage
         if seg["type"] == "b-roll" and (seg.get("broll") or {}).get("kind") == "keyword":
             kw_big = _escape_ass_text(str(seg["broll"]["param"]).upper())
             w0, wl = words[0], words[-1]
             end_t = min(seg_offsets[seg["id"]] + (seg["src_end"] - seg["src_start"]), wl["e"] + 0.35)
+            t_s, t_e = ass_time(w0["s"]), ass_time(max(w0["s"] + 0.25, end_t))
+            if cstyle in ("karaoke-glow", "pill-highlight"):
+                glow_txt = (
+                    f"{{\\an5\\pos(540,960)\\fs148\\fad(70,60)\\blur9\\alpha&H60&"
+                    f"\\fscx90\\fscy90\\t(0,140,\\fscx100\\fscy100)}}{kw_big}"
+                )
+                lines.append(f"Dialogue: 0,{t_s},{t_e},Glow,,0,0,0,,{glow_txt}")
             text = (
-                f"{{\\an5\\pos(540,960)\\fs144\\fad(70,60)\\fscx90\\fscy90"
+                f"{{\\an5\\pos(540,960)\\fs148\\fad(70,60)\\fscx90\\fscy90"
                 f"\\t(0,140,\\fscx100\\fscy100)\\1c{accent}}}{kw_big}"
             )
-            lines.append(
-                f"Dialogue: 0,{ass_time(w0['s'])},{ass_time(max(w0['s'] + 0.25, end_t))},Cap,,0,0,0,,{text}"
-            )
+            lines.append(f"Dialogue: 1,{t_s},{t_e},Cap,,0,0,0,,{text}")
             continue
 
-        cards = split_cards(words)
+        cards = split_cards(words, max_words=max_w, max_chars=max_c)
         card_bounds: list[tuple[list[dict[str, Any]], float, float]] = []
         seg_end_final = seg_offsets[seg["id"]] + (seg["src_end"] - seg["src_start"])
         for ci, card in enumerate(cards):
@@ -190,7 +248,6 @@ def render_ass(
             card_bounds.append((card, start, max(start + 0.10, end)))
 
         for ci, (card, cstart, cend) in enumerate(card_bounds):
-            # Record card times for UI-click SFX, skipping the hook's opening card (rules.md § 8)
             if not (is_hook and ci == 0):
                 card_times.append(cstart)
 
@@ -201,6 +258,9 @@ def render_ass(
                     wend = ev_start + 0.08
 
                 parts: list[str] = []
+                glow_parts: list[str] = []
+                has_glow_word = False
+
                 for wj, x in enumerate(card):
                     disp = _escape_ass_text(_apply_caps(x["w"], caps_mode))
                     bare = x["w"].strip('.,!?";:\u201c\u201d')
@@ -208,48 +268,105 @@ def render_ass(
                     is_active = wj == wi
                     numish = bool(NUMISH.search(bare))
 
-                    if is_active and (is_kw or numish or not kw):
-                        parts.append(f"{{\\alpha&H00&\\1c{accent}}}{disp}{{\\1c{ink}}}")
-                    elif is_kw or numish:
-                        alpha_tag = "\\alpha&H00&" if is_active else "\\alpha&H26&"
-                        parts.append(f"{{{alpha_tag}\\1c{accent}}}{disp}{{\\1c{ink}\\alpha&H00&}}")
-                    elif is_active:
-                        parts.append(f"{{\\alpha&H00&}}{disp}")
-                    else:
-                        # 85% opacity for inactive words on the card (rules.md § 4)
-                        parts.append(f"{{\\alpha&H26&}}{disp}{{\\alpha&H00&}}")
+                    if cstyle == "pill-highlight":
+                        # Active word gets a thick rounded accent capsule stroke + high-contrast pill ink
+                        if is_active:
+                            parts.append(
+                                f"{{\\alpha&H00&\\1c{pill_ink}\\3c{accent}\\bord10\\shad0\\blur0.6}}"
+                                f"{disp}"
+                                f"{{\\1c{ink}\\3c{outline}\\bord{outline_w:.1f}\\shad1\\blur0}}"
+                            )
+                        elif is_kw or numish:
+                            parts.append(f"{{\\alpha&H18&\\1c{accent}}}{disp}{{\\1c{ink}\\alpha&H00&}}")
+                        else:
+                            parts.append(f"{{\\alpha&H22&}}{disp}{{\\alpha&H00&}}")
+
+                    elif cstyle == "karaoke-glow":
+                        if is_active or is_kw or numish:
+                            has_glow_word = True
+                            parts.append(f"{{\\alpha&H00&\\1c{accent}}}{disp}{{\\1c{ink}}}")
+                            glow_parts.append(f"{{\\alpha&H58&\\1c{accent}\\3c{accent}}}{disp}")
+                        else:
+                            parts.append(f"{{\\alpha&H28&}}{disp}{{\\alpha&H00&}}")
+                            glow_parts.append(f"{{\\alpha&HFF&\\3a&HFF&}}{disp}")
+
+                    elif cstyle == "editorial-clean":
+                        if is_kw or numish:
+                            parts.append(f"{{\\alpha&H00&\\u1\\1c{accent}}}{disp}{{\\u0\\1c{ink}}}")
+                        elif is_active:
+                            parts.append(f"{{\\alpha&H00&}}{disp}")
+                        else:
+                            parts.append(f"{{\\alpha&H1C&}}{disp}{{\\alpha&H00&}}")
+
+                    elif cstyle == "kinetic-stack":
+                        if is_active and (is_kw or numish or len(card) > 1):
+                            parts.append(f"{{\\alpha&H00&\\1c{accent}}}{disp}{{\\1c{ink}}}")
+                        elif is_kw or numish:
+                            parts.append(f"{{\\alpha&H00&\\1c{accent}}}{disp}{{\\1c{ink}}}")
+                        else:
+                            parts.append(f"{{\\alpha&H00&}}{disp}")
+
+                    else:  # minimal-pop
+                        if is_active and (is_kw or numish or not kw):
+                            parts.append(f"{{\\alpha&H00&\\1c{accent}}}{disp}{{\\1c{ink}}}")
+                        elif is_kw or numish:
+                            alpha_tag = "\\alpha&H00&" if is_active else "\\alpha&H26&"
+                            parts.append(f"{{{alpha_tag}\\1c{accent}}}{disp}{{\\1c{ink}\\alpha&H00&}}")
+                        elif is_active:
+                            parts.append(f"{{\\alpha&H00&}}{disp}")
+                        else:
+                            parts.append(f"{{\\alpha&H28&}}{disp}{{\\alpha&H00&}}")
 
                 body = " ".join(parts)
-                fade_in = 50 if wi == 0 else 0
-                fade_out = 45 if wi == len(card) - 1 else 0
+                fade_in = (75 if cstyle == "editorial-clean" else 48) if wi == 0 else 0
+                fade_out = (65 if cstyle == "editorial-clean" else 42) if wi == len(card) - 1 else 0
                 fad_tag = f"\\fad({fade_in},{fade_out})" if (fade_in or fade_out) else ""
-                # Active word pop: scale 0.90 -> 1.00 over 120ms on card arrival
-                pop_tag = "\\fscx90\\fscy90\\t(0,120,\\fscx100\\fscy100)" if wi == 0 else ""
-                fx = f"{{\\q2\\an5\\pos(540,{pos_y}){size_tag}{fad_tag}{pop_tag}}}"
+
+                if cstyle == "kinetic-stack" and wi == 0:
+                    pos_tag = f"\\move(540,{pos_y + 22},540,{pos_y},0,105)"
+                    pop_tag = "\\fscx94\\fscy94\\t(0,95,\\fscx100\\fscy100)"
+                elif cstyle == "editorial-clean":
+                    pos_tag = f"\\pos(540,{pos_y})"
+                    pop_tag = ""
+                else:
+                    pos_tag = f"\\pos(540,{pos_y})"
+                    pop_tag = (
+                        "\\fscx90\\fscy90\\t(0,95,\\fscx103\\fscy103)\\t(95,145,\\fscx100\\fscy100)"
+                        if wi == 0
+                        else ""
+                    )
+
+                t_start, t_end = ass_time(ev_start), ass_time(wend)
+                if cstyle == "karaoke-glow" and has_glow_word:
+                    glow_fx = f"{{\\q2\\an5{pos_tag}{size_tag}{fad_tag}{pop_tag}\\blur7}}"
+                    lines.append(
+                        f"Dialogue: 0,{t_start},{t_end},Glow,,0,0,0,,{glow_fx}{' '.join(glow_parts)}"
+                    )
+
+                fx = f"{{\\q2\\an5{pos_tag}{size_tag}{fad_tag}{pop_tag}}}"
                 lines.append(
-                    f"Dialogue: 0,{ass_time(ev_start)},{ass_time(wend)},Cap,,0,0,0,,{fx}{body}"
+                    f"Dialogue: 1,{t_start},{t_end},Cap,,0,0,0,,{fx}{body}"
                 )
 
-        # Badge / progress overlays for list segments (rules.md § 6)
+        # Badge / progress overlays for list segments
         broll = seg.get("broll") or {}
         if broll.get("kind") == "badge":
             badge_txt = _escape_ass_text(str(broll.get("param", "")))
             text = f"{{\\an9\\pos(990,180)\\fs56\\1c{accent}\\fad(80,80)}}{badge_txt}"
             lines.append(
-                f"Dialogue: 1,{ass_time(words[0]['s'])},{ass_time(words[-1]['e'])},Cap,,0,0,0,,{text}"
+                f"Dialogue: 2,{ass_time(words[0]['s'])},{ass_time(words[-1]['e'])},Cap,,0,0,0,,{text}"
             )
         if broll.get("kind") == "progress" and broll.get("param") is not None:
             raw_pct = str(broll["param"]).strip().rstrip("%")
             pct = min(100, max(5, int(raw_pct))) if raw_pct.isdigit() else 50
             width = max(24, int(round(840 * pct / 100)))
             t_s, t_e = ass_time(words[0]["s"]), ass_time(words[-1]["e"])
-            # Background track + animated accent progress bar using valid ASS \p1..\p0 vector drawing
             lines.append(
-                f"Dialogue: 1,{t_s},{t_e},Bar,,0,0,0,,"
+                f"Dialogue: 2,{t_s},{t_e},Bar,,0,0,0,,"
                 f"{{\\an7\\pos(120,1780)\\p1\\1c{muted_track}}}m 0 0 l 840 0 l 840 8 l 0 8{{\\p0}}"
             )
             lines.append(
-                f"Dialogue: 2,{t_s},{t_e},Bar,,0,0,0,,"
+                f"Dialogue: 3,{t_s},{t_e},Bar,,0,0,0,,"
                 f"{{\\an7\\pos(120,1780)\\p1\\1c{accent}\\fscx15\\t(0,380,\\fscx100)}}"
                 f"m 0 0 l {width} 0 l {width} 8 l 0 8{{\\p0}}"
             )
