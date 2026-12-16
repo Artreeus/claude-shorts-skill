@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """run_pipeline.py — single-command end-to-end minimal short-form video editor.
 
-Runs Phase 1 (transcribe) -> Phase 2 (auto-plan + validate) -> Phase 3 (build + review).
+Runs Phase 1 (transcribe) -> Phase 2 (auto-plan + validate) -> Phase 3 (build)
+-> Phase 4 (Xtrox review timeline + Retention Scorecard & social copy pack).
 
-  python run_pipeline.py input.mp4 --project ./my-short --palette warm-paper --target 32
+  python run_pipeline.py input.mp4 --project ./my-short --preset creator-viral --target 32
 """
 from __future__ import annotations
 
@@ -13,6 +14,8 @@ import sys
 from pathlib import Path
 
 SCRIPTS_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPTS_DIR))
+from common import VALID_CAPTION_STYLES  # noqa: E402
 
 
 def _run_step(label: str, args: list[str]) -> None:
@@ -30,7 +33,11 @@ def main() -> None:
     ap.add_argument("--out-name", default=None, help="output filename stem (default: <video-stem>-short)")
     ap.add_argument("--model", default="base.en", help="faster-whisper model name")
     ap.add_argument("--language", default=None, help="force ISO language code")
-    ap.add_argument("--palette", default="warm-paper", help="theme palette from assets/themes.json")
+    ap.add_argument("--preset", default=None, help="one-click style preset (creator-viral, ai-tech, podcast-editorial, ...)")
+    ap.add_argument("--palette", default=None, help="theme palette from assets/themes.json")
+    ap.add_argument("--caption-style", default=None, choices=list(VALID_CAPTION_STYLES), help="caption engine style")
+    ap.add_argument("--ambient-bed", action="store_true", help="add subtle royalty-free ducked ambient background pad")
+    ap.add_argument("--bgm", default=None, help="optional background music file (auto-ducked under voice)")
     ap.add_argument("--target", type=float, default=32.0, help="target runtime in seconds")
     ap.add_argument("--auto-fallback", action="store_true", help="fall back to silencedetect if faster-whisper missing")
     ap.add_argument("--skip-transcribe", action="store_true", help="reuse existing work/transcript.json")
@@ -83,38 +90,46 @@ def main() -> None:
                 t_args.append("--auto-fallback")
             _run_step("Phase 1: Transcribe & pause map", t_args)
 
-        _run_step(
-            "Phase 2: Auto-plan edit",
-            [
-                str(SCRIPTS_DIR / "plan_edit.py"),
-                str(transcript_path),
-                "--auto",
-                "--target",
-                str(args.target),
-                "--palette",
-                args.palette,
-                "--source",
-                str(video),
-                "--out",
-                str(plan_path),
-            ],
-        )
+        p_args = [
+            str(SCRIPTS_DIR / "plan_edit.py"),
+            str(transcript_path),
+            "--auto",
+            "--target",
+            str(args.target),
+            "--source",
+            str(video),
+            "--out",
+            str(plan_path),
+        ]
+        if args.preset:
+            p_args += ["--preset", args.preset]
+        if args.palette:
+            p_args += ["--palette", args.palette]
+        if args.caption_style:
+            p_args += ["--caption-style", args.caption_style]
+        if args.ambient_bed:
+            p_args.append("--ambient-bed")
+        if args.bgm:
+            p_args += ["--bgm", args.bgm]
+        _run_step("Phase 2: Auto-plan edit", p_args)
 
     _run_step(
         "Validate edit plan",
         [str(SCRIPTS_DIR / "validate.py"), "--plan", str(plan_path)],
     )
 
-    _run_step(
-        "Phase 3: Render 9:16 short + captions + SFX",
-        [
-            str(SCRIPTS_DIR / "build_video.py"),
-            str(video),
-            str(plan_path),
-            "--out",
-            str(out_mp4),
-        ],
-    )
+    b_args = [
+        str(SCRIPTS_DIR / "build_video.py"),
+        str(video),
+        str(plan_path),
+        "--out",
+        str(out_mp4),
+    ]
+    if args.ambient_bed:
+        b_args.append("--ambient-bed")
+    if args.bgm:
+        b_args += ["--bgm", args.bgm]
+    _run_step("Phase 3: Render 9:16 short + captions + SFX", b_args)
 
     _run_step(
         "Phase 4: Extract Xtrox review timeline",
@@ -127,12 +142,25 @@ def main() -> None:
         ],
     )
 
+    _run_step(
+        "Phase 5: Generate Retention Scorecard & Social Copy Pack",
+        [
+            str(SCRIPTS_DIR / "social_pack.py"),
+            str(plan_path),
+            "--out-dir",
+            str(out_dir),
+            "--stem",
+            stem,
+        ],
+    )
+
     print("\nPipeline complete:")
-    print(f"  Video : {out_mp4}")
-    print(f"  Cover : {out_dir / (stem + '-cover.jpg')}")
-    print(f"  SRT   : {out_dir / (stem + '.srt')}")
-    print(f"  Plan  : {plan_path}")
-    print(f"  Review: {review_dir / 'review.json'}")
+    print(f"  Video  : {out_mp4}")
+    print(f"  Cover  : {out_dir / (stem + '-cover.jpg')}")
+    print(f"  SRT    : {out_dir / (stem + '.srt')}")
+    print(f"  Social : {out_dir / (stem + '-social.md')}")
+    print(f"  Plan   : {plan_path}")
+    print(f"  Review : {review_dir / 'review.json'}")
 
 
 if __name__ == "__main__":
