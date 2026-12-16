@@ -1,0 +1,38 @@
+# Changelog
+
+All notable changes to `claude-shorts-skill` (`minimal-shorts`) are documented in this file.
+
+The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [1.0.0] - 2026-12-17
+
+### Added
+- **Environment Diagnostics (`scripts/doctor.py`)**: Cross-platform health check for Python 3.9+, FFmpeg filters (`ass`, `drawtext`, `loudnorm`, `zoompan`, `silencedetect`), Pillow, NumPy, `faster-whisper`, system fonts, 24 SFX WAVs, and 194 reference frames.
+- **Schema & Asset Validator (`scripts/validate.py`)**: Strict validation for `themes.json`, `sfx.json` + WAV PCM headers, `frames.json` + `gallery.html` parity, `transcript.json`, `plan.json`, and `notes.json`.
+- **Closed-Caption Sidecars (`scripts/export_subtitles.py`)**: Automatic `.srt` and `.vtt` export mapped to final pause-cut and scene-interleaved timestamps.
+- **Single-Command Orchestrator (`scripts/run_pipeline.py`)**: End-to-end CLI runner for transcription, planning, validation, rendering, and Xtrox review extraction.
+- **Deterministic Skill Packager (`scripts/package_skill.py`)**: Reproducible `minimal-shorts.skill` archive generator with pre-packaging asset validation.
+- **Offline Fallbacks (`rules.md` § 10)**: Implemented FFmpeg `silencedetect` draft transcription fallback (`--fallback-silence` / `--auto-fallback` + `--script`) in `transcribe.py` and automatic FFmpeg `drawtext` caption fallback in `build_video.py`.
+- **POSIX Installer (`install.sh`)**: One-command macOS and Linux installer complementing Windows `install.bat`.
+- **Reference Documentation**: Added `references/platform-specs.md`, `references/troubleshooting.md`, `docs/ARCHITECTURE.md`, and `docs/AUDIT_REPORT.md`.
+- **Test Suite & CI**: Added comprehensive unit tests, synthetic FFmpeg E2E render test, sample fixtures (`examples/sample-cold-email/`), and Ubuntu + Windows GitHub Actions CI.
+
+### Fixed
+- Guaranteed `a-roll-hook` is always placed at `segments[0]` with cold-open hook pull-forward and `30 ms` word pre-roll padding.
+- Fixed ASS caption rendering: eliminated double-backslash `\\fad` tags, removed multi-word card fade flicker, applied hook font scaling and `caption_caps`, sized B-roll hero keywords to `144 px`, added high-contrast background outlines, and fixed ASS `\p1`..`\p0` vector progress bars.
+- Added token-level keyword/numeral accent coloring in Pillow full-screen scene PNGs and `1.10×` crop + `boxblur` on B-roll keyword backgrounds.
+- Fixed per-segment `sfx` overrides, hook opening-word SFX guard, and `3.0 s` impact spacing guard.
+- Enforced UTF-8 file I/O across all modules and added Windows/macOS/Linux disk font resolution.
+- Fixed Xtrox (`xtrox/plan-review.html`) status crash, per-frame drawing persistence (with undo/redo), inline full-screen card editing, global theme export, idempotent `apply_notes()`, and non-destructive starter project setup.
+
+## [0.2.0] - 2026-12-15
+
+### Added
+- Core 5-stage FFmpeg 9:16 video assembly pipeline (`transcribe.py`, `plan_edit.py`, `captions.py`, `build_video.py`, `review.py`).
+- 194 annotated reference frame specs (`assets/frames.json`) and offline visual board (`assets/gallery.html`).
+- Offline Xtrox Plan & Review single-file web interface (`xtrox/plan-review.html`).
+
+## [0.1.0] - 2026-12-14
+
+### Added
+- Initial repository scaffold, MIT license, retention editing rule book, 5 minimal color themes, and 24-sound deterministic procedural WAV synthesizer (`make_sfx.py`).
