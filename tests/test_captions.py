@@ -41,11 +41,29 @@ class TestCaptionsAndSubtitles(unittest.TestCase):
         self.assertNotIn("\\\\fad", ass_text)
         self.assertNotIn("\\p(1)", ass_text)
         self.assertIn("\\p1", ass_text)
-        self.assertIn("\\fs144", ass_text)  # B-roll hero keyword size
+        self.assertIn("\\fs148", ass_text)  # B-roll hero keyword size
         self.assertIn("EVERYONE", ass_text)  # Hook upper-case applied
         self.assertGreater(len(card_times), 3)
         # First hook word at t ~ 0.0 must not be in card_times (rules.md § 8)
         self.assertGreater(min(card_times), 0.3)
+
+    def test_all_five_modern_caption_styles_render_cleanly(self) -> None:
+        base_plan = read_json(ROOT_DIR / "examples" / "sample-cold-email" / "sample_plan.json")
+        offsets, _, _ = compute_timeline(base_plan)
+
+        for style, marker in [
+            ("minimal-pop", "\\fscx103"),
+            ("pill-highlight", "\\bord10"),
+            ("karaoke-glow", "Glow,,"),
+            ("editorial-clean", "\\u1"),
+            ("kinetic-stack", "\\move(540,"),
+        ]:
+            plan = read_json(ROOT_DIR / "examples" / "sample-cold-email" / "sample_plan.json")
+            plan["theme"]["caption_style"] = style
+            theme = load_theme("obsidian-neon", caption_style=style)
+            ass_text, _ = render_ass(plan, theme, offsets, "Arial")
+            self.assertIn(marker, ass_text, f"Expected {marker} in {style} ASS output")
+            self.assertNotIn("\\\\fad", ass_text)
 
     def test_ass_time_rollover(self) -> None:
         self.assertEqual(ass_time(59.999), "0:01:00.00")
